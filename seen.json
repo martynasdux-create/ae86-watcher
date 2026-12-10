@@ -925,6 +925,18 @@
    "ts": 1796894171,
    "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2475487646-volkswagen-caddy-2-0-cr-tdi-airco-1e-eigenaar"
   },
+  "kleinanzeigen:1480300287": {
+   "status": "reject:model car / merchandise",
+   "title": "5",
+   "ts": 1796907862,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/cf-toys-corolla-levin-gelb-1-61-cf-306/1480300287-23-6681"
+  },
+  "kleinanzeigen:2275227021": {
+   "status": "reject:part listing",
+   "title": "",
+   "ts": 1796907817,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mishimoto-wasserkuehler-toyota-corolla-trueno-levin-ae86-4age/2275227021-223-1171"
+  },
   "kleinanzeigen:2686869943": {
    "status": "reject:no AE86 keyword",
    "title": "6",
@@ -942,6 +954,18 @@
    "title": "8",
    "ts": 1796900979,
    "url": "https://www.kleinanzeigen.de/s-anzeige/-motor-2zz-ge-1zr-fae-2zzge-1zrfae-lotus-toyota-1-8-cup-260-gt3-s-16v-ts-vvtli-1-6-exige-celica-corolla-elise-136ps-192ps-218ps-224ps-243ps-260ps-275ps-ueberholt-komplett-instandsetzung-gebraucht-engi/2854603543-223-19878"
+  },
+  "kleinanzeigen:3003690184": {
+   "status": "reject:no AE86 keyword",
+   "title": "3",
+   "ts": 1796907806,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-mr-2-corolla-gt-celica-usw-schluesselrohlinge/3003690184-223-5244"
+  },
+  "kleinanzeigen:3033647597": {
+   "status": "reject:no AE86 keyword",
+   "title": "6",
+   "ts": 1796907804,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-celica-2tg-2t-g-kolben-neu-0-5-ta22-23-40-gt-corolla-te71/3033647597-223-11895"
   },
   "kleinanzeigen:3075252517": {
    "status": "reject:no AE86 keyword",
@@ -979,17 +1003,119 @@
    "ts": 1796900900,
    "url": "https://www.kleinanzeigen.de/s-anzeige/alte-antike-tuer-holztuer-zimmertuer-altbautuer-86-x-216/3216592816-84-7846"
   },
+  "kleinanzeigen:3220085049": {
+   "status": "reject:model car / merchandise",
+   "title": "",
+   "ts": 1796907859,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-collectors-elite-64-toyota-corolla-levin-ae86-custom/3220085049-23-16382"
+  },
+  "kleinanzeigen:3294905413": {
+   "status": "reject:model car / merchandise",
+   "title": "2",
+   "ts": 1796907857,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-elite-64-toyota-corolla-levin-ae86-custom/3294905413-234-4559"
+  },
+  "kleinanzeigen:3324915888": {
+   "status": "reject:part listing",
+   "title": "5",
+   "ts": 1796907854,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/modellauto-toyota-corolla-levin-ae86-/3324915888-223-3149"
+  },
+  "kleinanzeigen:3361940878": {
+   "status": "reject:model car / merchandise",
+   "title": "7",
+   "ts": 1796907852,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-elite64-ae86-toyota-corolla-levin-ae86-custom-jcv06/3361940878-249-5525"
+  },
   "kleinanzeigen:3380245290": {
    "status": "reject:no AE86 keyword",
    "title": "5",
    "ts": 1796900903,
    "url": "https://www.kleinanzeigen.de/s-anzeige/granit-spuelbecken-einbaubecken-86x50-cm-beige/3380245290-86-7415"
   },
+  "kleinanzeigen:3390118672": {
+   "status": "reject:model car / merchandise",
+   "title": "2",
+   "ts": 1796907800,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/prospekt-toyota-corolla-gt-16v-von-03-1987/3390118672-234-1522"
+  },
+  "kleinanzeigen:3390120386": {
+   "status": "reject:model car / merchandise",
+   "title": "2",
+   "ts": 1796907797,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/prospekt-toyota-corolla-coupe-gt-16v/3390120386-234-1522"
+  },
+  "kleinanzeigen:3439029239": {
+   "status": "reject:no AE86 keyword",
+   "title": "6",
+   "ts": 1796907786,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/dachdeckerkran-mieten-boecker-klaas-amak-paus-30m-/3439029239-239-3066"
+  },
+  "kleinanzeigen:3443246139": {
+   "status": "reject:model car / merchandise",
+   "title": "2",
+   "ts": 1796907848,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/inno64-trackerz-racing-box-corolla-ae86-levin-lancer-evo-iii/3443246139-234-1212"
+  },
+  "kleinanzeigen:3458494407": {
+   "status": "reject:no AE86 keyword",
+   "title": "2",
+   "ts": 1796907794,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/suche-frontgrill-emblem-gt-i-16-fuer-toyota-corolla-e9-/3458494407-223-361"
+  },
+  "kleinanzeigen:3468868282": {
+   "status": "reject:model car / merchandise",
+   "title": "",
+   "ts": 1796907846,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kyosho-mini-z-toyota-corolla-levin-ae86-drift-ovp-1-28-autoscale/3468868282-249-7974"
+  },
+  "kleinanzeigen:3474675996": {
+   "status": "reject:model car / merchandise",
+   "title": "",
+   "ts": 1796907844,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kyosho-mini-z-asc-toyota-corolla-levin-ae86-karosserie-drift-1-28/3474675996-249-7974"
+  },
+  "kleinanzeigen:3489544855": {
+   "status": "reject:model car / merchandise",
+   "title": "2",
+   "ts": 1796907841,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hotwheels-carculture-1972-toyota-corolla-levin-neu-1-64/3489544855-23-19869"
+  },
+  "kleinanzeigen:3512915802": {
+   "status": "reject:model car / merchandise",
+   "title": "2",
+   "ts": 1796907838,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-elite-64-toyota-corolla-levin-ae86-custom/3512915802-23-8373"
+  },
+  "kleinanzeigen:3516001758": {
+   "status": "reject:model car / merchandise",
+   "title": "7",
+   "ts": 1796907835,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/neu-hot-wheels-elite64-ae86-toyota-corolla-levin-ae86-jcv06/3516001758-23-5525"
+  },
+  "kleinanzeigen:3534552537": {
+   "status": "reject:part listing",
+   "title": "6",
+   "ts": 1796907831,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/original-toyota-bremsbelaege-ae86-corolla-levin-trueno-nos/3534552537-223-1576"
+  },
   "kleinanzeigen:3535227095": {
    "status": "notified",
    "title": "",
    "ts": 1796900892,
    "url": "https://www.kleinanzeigen.de/s-anzeige/maxilite-felgen-satz-4x-7x13-4x114-3-toyota-ae86-minilight-style/3535227095-223-17116"
+  },
+  "kleinanzeigen:3537910887": {
+   "status": "reject:model car / merchandise",
+   "title": "2",
+   "ts": 1796907829,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-elite-64-toyota-corolla-levin-ae86-custom-jcv06/3537910887-23-3007"
+  },
+  "kleinanzeigen:3547551729": {
+   "status": "reject:model car / merchandise",
+   "title": "2",
+   "ts": 1796907825,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/tarmac-works-toyota-corolla-levin-ae92-jtc-1993-1-64-14-/3547551729-23-2866"
   },
   "kleinanzeigen:3553446074": {
    "status": "reject:no AE86 keyword",
@@ -1003,6 +1129,18 @@
    "ts": 1796900964,
    "url": "https://www.kleinanzeigen.de/s-anzeige/-winterkomplettraeder-toyota-corolla-carina-e7-e8-e9-celica-camry-t16-t18-v10-winterraeder-winterreifen-alufelgen-klassik-youngtimer-neu-gli-xl-liftback-edition-gt-4x114-3-14-15-16-17-zoll/3556302244-223-2017"
   },
+  "kleinanzeigen:3564408079": {
+   "status": "reject:no AE86 keyword",
+   "title": "2",
+   "ts": 1796907792,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-prospekt-11-1983-corolla-coupe-gt-combi-liftbac/3564408079-223-3059"
+  },
+  "kleinanzeigen:3564635845": {
+   "status": "reject:no AE86 keyword",
+   "title": "3",
+   "ts": 1796907789,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/prospekt-toyota-2000-gt-landcruiser-crown-corona-corolla-1969-rar/3564635845-241-6252"
+  },
   "kleinanzeigen:3565999240": {
    "status": "reject:different Corolla generation",
    "title": "3",
@@ -1015,11 +1153,23 @@
    "ts": 1796900996,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-gt-16v-ae86-rot-neu-in-ovp-/3567358387-249-1037"
   },
+  "kleinanzeigen:3567652165": {
+   "status": "reject:no AE86 keyword",
+   "title": "8",
+   "ts": 1796907782,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/audi-a1-1-2-tfsi-tuev-inspektion-neu-8fach-bereift-klima-sitzheiz/3567652165-216-4792"
+  },
   "kleinanzeigen:3570856446": {
    "status": "reject:no AE86 keyword",
    "title": "16",
    "ts": 1796900953,
    "url": "https://www.kleinanzeigen.de/s-anzeige/opel-corsa-d-5-tuerig-nur-78-steuern-p-a-/3570856446-216-1311"
+  },
+  "kleinanzeigen:3571671193": {
+   "status": "reject:price over 12000 EUR",
+   "title": "20",
+   "ts": 1796907823,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-ae86-levin-1-6-jdm-oldtimer-/3571671193-216-4191"
   },
   "kleinanzeigen:3572150508": {
    "status": "reject:no AE86 keyword",
@@ -1033,17 +1183,101 @@
    "ts": 1796900989,
    "url": "https://www.kleinanzeigen.de/s-anzeige/corolla-ae82-gt-verbreiter/3573274072-223-719"
   },
+  "kleinanzeigen:3574719779": {
+   "status": "reject:model car / merchandise",
+   "title": "",
+   "ts": 1796907896,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-ovp/3574719779-23-4486"
+  },
+  "kleinanzeigen:3575876812": {
+   "status": "reject:model car / merchandise",
+   "title": "2",
+   "ts": 1796907893,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-creme/3575876812-234-1995"
+  },
+  "kleinanzeigen:3576370452": {
+   "status": "reject:model car / merchandise",
+   "title": "",
+   "ts": 1796907891,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kaido-house-mini-gt-nissan-skyline-toyota-trueno-je-21-/3576370452-23-2866"
+  },
   "kleinanzeigen:3576575285": {
    "status": "reject:part listing",
    "title": "",
    "ts": 1796900982,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hydrostoessel-16-x-ventilstoessel-fuer-toyota-corolla-ae86-gt/3576575285-223-2708"
   },
+  "kleinanzeigen:3577741110": {
+   "status": "reject:model car / merchandise",
+   "title": "3",
+   "ts": 1796907820,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-collectors-elite-64-toyota-corolla-levin-ae86-custom/3577741110-23-1777"
+  },
+  "kleinanzeigen:3580408642": {
+   "status": "reject:model car / merchandise",
+   "title": "2",
+   "ts": 1796907889,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-sprinter-trueno-hot-wheels-2026/3580408642-23-2603"
+  },
+  "kleinanzeigen:3582137370": {
+   "status": "reject:model car / merchandise",
+   "title": "",
+   "ts": 1796907885,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hotweels-toyota-ae86-sprinter-trueno/3582137370-23-403"
+  },
   "kleinanzeigen:3582386215": {
    "status": "reject:no AE86 keyword",
    "title": "4",
    "ts": 1796900975,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-gt-dx-ae82/3582386215-216-7467"
+  },
+  "kleinanzeigen:3582877493": {
+   "status": "reject:model car / merchandise",
+   "title": "7",
+   "ts": 1796907882,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kaido-house-mini-gt-toyota-ae86-sprinter-trueno-advan/3582877493-23-1290"
+  },
+  "kleinanzeigen:3583500166": {
+   "status": "reject:model car / merchandise",
+   "title": "",
+   "ts": 1796907879,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno/3583500166-234-3013"
+  },
+  "kleinanzeigen:3584613777": {
+   "status": "reject:model car / merchandise",
+   "title": "7",
+   "ts": 1796907814,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/bijo-tom-s-corolla-levin-ae86-1989-jtcc-/3584613777-249-753"
+  },
+  "kleinanzeigen:3586191081": {
+   "status": "reject:model car / merchandise",
+   "title": "6",
+   "ts": 1796907875,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mini-gt-kaido-house-toyota-sprinter-trueno-ae86-advan-180/3586191081-23-2866"
+  },
+  "kleinanzeigen:3586903104": {
+   "status": "reject:model car / merchandise",
+   "title": "10",
+   "ts": 1796907873,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae-86-corolla-2014-silber-jdm-sprinter-trueno/3586903104-23-1582"
+  },
+  "kleinanzeigen:3587171674": {
+   "status": "reject:model car / merchandise",
+   "title": "4",
+   "ts": 1796907811,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-elite-64-toyota-corolla-levin-ae86-custom/3587171674-23-17600"
+  },
+  "kleinanzeigen:3587464042": {
+   "status": "reject:model car / merchandise",
+   "title": "",
+   "ts": 1796907869,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-2026-ovp/3587464042-234-1972"
+  },
+  "kleinanzeigen:3591171687": {
+   "status": "reject:model car / merchandise",
+   "title": "3",
+   "ts": 1796907866,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-hot-wheels-dodge-challenger-toyota-ae86-trueno/3591171687-23-1783"
   },
   "kleinanzeigen:3591533105": {
    "status": "notified",
@@ -1164,6 +1398,12 @@
    "title": "2",
    "ts": 1796900869,
    "url": "https://www.kleinanzeigen.de/s-anzeige/kaido-house-chase-ae86-toyota-sprinter-khmg268/3595281303-249-9196"
+  },
+  "kleinanzeigen:928358268": {
+   "status": "reject:no AE86 keyword",
+   "title": "4",
+   "ts": 1796907809,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-celica-ta22-ta23-ta40-gt-2tg-zuendung-te71-2t-2t-b-corolla/928358268-223-11895"
   },
   "marktplaats:m1494489762": {
    "status": "reject:no AE86 keyword",
