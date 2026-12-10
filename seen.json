@@ -1531,6 +1531,12 @@
    "ts": 1796922180,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-boulevard-toyota-ae86-sprinter-trueno/3595580824-23-3127"
   },
+  "kleinanzeigen:3595776316": {
+   "status": "reject:model car / merchandise",
+   "title": "7",
+   "ts": 1796934136,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/tamiya-ta05-ver-ii-corolla-axio-apr-gt-1-10/3595776316-249-1408"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "4",
@@ -2778,6 +2784,12 @@
    "title": "Ford Fiesta 1.25-16V Celebration 2003",
    "ts": 1796928692,
    "url": "https://www.marktplaats.nl/v/auto-s/ford/m2475706256-ford-fiesta-1-25-16v-celebration-2003"
+  },
+  "marktplaats:m2475745488": {
+   "status": "reject:model car / merchandise",
+   "title": "HPI Run Free AE86 body kits",
+   "ts": 1796934152,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2475745488-hpi-run-free-ae86-body-kits"
   }
  },
  "texts": {
