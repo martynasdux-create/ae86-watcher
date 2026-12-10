@@ -247,6 +247,12 @@
    "ts": 1796901129,
    "url": "https://www.2dehands.be/v/boeken/stripverhalen/m2406755454-trueno-nr-1-de-koninging-van-anubis-softcover"
   },
+  "2dehands:m2409098709": {
+   "status": "reject:generic Corolla without a 1983-1987 year",
+   "title": "toyota corolla 20, sl coupe de luxe ke25 uitlaat vooraan",
+   "ts": 1796922209,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/uitlaatsystemen/m2409098709-toyota-corolla-20-sl-coupe-de-luxe-ke25-uitlaat-vooraan"
+  },
   "2dehands:m2412257106": {
    "status": "reject:model car / merchandise",
    "title": "trueno  nr 1  de koningin van  anubis     hardcover",
@@ -1513,6 +1519,12 @@
    "ts": 1796915921,
    "url": "https://www.kleinanzeigen.de/s-anzeige/mst-fxx-ifs-rc-drift-1-10-yokomo-ae86-trueno-brushless/3595564699-249-2669"
   },
+  "kleinanzeigen:3595580824": {
+   "status": "reject:model car / merchandise",
+   "title": "",
+   "ts": 1796922180,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-boulevard-toyota-ae86-sprinter-trueno/3595580824-23-3127"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "4",
@@ -2748,6 +2760,12 @@
    "title": "Origineel WERKPLAATSHANDBOEK - Toyota COROLLA CDE110",
    "ts": 1796901017,
    "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2475538399-origineel-werkplaatshandboek-toyota-corolla-cde110"
+  },
+  "marktplaats:m2475679633": {
+   "status": "reject:parts listing",
+   "title": "Te koop aangeboden: Toyota AE86 5-versnellingsbak",
+   "ts": 1796922193,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/transmissie-en-toebehoren/m2475679633-te-koop-aangeboden-toyota-ae86-5-versnellingsbak"
   }
  },
  "texts": {
