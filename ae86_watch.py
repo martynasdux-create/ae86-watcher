@@ -74,7 +74,10 @@ YEAR_MIN, YEAR_MAX = 1983, 1987
 #             really shows two shells - you get it so a shell is never missed
 NOTIFY_TYPES = {"car", "shell", "unknown"}          # no "part": single parts are skipped
 
-MAX_PRICE_EUR = 12000            # skip ads asking more than this (ads with no price are kept)
+MAX_PRICE_EUR = 12000            # skip ads asking more than this. With no price on the ad,
+                                 # the title and text are searched for one ("Vraagprijs 14.500")
+KEEP_ADS_WITHOUT_PRICE = True    # ads that state no price anywhere ("Bieden", "VB") are still sent
+SILENT_NOTIFICATIONS = True      # True = notifications just appear, no sound or vibration
 PART_PRICE_BELOW = 300           # outside the cars category, ads cheaper than this are parts
                                  # (unless the text says shell / Karosse / project)
 SUSPICIOUS_PRICE_EUR = 5000      # a "restored / rust-free" car below this gets a scam warning
@@ -85,6 +88,7 @@ MAX_NOTIFICATIONS_PER_RUN = 20   # anything beyond this is sent on the next run
 MAX_DETAIL_PAGES_PER_SITE = 40   # ad pages opened per site per run (be polite)
 FIRST_RUN_PAGES = 3              # result pages per search on the very first run
 PAGES_PER_RUN = 1                # afterwards (results are sorted newest first)
+RUN_TIME_LIMIT_MIN = 12          # a check stops after this long and saves; the rest comes next run
 
 KLEINANZEIGEN_SEARCHES = ["ae86", "ae 86", "corolla gt", "corolla levin", "trueno",
                           "hachiroku", "corolla coupe"]
@@ -384,6 +388,44 @@ def parse_price(text: str) -> float | None:
     return float(re.sub(r"[.\s]", "", m.group(1)))
 
 
+_AMOUNT = r"(\d{1,3}(?:[. ]\d{3})+|\d{3,6})(?!\d|[. ]\d{3}\b)"
+# "Preis: 9.500", "Vraagprijs 14500", "VB 8000" - but not "Neupreis" / "nieuwprijs" / "new price"
+RE_PRICE_WORD = re.compile(
+    r"(?<!neu )(?<!new )(?<!nieuw )\b(?:vraagprijs|prijs|preis|festpreis|verkaufspreis|kaufpreis|"
+    r"price|asking|prix|vb|verhandlungsbasis)\b\s*[:=]?\s*(?:€|eur(?:o)?\b)?\s*" + _AMOUNT, re.I)
+# "AE86 Trueno 8.500€" / "€ 8500" in the title
+RE_EURO_AMOUNT = re.compile(r"(?:€|\beur(?:o)?\b)\s*" + _AMOUNT + r"|\b" + _AMOUNT +
+                            r"(?:,-|,00)?\s*(?:€|eur(?:o)?\b)", re.I)
+
+
+def price_from_text(title: str, description: str) -> float | None:
+    """A price written in the title or text, for ads without one in the price field."""
+    def amount(s: str) -> float:
+        return float(re.sub(r"[.\s]", "", s))
+    for m in RE_EURO_AMOUNT.finditer(title or ""):
+        raw = m.group(1) or m.group(2)
+        v = amount(raw)
+        if m.group(2) and re.fullmatch(r"19[5-9]\d|20[0-3]\d", raw):   # "1985 Euro" is a year
+            continue
+        if v >= 50:
+            return v
+    for text in (title or "", description or ""):
+        m = RE_PRICE_WORD.search(text)
+        if m and amount(m.group(1)) >= 50:
+            return amount(m.group(1))
+    return None
+
+
+def fill_price_from_text(l: Listing) -> None:
+    if l.price_eur is not None:
+        return
+    v = price_from_text(l.title, l.description)
+    if v is not None:
+        l.price_eur = v
+        shown = f"€ {v:,.0f}".replace(",", ".")
+        l.price = f"{l.price} - text says {shown}" if l.price else f"{shown} (from the ad text)"
+
+
 def scam_warnings(l: Listing, kind: str) -> list[str]:
     out = []
     text = norm(l.title) + " \n " + norm(l.description)
@@ -498,6 +540,39 @@ KA_BASE = "https://www.kleinanzeigen.de"
 RE_KA_IMG = re.compile(r"https://img\.kleinanzeigen\.de/api/v1/prod-ads/images/[^\"'\s<>)\\]+")
 
 
+def good_title(text: str | None) -> bool:
+    """A real ad title - not empty and not just the photo counter ("8") of the card."""
+    t = (text or "").strip()
+    return len(t) >= 3 and not re.fullmatch(r"[\d\s/+.,|•·-]*", t)
+
+
+def title_from_url(href: str) -> str:
+    """/s-anzeige/toyota-corolla-ae-86/3594211367-223-294 -> 'toyota corolla ae 86'"""
+    m = re.search(r"/s-anzeige/([^/?#]+)/\d", href or "")
+    return m.group(1).replace("-", " ").strip() if m else ""
+
+
+def ka_card_title(art, href: str) -> str:
+    # one selector at a time: a combined selector returns whichever comes first on the page,
+    # which on the current cards is the photo link showing only the photo count
+    for sel in ("h2 a", "h2", "h3 a", "h3", ".text-module-begin a", "a.ellipsis",
+                "[class*=title] a", "[class*=title]"):
+        el = art.select_one(sel)
+        if el and good_title(el.get_text(" ", strip=True)):
+            return el.get_text(" ", strip=True)
+    texts = [a.get_text(" ", strip=True) for a in art.find_all("a", href=re.compile(r"/s-anzeige/"))]
+    texts = [t for t in texts if good_title(t)]
+    if texts:
+        return max(texts, key=len)
+    slug = title_from_url(href)
+    slug_words = set(slug.split())
+    for im in art.find_all("img", alt=True):
+        alt = im["alt"].strip()
+        if good_title(alt) and slug_words & set(norm(alt).split()):
+            return alt
+    return slug
+
+
 def parse_kleinanzeigen_search(html: str) -> list[Listing]:
     soup = BeautifulSoup(html, "html.parser")
     out, seen = [], set()
@@ -510,10 +585,10 @@ def parse_kleinanzeigen_search(html: str) -> list[Listing]:
         if not href:
             continue
         seen.add(adid)
-        title_el = art.select_one("h2 a, h2, .text-module-begin a, a.ellipsis")
-        title = title_el.get_text(" ", strip=True) if title_el else (link.get_text(" ", strip=True) if link else "")
+        title = ka_card_title(art, href)
         desc_el = art.select_one(".aditem-main--middle--description")
-        price_el = art.select_one(".aditem-main--middle--price-shipping--price, .aditem-main--middle--price")
+        price_el = (art.select_one(".aditem-main--middle--price-shipping--price, .aditem-main--middle--price")
+                    or art.select_one("[class*=price]"))
         loc_el = art.select_one(".aditem-main--top--left")
         tags = " ".join(x.get_text(" ", strip=True) for x in
                         art.select(".simpletag, .aditem-main--bottom span, .text-module-end span"))
@@ -548,16 +623,26 @@ def parse_kleinanzeigen_detail(html: str, l: Listing) -> None:
     desc = soup.select_one("#viewad-description-text")
     if desc:
         l.description = desc.get_text("\n", strip=True)
-    price = soup.select_one("#viewad-price")
+    price = soup.select_one("#viewad-price") or soup.select_one("[class*=boxedarticle--price]")
     if price and price.get_text(strip=True):
         l.price = price.get_text(" ", strip=True)
         l.price_eur = parse_price(l.price)
+    elif not l.price_eur:
+        meta = soup.select_one("meta[itemprop=price]")
+        if meta and re.fullmatch(r"\d+(?:\.\d+)?", meta.get("content") or ""):
+            l.price_eur = float(meta["content"]) or None
+            l.price = f"€ {l.price_eur:,.0f}".replace(",", ".") if l.price_eur else l.price
     loc = soup.select_one("#viewad-locality")
     if loc and loc.get_text(strip=True):
         l.location = loc.get_text(" ", strip=True)
-    title = soup.select_one("#viewad-title")
-    if title and "reserviert" in title.get_text(" ", strip=True).lower():
-        l.reserved = True
+    title_el = soup.select_one("#viewad-title") or soup.select_one("h1")
+    if title_el:
+        title = title_el.get_text(" ", strip=True)
+        if "reserviert" in title.lower():
+            l.reserved = True
+        title = re.sub(r"^(?:\s*(?:reserviert|gel[öo]scht)\s*[•·|:-]?\s*)+", "", title, flags=re.I)
+        if good_title(title):
+            l.title = title
 
     crumbs = norm(" ".join(a.get_text(" ", strip=True) for a in
                            soup.select("#vap-brdcrmb a, .breadcrump-link, .breadcrumb a")))
@@ -643,8 +728,8 @@ def mp_price(info: dict) -> tuple[str, float | None]:
     amount = f"€ {eur:,.0f}".replace(",", ".") if eur else ""
     if ptype == "FIXED" and amount:
         return amount, eur
-    if ptype == "MIN_BID" and amount:
-        return f"Bids from {amount}", None
+    if ptype == "MIN_BID" and amount:                # "Bieden vanaf" counts for the price limit
+        return f"Bids from {amount}", eur
     return MP_PRICE_TYPES.get(ptype, amount or ptype.title()), None
 
 
@@ -958,6 +1043,40 @@ def find_copied_text(state: dict, fp: str, own_key: str) -> str | None:
     return None
 
 
+# ─────────────────────────── already sent? (any site) ───────────────────────
+def full_text_fingerprint(description: str) -> str | None:
+    """Fingerprint of the WHOLE text: cross-posted copies match, two cars from one dealer don't."""
+    d = RE_TEXT_FINGERPRINT_STRIP.sub("", norm(description))
+    if len(d) < 80:
+        return None
+    return hashlib.sha1(d.encode()).hexdigest()[:16]
+
+
+def title_key(title: str) -> str:
+    t = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9äöüß]+", " ", norm(title))).strip()
+    return t if len(t.replace(" ", "")) >= 8 else ""
+
+
+def find_already_sent(state: dict, l: Listing, text_fp: str | None, photo_hash: str | None) -> str | None:
+    """The same ad was already sent from another site (Marktplaats + 2dehands copies) or under
+    an older ad number (deleted and posted again). Returns the link of the earlier one."""
+    tk = title_key(l.title)
+    for key, info in state.get("sent", {}).items():
+        if key == l.key:
+            continue
+        same_title = tk and info.get("t") == tk and info.get("p", "any") in ("any", l.price_eur)
+        same_text = text_fp and info.get("F") == text_fp
+        same_photo = photo_hash and info.get("h") and hamming(photo_hash, info["h"]) <= 3
+        if same_title or same_text or same_photo:
+            return info.get("url") or key
+    return None
+
+
+def remember_sent(state: dict, l: Listing, text_fp: str | None, photo_hash: str | None) -> None:
+    state.setdefault("sent", {})[l.key] = {"t": title_key(l.title), "p": l.price_eur,
+                                           "F": text_fp, "h": photo_hash, "url": l.url}
+
+
 # ───────────────────────────────── notifying ────────────────────────────────
 @dataclass
 class Alert:
@@ -966,12 +1085,14 @@ class Alert:
     strength: str
     warnings: list[str] = field(default_factory=list)
     photo: bytes | None = None
+    text_fp: str | None = None
+    photo_hash: str | None = None
 
 
 def build_message(a: Alert) -> tuple[str, str]:
     l = a.listing
     title = f"AE86 on {SITE_DISPLAY.get(l.site, l.site)}: {l.title}"[:180]
-    facts = [x for x in (l.price and f"💶 {l.price}", l.year and f"📅 {l.year}",
+    facts = [x for x in (f"💶 {l.price or 'no price stated'}", l.year and f"📅 {l.year}",
                          l.location and f"📍 {l.location}") if x]
     lines = [" · ".join(facts)] if facts else []
     lines.append(f"Type: {KIND_LABEL.get(a.kind, a.kind)}")
@@ -999,7 +1120,9 @@ class Notifier:
         return bool(self.ntfy_topic or (self.tg_token and self.tg_chat))
 
     def send(self, title: str, body: str, url: str | None = None, image_url: str | None = None,
-             image_bytes: bytes | None = None, priority: int = 4) -> bool:
+             image_bytes: bytes | None = None, priority: int | None = None) -> bool:
+        if priority is None:            # ntfy: 2 = shows up quietly, 4 = sound + vibration
+            priority = 2 if SILENT_NOTIFICATIONS else 4
         if self.dry_run or not self.configured:
             print(f"\n----- {'would send' if self.dry_run else 'NOTIFICATION (no phone set up)'} -----"
                   f"\n{title}\n{body}\n{url or ''}\n{'-' * 40}\n", flush=True)
@@ -1010,6 +1133,30 @@ class Notifier:
         if self.tg_token and self.tg_chat:
             ok |= self._telegram(title, body, url, image_url, image_bytes)
         return ok
+
+    def recent_links(self) -> set[str]:
+        """Ad links already pushed to your ntfy topic (ntfy.sh keeps the last ~12 hours).
+        A second memory next to seen.json: even if saving seen.json ever fails, an ad
+        that already reached your phone is not sent again."""
+        if self.dry_run or not self.ntfy_topic:
+            return set()
+        headers = {"Authorization": f"Bearer {self.ntfy_token}"} if self.ntfy_token else {}
+        try:
+            r = requests.get(f"{self.ntfy_server}/{self.ntfy_topic}/json",
+                             params={"poll": "1", "since": "48h"}, headers=headers, timeout=20)
+            r.raise_for_status()
+        except Exception as e:  # noqa: BLE001
+            log(f"Couldn't read the ntfy history ({e}) - relying on seen.json")
+            return set()
+        links = set()
+        for line in r.text.splitlines():
+            try:
+                msg = json.loads(line)
+            except ValueError:
+                continue
+            if msg.get("event") == "message" and msg.get("click"):
+                links.add(msg["click"])
+        return links
 
     def _ntfy(self, title, body, url, image_url, priority) -> bool:
         payload = {"topic": self.ntfy_topic, "title": title, "message": body or title,
@@ -1033,9 +1180,10 @@ class Notifier:
         text = f"<b>{escape(title)}</b>\n{escape(body)}"
         if url:
             text += f'\n<a href="{escape(url)}">Open ad</a>'
+        quiet = {"disable_notification": "true"} if SILENT_NOTIFICATIONS else {}
         try:
             if (image_bytes or image_url) and len(text) <= 1024:
-                data = {"chat_id": self.tg_chat, "caption": text, "parse_mode": "HTML"}
+                data = {"chat_id": self.tg_chat, "caption": text, "parse_mode": "HTML", **quiet}
                 if image_bytes:
                     r = requests.post(f"{api}/sendPhoto", data=data, timeout=30,
                                       files={"photo": ("photo.jpg", image_bytes)})
@@ -1044,7 +1192,7 @@ class Notifier:
                 if r.ok:
                     return True
             r = requests.post(f"{api}/sendMessage", timeout=20, data={
-                "chat_id": self.tg_chat, "text": text[:4000], "parse_mode": "HTML"})
+                "chat_id": self.tg_chat, "text": text[:4000], "parse_mode": "HTML", **quiet})
             r.raise_for_status()
             return True
         except Exception as e:  # noqa: BLE001
@@ -1062,7 +1210,26 @@ def load_state() -> dict:
     state.setdefault("hashes", {})
     state.setdefault("texts", {})
     state.setdefault("health", {})
+    state.setdefault("sent", {})
+    if state.get("version", 1) < 2:
+        upgrade_state(state)
     return state
+
+
+def upgrade_state(state: dict) -> None:
+    """seen.json from the first version: Kleinanzeigen titles were misread (saved as "8", "5"),
+    so real AE86 ads may have been skipped as "no AE86 keyword" - look at those once more.
+    Ads that were already sent stay sent, and go into the any-site memory."""
+    for key, v in list(state["seen"].items()):
+        if (key.startswith("kleinanzeigen:") and v.get("status", "").startswith("reject:")
+                and not good_title(v.get("title"))):
+            del state["seen"][key]
+    for key, v in state["seen"].items():
+        if v.get("status") == "notified" and key not in state["sent"]:
+            title = v.get("title") if good_title(v.get("title")) else ""
+            state["sent"][key] = {"t": title_key(title or ""), "p": "any", "F": None,
+                                  "h": (state["hashes"].get(key) or {}).get("h"), "url": v.get("url")}
+    state["version"] = 2
 
 
 def save_state(state: dict) -> None:
@@ -1070,6 +1237,7 @@ def save_state(state: dict) -> None:
     state["seen"] = {k: v for k, v in state["seen"].items() if v.get("ts", 0) >= cutoff}
     state["hashes"] = {k: v for k, v in state["hashes"].items() if k in state["seen"]}
     state["texts"] = {k: v for k, v in state.get("texts", {}).items() if k in state["seen"]}
+    state["sent"] = {k: v for k, v in state.get("sent", {}).items() if k in state["seen"]}
     tmp = STATE_FILE.with_suffix(".tmp")
     tmp.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     tmp.replace(STATE_FILE)
@@ -1095,7 +1263,7 @@ def record_health(state: dict, site: str, ok: bool, detail: str, notifier: Notif
             hint = ("The site may be blocking this connection or has changed its pages. "
                     "The other sites are still being checked.")
         notifier.send(f"AE86 watcher: {SITE_DISPLAY.get(site, site)} not working",
-                      f"The last 3 checks failed ({detail}).\n{hint}", priority=3)
+                      f"The last 3 checks failed ({detail}).\n{hint}")
         h["alerted"] = True
 
 
@@ -1104,8 +1272,11 @@ def assess(l: Listing, f: Fetcher, state: dict) -> tuple[Alert | None, str]:
     ok, reason, strength = evaluate(l)
     if not ok:
         return None, reason
+    fill_price_from_text(l)
     if too_expensive(l):
         return None, f"price over {MAX_PRICE_EUR} EUR"
+    if l.price_eur is None and not KEEP_ADS_WITHOUT_PRICE:
+        return None, "no price stated"
     n_photos = l.photo_count if l.photo_count is not None else len(l.photos)
     if n_photos < MIN_PHOTOS:
         return None, "no photos"
@@ -1114,36 +1285,51 @@ def assess(l: Listing, f: Fetcher, state: dict) -> tuple[Alert | None, str]:
         return None, f"{kind} listing"
 
     photo = f.get_bytes(l.photos[0]) if l.photos else None   # for Telegram + reused-photo check
-    alert = Alert(l, kind, strength, photo=photo)
-    alert.warnings = scam_warnings(l, kind)
+    h = dhash(photo) if photo else None
+    full_fp = full_text_fingerprint(l.description)
+    earlier = find_already_sent(state, l, full_fp, h)
+    if earlier:
+        return None, f"same ad as one already sent ({earlier})"
 
+    alert = Alert(l, kind, strength, photo=photo, text_fp=full_fp, photo_hash=h)
+    alert.warnings = scam_warnings(l, kind)
     fp = text_fingerprint(l.description)
     if fp:
         copied = find_copied_text(state, fp, l.key)
         if copied:
             alert.warnings.append(f"Same ad text as another ad ({copied}) - same car cross-posted, or a copied ad")
         state["texts"][l.key] = {"f": fp, "url": l.url}
-    if alert.photo:
-        h = dhash(alert.photo)
-        if h:
-            reused = find_reused_photo(state, h, l.key)
-            if reused:
-                alert.warnings.append(f"Same photo as another ad ({reused}) - same car cross-posted, or a copied ad")
-            state["hashes"][l.key] = {"h": h, "url": l.url}
+    if h:
+        reused = find_reused_photo(state, h, l.key)
+        if reused:
+            alert.warnings.append(f"Same photo as another ad ({reused}) - same car cross-posted, or a copied ad")
+        state["hashes"][l.key] = {"h": h, "url": l.url}
     return alert, "ok"
 
 
-def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool = False) -> int:
+def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool = False,
+             save=None) -> int:
+    """One check of every site. `save` is called after each notification, so an ad that
+    reached your phone is written to seen.json at once, even if the run is cut short later."""
     fetcher = Fetcher()
     first = not state.get("initialized")
     pages = FIRST_RUN_PAGES if first else PAGES_PER_RUN
+    deadline = time.time() + RUN_TIME_LIMIT_MIN * 60
     sent = 0
+    state.setdefault("sent", {})
+    already_on_phone = set() if seed else notifier.recent_links()
     if first:
         log("First run: reading a few pages per search to catch what's already listed")
     for site in make_sites(site_names):
+        if time.time() > deadline:
+            log("Time limit for this check reached; the other sites come next run")
+            break
         found: dict[str, Listing] = {}
-        got_results, problems = False, []
+        got_results, problems, out_of_time = False, [], False
         for query in site.queries:
+            if time.time() > deadline:
+                out_of_time = True
+                break
             stop_site = False
             for page in range(1, pages + 1):
                 try:
@@ -1162,7 +1348,8 @@ def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool 
                     break
             if stop_site:
                 break
-        record_health(state, site.name, got_results, "; ".join(problems)[:300] or "no results", notifier)
+        if not (out_of_time and not got_results):
+            record_health(state, site.name, got_results, "; ".join(problems)[:300] or "no results", notifier)
 
         new = [l for k, l in found.items() if k not in state["seen"]]
         log(f"{site.name}: {len(found)} results, {len(new)} new")
@@ -1176,6 +1363,13 @@ def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool 
             if sent >= MAX_NOTIFICATIONS_PER_RUN:
                 log("Notification limit for this run reached; the rest comes next run")
                 break
+            if time.time() > deadline:
+                log("Time limit for this check reached; the rest comes next run")
+                break
+            if l.url in already_on_phone:            # sent before, but seen.json missed it
+                mark(state, l, "notified")
+                log(f"  already sent earlier: {l.url}")
+                continue
             pre = prefilter(l)
             if pre.startswith("reject:"):
                 mark(state, l, pre)
@@ -1204,7 +1398,11 @@ def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool 
             if notifier.send(title, body, l.url, image_url, alert.photo):
                 sent += 1
                 mark(state, l, "notified")
-                log(f"  SENT  {l.title[:70]!r} -> {l.url}")
+                remember_sent(state, l, alert.text_fp, alert.photo_hash)
+                already_on_phone.add(l.url)
+                log(f"  SENT  [{alert.kind}, {l.price or 'no price'}] {l.title[:70]!r} -> {l.url}")
+                if save:
+                    save()
             else:                                     # not sent: retry next run
                 state["hashes"].pop(l.key, None)
                 state["texts"].pop(l.key, None)
@@ -1271,7 +1469,8 @@ def main() -> None:
     while True:
         state = load_state()
         try:
-            sent = run_once(state, notifier, sites, seed=args.seed)
+            sent = run_once(state, notifier, sites, seed=args.seed,
+                            save=None if args.dry_run else (lambda: save_state(state)))
             log(f"Done - {sent} notification(s) sent")
         except KeyboardInterrupt:
             raise
