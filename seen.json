@@ -965,6 +965,18 @@
    "ts": 1796984682,
    "url": "https://www.2dehands.be/v/auto-s/citroen/m2475846006-citroen-c1-1-0-vti-met-slechts-59-000km"
   },
+  "2dehands:m2476016302": {
+   "status": "reject:no AE86 keyword",
+   "title": "VEILIGHEIDSGORDEL RECHTS ACHTER Ford Grand C-Max (DXA)",
+   "ts": 1797009984,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/interieur-en-bekleding/m2476016302-veiligheidsgordel-rechts-achter-ford-grand-c-max-dxa"
+  },
+  "2dehands:m2476043844": {
+   "status": "reject:model car / merchandise",
+   "title": "TOYATA COROLLA 2006,TROPHEE ANDROS ALAIN PROST.IMPEC,1/43",
+   "ts": 1797009984,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2476043844-toyata-corolla-2006-trophee-andros-alain-prost-impec-1-43"
+  },
   "kleinanzeigen:1480300287": {
    "status": "reject:model car / merchandise",
    "title": "CF Toys Corolla Levin gelb 1:61, CF 306",
@@ -1066,6 +1078,12 @@
    "title": "Hot Wheels Elite 64 Toyota Corolla Levin AE86 Custom",
    "ts": 1796984635,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-elite-64-toyota-corolla-levin-ae86-custom/3294905413-234-4559"
+  },
+  "kleinanzeigen:3299574391": {
+   "status": "reject:no AE86 keyword",
+   "title": "Holzmann Maschinen Formatkreissäge inkl. Formattisch TS250F_400V",
+   "ts": 1797009953,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/holzmann-maschinen-formatkreissaege-inkl-formattisch-ts250f-400v/3299574391-84-6593"
   },
   "kleinanzeigen:3315294717": {
    "status": "reject:model car / merchandise",
@@ -2794,6 +2812,18 @@
    "title": "Hot Wheels Team Transport Sets - Soarer, AE86, Lykan",
    "ts": 1796991523,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-87/m2475907939-hot-wheels-team-transport-sets-soarer-ae86-lykan"
+  },
+  "marktplaats:m2476021707": {
+   "status": "reject:model car / merchandise",
+   "title": "Hotwheel Toyota AE86 Sprinter Trueno",
+   "ts": 1797009967,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2476021707-hotwheel-toyota-ae86-sprinter-trueno"
+  },
+  "marktplaats:m2476040123": {
+   "status": "reject:model car / merchandise",
+   "title": "Kyosho First Mini-Z 1:28 Initial-D Sprinter Trueno AE86 WH/B",
+   "ts": 1797009967,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2476040123-kyosho-first-mini-z-1-28-initial-d-sprinter-trueno-ae86-wh-b"
   }
  },
  "sent": {
