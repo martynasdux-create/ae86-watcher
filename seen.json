@@ -191,6 +191,12 @@
    "ts": 1796894165,
    "url": "https://www.2dehands.be/v/auto-diversen/autosport-onderdelen/m2341807797-toyota-corolla-ae86-koni-sport-regelbare-schokbrekers"
   },
+  "2dehands:m2348802569": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Te koop, TOYOTA corolla 1.6 GT DOHC coupe (TE71)",
+   "ts": 1797085732,
+   "url": "https://www.2dehands.be/v/auto-s/toyota/m2348802569-te-koop-toyota-corolla-1-6-gt-dohc-coupe-te71"
+  },
   "2dehands:m2366665243": {
    "status": "reject:model car / merchandise",
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno Rood (2022)",
@@ -2962,6 +2968,12 @@
    "title": "Toyota Corolla AE86 Levin Red INNO64 1:64",
    "ts": 1797075322,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2476243349-toyota-corolla-ae86-levin-red-inno64-1-64"
+  },
+  "marktplaats:m2476310894": {
+   "status": "reject:no AE86 keyword",
+   "title": "KOPLAMP LINKS - NIEUW - TOYOTA COROLLA IV - E12 - E120",
+   "ts": 1797085718,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2476310894-koplamp-links-nieuw-toyota-corolla-iv-e12-e120"
   }
  },
  "sent": {
