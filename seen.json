@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 5,
+   "empty": 6,
    "fails": 0
   },
   "bazos.cz": {
@@ -1332,6 +1332,12 @@
    "title": "2026 HOT WHEELS 1:64 TOYOTA AE86 SPRINTER TRUENO",
    "ts": 1797095429,
    "url": "https://ostatni.bazos.cz/inzerat/227651946/2026-hot-wheels-164-toyota-ae86-sprinter-trueno.php"
+  },
+  "bazos.cz:227676859": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla 1.6 GLI 80 Kw.",
+   "ts": 1797116647,
+   "url": "https://auto.bazos.cz/inzerat/227676859/toyota-corolla-16-gli-80-kw.php"
   },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
@@ -7381,6 +7387,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/tren-para-criana-IDFURA8.html"
   },
+  "olx.pt:627141408": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Motor elétrico drt bmw z4",
+   "ts": 1797116619,
+   "url": "https://www.olx.pt/d/anuncio/motor-eltrico-drt-bmw-z4-IDGrq80.html"
+  },
   "olx.pt:628377704": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trotinete (Oxelo) Extensível em Altura com Travão traseiro",
@@ -8023,6 +8035,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-plus-IDJirSH.html"
   },
+  "olx.pt:669332586": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Comfort Plus",
+   "ts": 1797116619,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-plus-IDJirYS.html"
+  },
   "olx.pt:669490825": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Guarda-lamas esquerdo TOYOTA Corolla Compact (_E10_)",
@@ -8143,6 +8161,12 @@
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/audi-a6-sportback-e-tron-83-kwh-IDJmqex.html"
   },
+  "olx.pt:670328644": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Mazda CX-6e 78 kWh Takumi",
+   "ts": 1797116619,
+   "url": "https://www.olx.pt/d/anuncio/mazda-cx-6e-78-kwh-takumi-IDJmD6k.html"
+  },
   "olx.pt:670346635": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Mangas de eixo frente bmw e46 - e85 - e86 z4",
@@ -8208,6 +8232,12 @@
    "title": "Initial D AE86 Trueno Tomica Premium Drift Turn Stage",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/initial-d-ae86-trueno-tomica-premium-drift-turn-stage-IDJq8MQ.html"
+  },
+  "olx.pt:671238538": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 3008 1.5 BlueHDi Allure EAT8",
+   "ts": 1797116619,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-5-bluehdi-allure-eat8-IDJqrO2.html"
   },
   "olx.pt:671311264": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8286,6 +8316,12 @@
    "title": "Trotinete em bom estado",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-em-bom-estado-IDJuIhd.html"
+  },
+  "olx.pt:672283036": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Acessorio Phones Triton",
+   "ts": 1797116619,
+   "url": "https://www.olx.pt/d/anuncio/acessorio-phones-triton-IDJuPvM.html"
   },
   "olx.pt:672357955": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8407,6 +8443,12 @@
    "ts": 1797112887,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-8-hybrid-comfort-IDJzfJy.html"
   },
+  "olx.pt:673385740": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Comfort Plus",
+   "ts": 1797116619,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-plus-IDJzsok.html"
+  },
   "olx.pt:673400913": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Servidor 1U ASUS P8B-X + Xeon E3-1245 v2 + 16GB DDR3 ECC - sem PSU",
@@ -8497,6 +8539,12 @@
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/pisca-frente-direito-toyota-corolla-coup-ae86-IDJAEFN.html"
   },
+  "olx.pt:673679026": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Exclusive",
+   "ts": 1797116619,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-exclusive-IDJAGGK.html"
+  },
   "olx.pt:673709113": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla",
@@ -8520,6 +8568,12 @@
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Exclusive",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-exclusive-IDJBVQu.html"
+  },
+  "olx.pt:673982401": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Exclusive",
+   "ts": 1797116619,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-8-hybrid-exclusive-IDJBXBT.html"
   },
   "olx.pt:674054427": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9540,6 +9594,12 @@
    "title": "Hot Wheels Zamac Silver Series",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/hot-wheels-zamac-silver-series-IDk8HtL.html"
+  },
+  "olx.ro:298057748": {
+   "status": "reject:generic Corolla without a 1983-1987 year",
+   "title": "Mașini de Colecție",
+   "ts": 1797116605,
+   "url": "https://www.olx.ro/d/oferta/masini-de-colectie-IDkaCr2.html"
   },
   "olx.ro:298647742": {
    "status": "reject:price under 500 EUR (parts)",
