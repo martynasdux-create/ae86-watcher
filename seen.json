@@ -1007,6 +1007,18 @@
    "ts": 1797020481,
    "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2476086149-toyota-corolla-wrc-safari-98-carlos-sainz-collect-1-43"
   },
+  "2dehands:m2476158668": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Volkswagen Caddy 2.0 CR TDi AIRCO 1E EIGENAAR",
+   "ts": 1797064958,
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2476158668-volkswagen-caddy-2-0-cr-tdi-airco-1e-eigenaar"
+  },
+  "2dehands:m2476158693": {
+   "status": "reject:model car / merchandise",
+   "title": "INITIAL D 1/64 diorama",
+   "ts": 1797064958,
+   "url": "https://www.2dehands.be/v/verzamelen/beelden-en-beeldjes/m2476158693-initial-d-1-64-diorama"
+  },
   "kleinanzeigen:1480300287": {
    "status": "reject:model car / merchandise",
    "title": "CF Toys Corolla Levin gelb 1:61, CF 306",
@@ -1582,6 +1594,18 @@
    "title": "Toyota AE86GT oem Teta wheels",
    "ts": 1797014691,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86gt-oem-teta-wheels/3596572998-223-2370"
+  },
+  "kleinanzeigen:3596754461": {
+   "status": "reject:different Corolla model",
+   "title": "Toyota Trueno Corolla Liftback 1977 Betriebsanleitung Kombi Coupé",
+   "ts": 1797064926,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-trueno-corolla-liftback-1977-betriebsanleitung-kombi-coup-/3596754461-223-7505"
+  },
+  "kleinanzeigen:3596755275": {
+   "status": "reject:different Corolla model",
+   "title": "Toyota Corolla Liftback Trueno 1978 Betriebsanleitung Kombi Coupé",
+   "ts": 1797064926,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-liftback-trueno-1978-betriebsanleitung-kombi-coup-/3596755275-223-7505"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
