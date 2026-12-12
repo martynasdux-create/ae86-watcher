@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 2,
+   "empty": 3,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,8 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 2
+   "fails": 3,
+   "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -2771,6 +2772,12 @@
    "title": "neuer Kolbenkompressor Druckluftkompressor Airko Maxxi 5,5 D-270",
    "ts": 1796984575,
    "url": "https://www.kleinanzeigen.de/s-anzeige/neuer-kolbenkompressor-druckluftkompressor-airko-maxxi-5-5-d-270/2686869943-84-6798"
+  },
+  "kleinanzeigen:2718495610": {
+   "status": "reject:no AE86 keyword",
+   "title": "Anhängerkupplung Audi 80 (89) B3/8A 86-94  16361",
+   "ts": 1797104755,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/anhaengerkupplung-audi-80-89-b3-8a-86-94-16361/2718495610-223-17038"
   },
   "kleinanzeigen:2843428247": {
    "status": "reject:parts listing",
@@ -6456,6 +6463,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-team-transport-laweta-toyota-ae86-nie-sth-th-chase-prezent-dla-kolekcjonera-gift-CID88-ID1dcEAl.html"
   },
+  "olx.pl:1111388945": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Koła zimowe 5X100 Toyota PRIUS Good Year",
+   "ts": 1797104793,
+   "url": "https://www.olx.pl/d/oferta/kola-zimowe-5x100-toyota-prius-good-year-CID5-ID1ddh29.html"
+  },
   "olx.pl:1111446849": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Elite #16 Toyota Corolla Levin AE86 Custom nie RLC CHASE Premium",
@@ -8088,6 +8101,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/moeda-1968-d-luis-i-50-reis-1886-IDJmILG.html"
   },
+  "olx.pt:670541114": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Terreno para construção em urbanização",
+   "ts": 1797104810,
+   "url": "https://www.olx.pt/d/anuncio/terreno-para-construo-em-urbanizao-IDJnvng.html"
+  },
   "olx.pt:670625138": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trotinete Oxelo dobrável",
@@ -9293,6 +9312,30 @@
    "title": "Forra Interior Mala Farolim AE86 - Lado Condutor - LH",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/forra-interior-mala-farolim-ae86-lado-condutor-lh-IDJLdgt.html"
+  },
+  "olx.pt:676188645": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Comfort+P. Sport.  (Financiamento disponível)",
+   "ts": 1797104810,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-8-hybrid-comfort-p-sport-financiamento-disponvel-IDJLdyt.html"
+  },
+  "olx.pt:676198516": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Chassis Rack 4U 19\" 20 Bays / 16 Hot-Swap + HBA IT + SAS Expander",
+   "ts": 1797104810,
+   "url": "https://www.olx.pt/d/anuncio/chassis-rack-4u-19-20-bays-16-hot-swap-hba-it-sas-expander-IDJLg7G.html"
+  },
+  "olx.pt:676198591": {
+   "status": "reject:no AE86 keyword",
+   "title": "Servidor / Homelab 24 Cores 48 Threads 384GB ECC 10GbE Supermicro",
+   "ts": 1797104810,
+   "url": "https://www.olx.pt/d/anuncio/servidor-homelab-24-cores-48-threads-384gb-ecc-10gbe-supermicro-IDJLg8T.html"
+  },
+  "olx.pt:676198603": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla",
+   "ts": 1797104810,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-IDJLg95.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
