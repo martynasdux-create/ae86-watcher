@@ -1607,6 +1607,12 @@
    "ts": 1797064926,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-liftback-trueno-1978-betriebsanleitung-kombi-coup-/3596755275-223-7505"
   },
+  "kleinanzeigen:3596942744": {
+   "status": "reject:no AE86 keyword",
+   "title": "Granitspüle Spülbecken Küche inkl. Wasserhahn",
+   "ts": 1797075306,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/granitspuele-spuelbecken-kueche-inkl-wasserhahn/3596942744-86-3110"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -2926,6 +2932,24 @@
    "title": "Toyota Corolla Levin AE92 van Tarmac 1/64 Macau Race 1989",
    "ts": 1797070420,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2476171509-toyota-corolla-levin-ae92-van-tarmac-1-64-macau-race-1989"
+  },
+  "marktplaats:m2476217776": {
+   "status": "reject:model car / merchandise",
+   "title": "Hotwheels Toyota AE86",
+   "ts": 1797075322,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2476217776-hotwheels-toyota-ae86"
+  },
+  "marktplaats:m2476230749": {
+   "status": "reject:model car / merchandise",
+   "title": "Toyota Corolla coupe 1979 schaal 1:43",
+   "ts": 1797075322,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2476230749-toyota-corolla-coupe-1979-schaal-1-43"
+  },
+  "marktplaats:m2476243349": {
+   "status": "reject:model car / merchandise",
+   "title": "Toyota Corolla AE86 Levin Red INNO64 1:64",
+   "ts": 1797075322,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2476243349-toyota-corolla-ae86-levin-red-inno64-1-64"
   }
  },
  "sent": {
