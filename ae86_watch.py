@@ -29,7 +29,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from html import escape, unescape
 from pathlib import Path
-from urllib.parse import quote, urlencode, urljoin
+from urllib.parse import quote, urlencode, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -76,6 +76,7 @@ NOTIFY_TYPES = {"car", "shell", "unknown"}          # no "part": single parts ar
 
 MAX_PRICE_EUR = 12000            # skip ads asking more than this. With no price on the ad,
                                  # the title and text are searched for one ("Vraagprijs 14.500")
+MIN_PRICE_EUR = 500               # a stated price below this is treated as a part (0 = off)
 KEEP_ADS_WITHOUT_PRICE = True    # ads that state no price anywhere ("Bieden", "VB") are still sent
 SILENT_NOTIFICATIONS = True      # True = notifications just appear, no sound or vibration
 PART_PRICE_BELOW = 300           # outside the cars category, ads cheaper than this are parts
@@ -131,6 +132,7 @@ class Listing:
     photo_count: int | None = None
     seller_since_days: int | None = None
     reserved: bool = False
+    photo_required: bool = True      # False for sites whose pages we can't count photos on
 
     @property
     def key(self) -> str:
@@ -171,6 +173,44 @@ RE_WEAK_CONFLICT = words("compact", "fx", r"fx-?16", "gti", "gt-i", "limousine",
                          "sedan", "stufenheck", "diesel", "hybrid", "verso", "touring",
                          r"e9\d?", r"e1[0-2]\d?", "d-4d", r"vvt-?i", "auris")
 
+# ── words in other European languages (Polish, Nordic, Hungarian, Czech/Slovak, Romanian,
+#    Italian, Spanish, Portuguese, Russian/Ukrainian/Bulgarian). Added to the German/Dutch lists.
+INTL_WANTED = ("kupię", "kupie", "szukam", r"poszukuj\w+", "skup", r"kjøpes", r"ønskes kjøpt",
+               r"köpes", r"köper", r"søges", r"købes", "ostetaan", "keresek", "keresem", "koupím",
+               "koupim", "sháním", "hledám", "cumpăr", "cumpar", "caut", "cerco", "compro", "busco",
+               "procuro", "куплю", "ищу", "търся", "шукаю")
+INTL_TOY = (r"resorak\w*", r"modelik\w*", r"naklejk\w*", r"koszulk\w*", r"zabawk\w*", "modellbil",
+            "modelbil", r"leketøy", "leksak", r"legetøj", "pienoismalli", "lelu", "juliste",
+            r"modellautó", "makett", "poszter", r"autíčko", "macheta", r"jucări\w*", "jucarie",
+            "modellino", "giocattolo", "maqueta", "juguete", "miniatura", "brinquedo",
+            r"игрушк\w*", r"наклейк\w*", "модель")
+INTL_PARTS = (r"reflektor\w*", r"zderzak\w*", "felgi", "opony", "silnik", "skrzynia", "maska",
+              r"błotnik\w*", "drzwi", r"fotel\w*", "kierownica", "wydech", "zawieszenie",
+              r"hamulc\w*", r"chłodnic\w*", r"lusterk\w*", "felger", "dekk", r"lykt\w*",
+              r"støtfanger", "girkasse", r"fälgar", r"däck", r"strålkastare", r"växellåda",
+              r"stötfångare", "bakljus", r"fælge", "kofanger", "gearkasse", "vanteet", "renkaat",
+              "moottori", "vaihteisto", "puskuri", "ajovalo", "lokasuoja", "takavalo", r"kerék",
+              "felni", r"lökhárító", r"fényszóró", r"váltó", "disky", r"nárazník", r"světla",
+              r"převodovka", "prevodovka", "kapota", "jante", "faruri", r"capotă", "cerchi",
+              "paraurti", "fari", "motore", "llantas", "paragolpes", "faros", "jantes", "farol",
+              r"диски", r"двигатель", "бампер", "фары", "капот")
+INTL_GENERIC_PARTS = (r"części", "czesci", "deler", "delar", "osat", r"alkatrészek?", r"díly",
+                      "dily", "diely", "piese", "ricambi", "piezas", "recambios", r"peças", "pecas",
+                      "запчасти")
+INTL_SHELL = ("buda", "nadwozie", "do odbudowy", "szkielet", "kaross", "karosseri", "projektbil",
+              "prosjektbil", "prosjekt", "delbil", "kori", "projekti", r"karosszéria", "roncs",
+              "karoserie", r"kára", r"holá karoserie", "na renovaci", "k renovaci", "caroserie",
+              "proiect", "de restaurat", "scocca", "telaio", "da restaurare", "progetto",
+              r"carrocería", "chasis", "proyecto", "para restaurar", r"carroçaria", "projeto",
+              "кузов", "проект", "под восстановление")
+INTL_PAPERS = (r"przegląd", "zarejestrowany", "przebieg", "kjørbar", "eu-godkjent", "besiktigad",
+               "besiktning", "katsastus", "katsastettu", r"rekisteröity", "synet", "forgalmi",
+               r"műszaki", r"okmányok", "stk", r"technický průkaz", "talon", r"înmatriculat",
+               "inmatriculat", "revisione", "libretto", "immatricolata", "itv", "matriculado",
+               r"matrícula", r"inspeção")
+RE_WANTED_INTL = words(*INTL_WANTED)
+RE_TOY_INTL = words(*INTL_TOY)
+
 RE_WANTED = re.compile(
     r"^\W*(?:suche|ich suche|wir suchen|gesuch|wtb|looking for|gezocht|ik zoek|zoek|zoeken|"
     r"wanted|ankauf|kaufe|we buy|wij kopen|inkoop)\b|\b(?:gesucht|gezocht|wanted|ankauf|gesuch)\b")
@@ -188,6 +228,7 @@ RE_TOY = re.compile(
     r"lufterfrischer|slotcar|carrera)\b")
 
 RE_PART = words(
+    *INTL_PARTS,
     # German
     "scheinwerfer", r"r[üu]ckleuchten?", r"r[üu]cklichter?", "blinker", "felgen?", "reifen",
     r"r[äa]der", "radkappen?", r"motorhauben?", "haube", r"kotfl[üu]gel", r"sto[ßs]stangen?",
@@ -217,10 +258,11 @@ RE_PART = words(
 
 # "Teile" / "onderdelen" / "parts" alone says nothing: sellers list whole shells that way
 # (e.g. "Corolla AE86 Teile" showing two body shells), so those go to the photos.
-RE_GENERIC_PARTS = words("teile", "ersatzteile", "autoteile", "onderdelen", "parts",
+RE_GENERIC_PARTS = words(*INTL_GENERIC_PARTS, "teile", "ersatzteile", "autoteile", "onderdelen", "parts",
                          "konvolut", "teilepaket", "sammlung", "lot")
 
 RE_SHELL = words(
+    *INTL_SHELL,
     "karossen?", "rohkarossen?", "karosserien?", "rohbau", "projekt", "projektauto",
     "projektfahrzeug", "restaurationsobjekt", "restaurierungsobjekt", "restaurationsprojekt",
     r"restaurations?fahrzeug", "scheunenfund", r"teiletr[äa]ger", "teilespender",
@@ -241,6 +283,7 @@ RE_CAR = words(       # words that suggest a whole car (stops "part" guesses, wh
 
 # Paperwork / road-legal words: in a description these mean a whole car is being sold
 RE_CAR_PAPERS = words(
+    *INTL_PAPERS,
     r"t[üu]v", r"h-?kennzeichen", "fahrbereit", "zugelassen", "angemeldet", "abgemeldet",
     "erstzulassung", "baujahr", "apk", "kenteken", "kentekenbewijs", "rijklaar", "papiere",
     "fahrzeugbrief", r"kfz-?brief", "zulassungsbescheinigung", r"fahrgestell(?:nummer)?",
@@ -271,7 +314,8 @@ RE_SCAM = re.compile("|".join([
 
 RE_YEAR_CONTEXT = re.compile(
     r"(?:\bez\b|erstzulassung|baujahr|\bbj\.?|bouwjaar|first registration|registered|"
-    r"model ?year|modelljahr)\s*:?\s*(?:\d{1,2}\s*[./-]\s*)?((?:19[5-9]|20[0-3])\d)")
+    r"model ?year|modelljahr|rok produkcji|årsmodell|modellår|årsmodel|vuosimalli|évjárat|"
+    r"rok výroby|ročník|an fabrica[tţț]ie|anno|año|ano)\s*:?\s*(?:\d{1,2}\s*[./-]\s*)?((?:19[5-9]|20[0-3])\d)")
 
 
 def year_in_text(text: str) -> int | None:
@@ -288,9 +332,9 @@ def evaluate(l: Listing) -> tuple[bool, str, str]:
     t = norm(l.title)
     full = t + " \n " + norm(l.description)
 
-    if RE_WANTED.search(t):
+    if RE_WANTED.search(t) or RE_WANTED_INTL.search(t):
         return False, "wanted ad", ""
-    if l.category == "toy" or RE_TOY.search(t):
+    if l.category == "toy" or RE_TOY.search(t) or RE_TOY_INTL.search(t):
         return False, "model car / merchandise", ""
 
     strong_title = bool(RE_STRONG.search(t))
@@ -363,6 +407,10 @@ def too_expensive(l: Listing) -> bool:
     return bool(MAX_PRICE_EUR and l.price_eur and l.price_eur > MAX_PRICE_EUR)
 
 
+def too_cheap(l: Listing) -> bool:
+    return bool(MIN_PRICE_EUR and l.price_eur is not None and 0 < l.price_eur < MIN_PRICE_EUR)
+
+
 def prefilter(l: Listing) -> str:
     """Quick decision from the search-result card: 'detail' (open the ad) or 'reject:<why>'."""
     t = norm(l.title)
@@ -371,6 +419,8 @@ def prefilter(l: Listing) -> str:
         return "reject:other Toyota model"
     if too_expensive(l):
         return f"reject:price over {MAX_PRICE_EUR} EUR"
+    if too_cheap(l):
+        return f"reject:price under {MIN_PRICE_EUR} EUR (parts)"
     ok, reason, _ = evaluate(l)
     if not ok and reason != "no AE86 keyword":       # the keyword may be in the full text
         return "reject:" + reason
@@ -988,10 +1038,334 @@ class MobileDe:
         return True
 
 
+# ═══════════════════════════ more countries (new) ═══════════════════════════
+# Approximate rates to EUR - only used to apply the price limit to other currencies.
+EUR_RATES = {"EUR": 1.0, "PLN": 0.235, "SEK": 0.09, "NOK": 0.085, "DKK": 0.134, "CZK": 0.041,
+             "HUF": 0.0025, "RON": 0.20, "BGN": 0.51, "CHF": 1.07, "UAH": 0.022}
+CURRENCY_WORDS = {"zł": "PLN", "pln": "PLN", "nok": "NOK", "sek": "SEK", "dkk": "DKK", "kč": "CZK",
+                  "czk": "CZK", "ft": "HUF", "huf": "HUF", "lei": "RON", "ron": "RON", "лв": "BGN",
+                  "bgn": "BGN", "chf": "CHF", "€": "EUR", "eur": "EUR", "euro": "EUR",
+                  "uah": "UAH", "грн": "UAH"}
+_NUM = r"(\d{1,3}(?:[ .  ]\d{3})+|\d+)(?:[.,]\d{1,2})?"
+_NOT_LETTER = r"(?![^\W\d_])"
+RE_MONEY = re.compile(_NUM + r"(?:\s*(?:,-|:-))?\s*(zł|pln|nok|sek|dkk|kč|czk|ft|huf|lei|ron|лв|bgn|"
+                      r"chf|€|euro?|uah|грн|kr)\.?" + _NOT_LETTER, re.I)
+RE_MONEY_BARE = re.compile(_NUM + r"\s*(?:,-|:-)")           # "29.900,-": the site's own currency
+RE_MONEY_PREFIX = re.compile(r"(€|eur|chf|kr)\.?\s*" + _NUM, re.I)
+
+
+def parse_money(text: str, default_cur: str = "EUR") -> tuple[str, float | None]:
+    """'15 900 zł' -> ('15 900 zł (≈ € 3.737)', 3736.5). Empty when no price is found."""
+    text = text or ""
+    m = RE_MONEY.search(text)
+    if m:
+        number, unit = m.group(1), m.group(2)
+    else:
+        m = RE_MONEY_PREFIX.search(text)
+        if m:
+            unit, number = m.group(1), m.group(2)
+        else:
+            m = RE_MONEY_BARE.search(text)
+            if not m:
+                return "", None
+            unit, number = default_cur, m.group(1)
+    cur = CURRENCY_WORDS.get(unit.lower(), default_cur)
+    value = float(re.sub(r"[ .  ]", "", number))
+    if value <= 0:
+        return "", None
+    eur = value * EUR_RATES.get(cur, 1.0)
+    label = re.sub(r"\s+", " ", m.group(0)).strip()
+    if cur != "EUR":
+        label += f" (≈ € {eur:,.0f})".replace(",", ".")
+    return label, eur
+
+
+RE_CARD_MONTH_YEAR = re.compile(r"(?<!\d)(?:0?[1-9]|1[0-2])\s*/\s*((?:19|20)\d{2})(?!\d)")
+RE_STANDALONE_YEAR = re.compile(r"(?<![\d.,/])(19[5-9]\d|20[0-3]\d)(?!\d|[ .,]\d{3}\b|\s*(?:zł|kr|€|kč|ft))")
+
+
+def year_from_card(text: str, standalone: bool = False) -> int | None:
+    m = RE_CARD_MONTH_YEAR.search(text or "")
+    if m:
+        return int(m.group(1))
+    y = year_in_text(text or "")
+    if y:
+        return y
+    if standalone:
+        m = RE_STANDALONE_YEAR.search(text or "")
+        if m:
+            return int(m.group(1))
+    return None
+
+
+def slug_title(url: str) -> str:
+    """The ad title as written in the link: /d/ae86-levin-1985-ID123.html -> 'ae86 levin 1985'."""
+    parts = [p for p in urlparse(url).path.split("/") if p]
+    slugs = [p for p in parts if re.search(r"[-_]", p) and re.search(r"[A-Za-z]{2}", p)]
+    best = (max(slugs, key=lambda p: len(re.sub(r"[^A-Za-z]", "", p))) if slugs else
+            next((p for p in reversed(parts) if not p.isdigit()), ""))
+    best = re.sub(r"\.(?:html?|php|aspx?)$", "", best)
+    best = re.sub(r"[-_]?[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", "", best)
+    best = re.sub(r"[-_]ID[A-Za-z0-9]+$|[-_]\d{5,}$", "", best)
+    return re.sub(r"[-_+]+", " ", best).strip()
+
+
+def _img_url(img) -> str:
+    for attr in ("src", "data-src", "data-lazy-src"):
+        u = img.get(attr) or ""
+        if u.startswith(("http", "//")) and not u.endswith(".svg"):
+            return u
+    ss = img.get("srcset") or img.get("data-srcset") or ""
+    u = ss.split(",")[0].strip().split(" ")[0] if ss else ""
+    return u if u.startswith(("http", "//")) else ""
+
+
+def parse_link_cards(html: str, base: str, link_re: re.Pattern, site: str, currency: str = "EUR",
+                     category: str = "", standalone_year: bool = False) -> list[Listing]:
+    """Find ads on any server-rendered search page by the pattern of their links, and read
+    title, price, year and photo from the card around each link."""
+    soup = BeautifulSoup(html, "html.parser")
+    cards: dict[str, dict] = {}
+    for a in soup.find_all("a", href=True):
+        m = link_re.search(a["href"])
+        if m:
+            c = cards.setdefault(m.group(1), {"a": [], "url": urljoin(base, a["href"]).split("#")[0]})
+            c["a"].append(a)
+    out = []
+    for ad_id, c in cards.items():
+        box = c["a"][0]
+        for _ in range(6):                      # climb to the card that holds only this ad
+            parent = box.parent
+            if parent is None or parent.name in ("body", "html", "[document]"):
+                break
+            others = {mm.group(1) for aa in parent.find_all("a", href=True)
+                      if (mm := link_re.search(aa["href"]))} - {ad_id}
+            if others:
+                break
+            box = parent
+        text = box.get_text(" ", strip=True)
+        title = next((h.get_text(" ", strip=True) for h in box.find_all(["h2", "h3", "h4"])
+                      if good_title(h.get_text(" ", strip=True))), "")
+        if not title:
+            texts = [a.get_text(" ", strip=True) for a in c["a"]]
+            texts = [t for t in texts if good_title(t) and len(t) <= 120]
+            title = max(texts, key=len) if texts else ""
+        if not title:
+            title = next((im["alt"].strip() for im in box.find_all("img", alt=True)
+                          if good_title(im["alt"]) and len(im["alt"]) <= 120), "")
+        title = title or slug_title(c["url"])
+        price, eur = parse_money(text, currency)
+        photo = next((u for u in (_img_url(im) for im in box.find_all("img")) if u), "")
+        out.append(Listing(site=site, id=ad_id, url=c["url"], title=title[:160], price=price,
+                           price_eur=eur, year=year_from_card(text, standalone_year),
+                           category=category, photos=[photo] if photo else [],
+                           photo_required=False))
+    return out
+
+
+def _ld_dicts(soup):
+    """Every dict inside the page's JSON-LD blocks."""
+    for s in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(s.string or s.get_text() or "", strict=False)
+        except ValueError:
+            continue
+        stack = [data]
+        while stack:
+            d = stack.pop()
+            if isinstance(d, list):
+                stack.extend(d)
+            elif isinstance(d, dict):
+                yield d
+                stack.extend(v for v in d.values() if isinstance(v, (dict, list)))
+
+
+def parse_generic_detail(html: str, l: Listing, currency: str = "EUR") -> None:
+    """Description, photos and price from an ad page: JSON-LD, og: / meta tags, or a
+    description element. Page menus are not used (they would look like part lists)."""
+    soup = BeautifulSoup(html, "html.parser")
+    descs, photos = [], []
+    for d in _ld_dicts(soup):
+        if isinstance(d.get("description"), str):
+            descs.append(d["description"])
+        img = d.get("image")
+        for u in (img if isinstance(img, list) else [img]):
+            u = (u.get("url") or u.get("contentUrl")) if isinstance(u, dict) else u
+            if isinstance(u, str) and u.startswith(("http", "//")):
+                photos.append(u)
+        if l.price_eur is None and d.get("price") not in (None, "") and d.get("priceCurrency"):
+            try:
+                amount = float(str(d["price"]).replace(",", "."))
+            except ValueError:
+                amount = 0
+            cur = str(d["priceCurrency"]).upper()
+            if amount > 0:
+                l.price_eur = amount * EUR_RATES.get(cur, 1.0)
+                l.price = f"{amount:,.0f} {cur}".replace(",", ".")
+    for sel in ('meta[property="og:description"]', 'meta[name="description"]'):
+        el = soup.select_one(sel)
+        if el and el.get("content"):
+            descs.append(el["content"])
+    for sel in ('[itemprop="description"]', '[data-testid*="description"]', '[class*="description"]'):
+        el = soup.select_one(sel)
+        if el and len(el.get_text(strip=True)) >= 40:
+            descs.append(el.get_text("\n", strip=True))
+            break
+    for el in soup.select('meta[property="og:image"]'):
+        if el.get("content"):
+            photos.append(el["content"])
+    best = max((BeautifulSoup(d, "html.parser").get_text("\n", strip=True) for d in descs),
+               key=len, default="")
+    if len(best) > len(l.description):
+        l.description = best
+    photos = unique_by_path(photos)
+    if photos:
+        l.photos = photos[:30]
+        l.photo_count = len(photos) if len(photos) >= 3 else None
+    if l.price_eur is None:                      # "Preis: 4.500 €" written in the text
+        label, eur = parse_money(" ".join(descs[:2]), currency)
+        if eur:
+            l.price, l.price_eur = label, eur
+
+
+class UrlSite:
+    """A site whose search page is plain server-rendered HTML. Ads are found by link pattern."""
+    full_page = 1                # any result means "there may be a next page" (first visit reads 3)
+    experimental = True
+    empty_ok = True
+
+    def __init__(self, name: str, base: str, url: str, link_re: str, currency: str = "EUR",
+                 queries: list[str] | None = None, category: str = "",
+                 standalone_year: bool = False):
+        self.name, self.base, self.url = name, base, url
+        self.link_re, self.currency = re.compile(link_re), currency
+        self.queries = queries or ["ae86", "corolla gt"]
+        self.category, self.standalone_year = category, standalone_year
+
+    def search(self, f: Fetcher, query: str, page: int) -> list[Listing]:
+        if page > 1 and "{p}" not in self.url:
+            return []                            # this site's address has no page number
+        url = self.base + self.url.format(q=quote(query), p=page)
+        r = f.get(url, self.name)
+        if r is None:
+            return []
+        return parse_link_cards(r.text, self.base, self.link_re, self.name, self.currency,
+                                self.category, self.standalone_year)
+
+    def details(self, f: Fetcher, l: Listing) -> bool:
+        r = f.get(l.url, self.name)
+        if r is None:
+            return False
+        parse_generic_detail(r.text, l, self.currency)
+        return True
+
+
+# OLX (Poland, Romania, Bulgaria, Portugal): one shared system with a public search feed
+def parse_olx_item(x: dict, site: str, base: str, currency: str) -> Listing | None:
+    ad_id, url = str(x.get("id") or ""), x.get("url") or ""
+    if not ad_id or not url:
+        return None
+    price, eur, year = "", None, None
+    for p in x.get("params") or []:
+        key, v = str(p.get("key", "")).lower(), p.get("value")
+        if key == "price" and isinstance(v, dict) and isinstance(v.get("value"), (int, float)):
+            cur = str(v.get("currency") or currency).upper()
+            if v["value"] > 0:
+                eur = float(v["value"]) * EUR_RATES.get(cur, 1.0)
+                price = f"{v['value']:,.0f} {cur}".replace(",", ".")
+                if cur != "EUR":
+                    price += f" (≈ € {eur:,.0f})".replace(",", ".")
+        elif key in ("year", "rok", "an", "ano", "year_of_production", "an_fabricatie") and v:
+            m = re.search(r"(19|20)\d{2}", json.dumps(v))
+            year = int(m.group(0)) if m else year
+    photos = [re.sub(r"\{width\}x\{height\}", "800x600", ph["link"])
+              for ph in x.get("photos") or [] if isinstance(ph, dict) and ph.get("link")]
+    loc = x.get("location") or {}
+    where = ", ".join(v for v in ((loc.get("city") or {}).get("name"),
+                                  (loc.get("region") or {}).get("name")) if v)
+    return Listing(site=site, id=ad_id, url=url, title=x.get("title") or "",
+                   description=BeautifulSoup(x.get("description") or "", "html.parser")
+                   .get_text(" ", strip=True), price=price, price_eur=eur, location=where,
+                   year=year, photos=photos, photo_count=len(photos))
+
+
+class OlxSite:
+    full_page = 40
+    experimental = True
+    empty_ok = True
+
+    def __init__(self, name: str, base: str, currency: str):
+        self.name, self.base, self.currency = name, base, currency
+        self.queries = ["ae86", "corolla gt", "trueno"]
+
+    def search(self, f: Fetcher, query: str, page: int) -> list[Listing]:
+        params = {"offset": (page - 1) * 40, "limit": 40, "query": query,
+                  "sort_by": "created_at:desc"}
+        r = f.get(f"{self.base}/api/v1/offers/?{urlencode(params)}", self.name,
+                  accept="application/json")
+        if r is None:
+            return []
+        return [l for l in (parse_olx_item(x, self.name, self.base, self.currency)
+                            for x in r.json().get("data") or []) if l]
+
+    def details(self, f: Fetcher, l: Listing) -> bool:
+        return True                              # the search feed already has the full text
+
+
+_UUID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+_RECOMMERCE = r"/(?:recommerce/forsale|mobility)/item/(\d+)"
+NEW_SITE_FACTORY = {
+    "olx.pl": lambda: OlxSite("olx.pl", "https://www.olx.pl", "PLN"),
+    "olx.ro": lambda: OlxSite("olx.ro", "https://www.olx.ro", "RON"),
+    "olx.bg": lambda: OlxSite("olx.bg", "https://www.olx.bg", "BGN"),
+    "olx.pt": lambda: OlxSite("olx.pt", "https://www.olx.pt", "EUR"),
+    "otomoto.pl": lambda: UrlSite(
+        "otomoto.pl", "https://www.otomoto.pl",
+        "/osobowe/toyota/corolla?search%5Bfilter_enum_generation%5D=gen-v-1983"
+        "&search%5Border%5D=created_at_first%3Adesc&page={p}", r"[-_]ID([A-Za-z0-9]+)\.html",
+        "PLN", ["corolla"], category="car", standalone_year=True),
+    "autoscout24": lambda: UrlSite(
+        "autoscout24", "https://www.autoscout24.com",
+        "/lst/toyota/corolla?atype=C&fregfrom=1983&fregto=1987&sort=age&desc=1"
+        "&cy=D%2CA%2CB%2CE%2CF%2CI%2CL%2CNL&page={p}",
+        r"/(?:offers|angebote|offerte|aanbod|offres|ofertas)/([\w-]*" + _UUID + ")", "EUR",
+        ["corolla"], category="car"),
+    "finn.no": lambda: UrlSite("finn.no", "https://www.finn.no",
+                               "/recommerce/forsale/search?q={q}&sort=PUBLISHED_DESC&page={p}",
+                               _RECOMMERCE, "NOK"),
+    "blocket.se": lambda: UrlSite("blocket.se", "https://www.blocket.se",
+                                  "/recommerce/forsale/search?q={q}&sort=PUBLISHED_DESC&page={p}",
+                                  _RECOMMERCE, "SEK"),
+    "tori.fi": lambda: UrlSite("tori.fi", "https://www.tori.fi",
+                               "/recommerce/forsale/search?q={q}&page={p}", _RECOMMERCE, "EUR"),
+    "dba.dk": lambda: UrlSite("dba.dk", "https://www.dba.dk",
+                              "/recommerce/forsale/search?q={q}&sort=PUBLISHED_DESC&page={p}",
+                              _RECOMMERCE, "DKK"),
+    "jofogas.hu": lambda: UrlSite("jofogas.hu", "https://www.jofogas.hu",
+                                  "/magyarorszag?q={q}&o={p}", r"_(\d{6,})\.htm", "HUF"),
+    "bazos.cz": lambda: UrlSite(
+        "bazos.cz", "https://www.bazos.cz",
+        "/search.php?hledat={q}&hlokalita=&humkreis=25&cenaod=&cenado=&Submit=Hledat&kitx=ano",
+        r"/inzerat/(\d+)/", "CZK"),
+    "bazos.sk": lambda: UrlSite(
+        "bazos.sk", "https://www.bazos.sk",
+        "/search.php?hledat={q}&hlokalita=&humkreis=25&cenaod=&cenado=&Submit=Hladat&kitx=ano",
+        r"/inzerat/(\d+)/", "EUR"),
+    "willhaben.at": lambda: UrlSite(
+        "willhaben.at", "https://www.willhaben.at",
+        "/iad/kaufen-und-verkaufen/marktplatz?keyword={q}&sort=1&page={p}",
+        r"/iad/(?:kaufen-und-verkaufen|gebrauchtwagen)/d/(?:[\w-]+/)*?[\w-]*?-(\d{6,})/", "EUR"),
+}
+ALL_SITES += list(NEW_SITE_FACTORY)
+SITE_DISPLAY.update({n: n for n in NEW_SITE_FACTORY})
+SITE_DISPLAY["autoscout24"] = "AutoScout24"
+
+
 def make_sites(names: list[str]):
     factory = {"kleinanzeigen": Kleinanzeigen, "mobile.de": MobileDe,
                "marktplaats": lambda: Marktplaats("marktplaats", "https://www.marktplaats.nl"),
-               "2dehands": lambda: Marktplaats("2dehands", "https://www.2dehands.be")}
+               "2dehands": lambda: Marktplaats("2dehands", "https://www.2dehands.be"),
+               **NEW_SITE_FACTORY}
     return [factory[n]() for n in names]
 
 
@@ -1275,10 +1649,12 @@ def assess(l: Listing, f: Fetcher, state: dict) -> tuple[Alert | None, str]:
     fill_price_from_text(l)
     if too_expensive(l):
         return None, f"price over {MAX_PRICE_EUR} EUR"
+    if too_cheap(l):
+        return None, f"price under {MIN_PRICE_EUR} EUR (parts)"
     if l.price_eur is None and not KEEP_ADS_WITHOUT_PRICE:
         return None, "no price stated"
     n_photos = l.photo_count if l.photo_count is not None else len(l.photos)
-    if n_photos < MIN_PHOTOS:
+    if n_photos < MIN_PHOTOS and l.photo_required:
         return None, "no photos"
     kind = classify(l)
     if kind not in NOTIFY_TYPES:
@@ -1320,10 +1696,19 @@ def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool 
     already_on_phone = set() if seed else notifier.recent_links()
     if first:
         log("First run: reading a few pages per search to catch what's already listed")
+    state.setdefault("sites_ok", [])
+    news: dict[str, list[str]] = {"ok": [], "blocked": [], "empty": []}
     for site in make_sites(site_names):
         if time.time() > deadline:
             log("Time limit for this check reached; the other sites come next run")
             break
+        experimental = getattr(site, "experimental", False)
+        trial = experimental and site.name not in state["sites_ok"]   # not proven to work yet
+        h = state["health"].get(site.name) or {}
+        if trial and h.get("fails", 0) >= 3 and time.time() < h.get("retry_at", 0):
+            log(f"{site.name}: couldn't be read earlier; trying again later")
+            continue
+        site_pages = FIRST_RUN_PAGES if (first or trial) else PAGES_PER_RUN
         found: dict[str, Listing] = {}
         got_results, problems, out_of_time = False, [], False
         for query in site.queries:
@@ -1331,7 +1716,7 @@ def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool 
                 out_of_time = True
                 break
             stop_site = False
-            for page in range(1, pages + 1):
+            for page in range(1, site_pages + 1):
                 try:
                     items = site.search(fetcher, query, page)
                 except Blocked as e:
@@ -1341,7 +1726,7 @@ def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool 
                 except Exception as e:  # noqa: BLE001
                     problems.append(f"'{query}': {type(e).__name__}: {e}")
                     break
-                got_results |= bool(items)
+                got_results |= bool(items) or getattr(site, "empty_ok", False)
                 for it in items:
                     found.setdefault(it.key, it)
                 if len(items) < site.full_page:
@@ -1349,7 +1734,27 @@ def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool 
             if stop_site:
                 break
         if not (out_of_time and not got_results):
-            record_health(state, site.name, got_results, "; ".join(problems)[:300] or "no results", notifier)
+            if trial:
+                # a new site: no alarm of its own, one summary message for all new sites instead
+                th = state["health"].setdefault(site.name, {"fails": 0, "alerted": False})
+                if got_results:
+                    th.update(fails=0, alerted=False)
+                    if found:
+                        state["sites_ok"].append(site.name)
+                        news["ok"].append(f"{SITE_DISPLAY.get(site.name, site.name)} ({len(found)} ads read)")
+                    else:
+                        th["empty"] = th.get("empty", 0) + 1
+                        if th["empty"] == 4:
+                            news["empty"].append(SITE_DISPLAY.get(site.name, site.name))
+                else:
+                    th["fails"] += 1
+                    log(f"{site.name}: check failed ({'; '.join(problems)[:200]}), {th['fails']} in a row")
+                    if th["fails"] >= 3:
+                        th["retry_at"] = time.time() + 12 * 3600
+                        if th["fails"] == 3:
+                            news["blocked"].append(SITE_DISPLAY.get(site.name, site.name))
+            else:
+                record_health(state, site.name, got_results, "; ".join(problems)[:300] or "no results", notifier)
 
         new = [l for k, l in found.items() if k not in state["seen"]]
         log(f"{site.name}: {len(found)} results, {len(new)} new")
@@ -1406,6 +1811,17 @@ def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool 
             else:                                     # not sent: retry next run
                 state["hashes"].pop(l.key, None)
                 state["texts"].pop(l.key, None)
+    if not seed and any(news.values()):
+        lines = []
+        if news["ok"]:
+            lines.append("Now being checked: " + ", ".join(news["ok"]) + ".")
+        if news["blocked"]:
+            lines.append("Can't be read from this server (blocked or changed), skipped for now: "
+                         + ", ".join(news["blocked"]) + ".")
+        if news["empty"]:
+            lines.append("Answers, but never shows any ads (page layout may not be readable): "
+                         + ", ".join(news["empty"]) + ".")
+        notifier.send("AE86 watcher: new sites", "\n".join(lines))
     state["initialized"] = True
     return sent
 
