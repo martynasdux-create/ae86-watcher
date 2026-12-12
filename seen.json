@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 1,
+   "empty": 2,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 1
+   "fails": 2
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -3372,6 +3372,12 @@
    "ts": 1797094761,
    "url": "https://www.kleinanzeigen.de/s-anzeige/-the-new-infinity-asus-padfone-a86-32gb-2-in-1-set-2x-tablet/3597421165-173-5656"
   },
+  "kleinanzeigen:3597475079": {
+   "status": "reject:no AE86 keyword",
+   "title": "Corolla AE82 GT hatchback",
+   "ts": 1797098471,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/corolla-ae82-gt-hatchback/3597475079-223-719"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -4733,6 +4739,18 @@
    "title": "achterlichten toyota ke70 coupe",
    "ts": 1797094780,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2476389072-achterlichten-toyota-ke70-coupe"
+  },
+  "marktplaats:m2476395768": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Originele TRD All Parts Catalogus Vol.5.1 Toyota",
+   "ts": 1797098486,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-boeken/m2476395768-originele-trd-all-parts-catalogus-vol-5-1-toyota"
+  },
+  "marktplaats:m2476396099": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hachimaru Hero Vol.50 Japans automagazine JDM 80s 90s",
+   "ts": 1797098486,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-boeken/m2476396099-hachimaru-hero-vol-50-japans-automagazine-jdm-80s-90s"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -6228,6 +6246,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID1cIM8y.html"
   },
+  "olx.pl:1104174665": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Płyta winyl włoskiego piosenkarza Adriano Celentano",
+   "ts": 1797098510,
+   "url": "https://www.olx.pl/d/oferta/plyta-winyl-wloskiego-piosenkarza-adriano-celentano-CID751-ID1cJ0gN.html"
+  },
   "olx.pl:1104239365": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Toyota Ae86 Sprinter Trueno",
@@ -6473,6 +6497,12 @@
    "title": "Toyota Corolla Jedyna taka w polsce zobacz",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-jedyna-taka-w-polsce-zobacz-CID5-ID1dnsNs.html"
+  },
+  "olx.pl:1114106850": {
+   "status": "reject:no AE86 keyword",
+   "title": "Ford Mustang Ford Mustang GT Premium / Manual",
+   "ts": 1797098510,
+   "url": "https://www.olx.pl/d/oferta/ford-mustang-ford-mustang-gt-premium-manual-CID5-ID1doG5k.html"
   },
   "olx.pl:1114647372": {
    "status": "reject:price under 500 EUR (parts)",
@@ -6900,6 +6930,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/felgi-r16-5x114-3-nissan-altima-juke-qashqai-x-trail-jeep-compass-i-CID5-IDQ19br.html"
   },
+  "olx.pl:768646602": {
+   "status": "reject:generic Corolla without a 1983-1987 year",
+   "title": "FELGI R17 5x114,3 Kia Sportage IV 4 QL Venga Soul Carens Carnival Ceed",
+   "ts": 1797098510,
+   "url": "https://www.olx.pl/d/oferta/felgi-r17-5x114-3-kia-sportage-iv-4-ql-venga-soul-carens-carnival-ceed-CID5-IDQ1a5Q.html"
+  },
   "olx.pl:768646651": {
    "status": "reject:generic Corolla without a 1983-1987 year",
    "title": "FELGI R17 5x114,3 Renault Fluence Talisman Arkana I Subaru Levorg",
@@ -7025,6 +7061,12 @@
    "title": "1:18 Otto Toyota Sprinter Trueno AE86 1985 OT444",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/118-otto-toyota-sprinter-trueno-ae86-1985-ot444-CID4042-ID104o8d.html"
+  },
+  "olx.pl:921056307": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Rower GT 29 cali",
+   "ts": 1797098510,
+   "url": "https://www.olx.pl/d/oferta/rower-gt-29-cali-CID767-ID10kEOT.html"
   },
   "olx.pl:931955218": {
    "status": "reject:price under 500 EUR (parts)",
