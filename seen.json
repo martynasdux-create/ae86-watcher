@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 4,
+   "empty": 5,
    "fails": 0
   },
   "bazos.cz": {
@@ -3391,6 +3391,18 @@
    "ts": 1797108942,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-gr86-hachi-roku-spielzeugauto-ultra-rare/3597577105-23-8341"
   },
+  "kleinanzeigen:3597617269": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels XL Toyota AE86",
+   "ts": 1797112825,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-xl-toyota-ae86/3597617269-23-2437"
+  },
+  "kleinanzeigen:3597627784": {
+   "status": "reject:no AE86 keyword",
+   "title": "Dunstabzug, Dunstabzugshaube, Abzug",
+   "ts": 1797112825,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/dunstabzug-dunstabzugshaube-abzug/3597627784-86-6150"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -5755,6 +5767,12 @@
    "ts": 1797108982,
    "url": "https://www.olx.pl/d/oferta/termowentylator-CID99-ID19qkgv.html"
   },
+  "olx.pl:1055399047": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797112864,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID19qlwh.html"
+  },
   "olx.pl:1059164596": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kurtyna powietrzna FERONO FK120Z",
@@ -7321,6 +7339,12 @@
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/pastilhas-carbon-ceramic-brembo-aprilia-beta-gilera-malaguti-IDDGmeE.html"
   },
+  "olx.pt:588218208": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vestido de cerimónia",
+   "ts": 1797112887,
+   "url": "https://www.olx.pt/d/anuncio/vestido-de-cerimnia-IDDO6qs.html"
+  },
   "olx.pt:588439380": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "1:64 hot wheels real riders e packs ferrari. Team transport",
@@ -8371,6 +8395,18 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-IDJytqM.html"
   },
+  "olx.pt:673337068": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Comfort",
+   "ts": 1797112887,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-8-hybrid-comfort-IDJzfJi.html"
+  },
+  "olx.pt:673337084": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Comfort",
+   "ts": 1797112887,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-8-hybrid-comfort-IDJzfJy.html"
+  },
   "olx.pt:673400913": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Servidor 1U ASUS P8B-X + Xeon E3-1245 v2 + 16GB DDR3 ECC - sem PSU",
@@ -9348,6 +9384,12 @@
    "title": "Toyota Corolla 1.8 Hybrid Comfort+P. Sport.  (Financiamento disponível)",
    "ts": 1797104810,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-8-hybrid-comfort-p-sport-financiamento-disponvel-IDJLdyt.html"
+  },
+  "olx.pt:676196122": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Comfort+P.Sport",
+   "ts": 1797112887,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-8-hybrid-comfort-p-sport-IDJLfw4.html"
   },
   "olx.pt:676198516": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11257,6 +11299,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae86-sprinter-trueno-1044794715/"
   },
+  "willhaben.at:1082799292": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "C&A Pyjama 86",
+   "ts": 1797112920,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-pyjama-86-1082799292/"
+  },
   "willhaben.at:1132158446": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Böschungsmulcher GEO AGF-180",
@@ -11274,6 +11322,12 @@
    "title": "K&N Konischer Sportluftfilter (Pilzluftfilter",
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/k-n-konischer-sportluftfilter-pilzluftfilter-1198528092/"
+  },
+  "willhaben.at:1199051752": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Neuwertige Originale OZ Felgen 19Zoll 5x100 ET38",
+   "ts": 1797112920,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/neuwertige-originale-oz-felgen-19zoll-5x100-et38-1199051752/"
   },
   "willhaben.at:1199968997": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11376,6 +11430,12 @@
    "title": "Bekleidungsset Hosen - Größe 80",
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bekleidungsset-hosen-groesse-80-1935202072/"
+  },
+  "willhaben.at:1940938764": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "4 Pullover Jungs 80",
+   "ts": 1797112920,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/4-pullover-jungs-80-1940938764/"
   },
   "willhaben.at:1949811082": {
    "status": "reject:price under 500 EUR (parts)",
