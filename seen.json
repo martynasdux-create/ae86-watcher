@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 16,
+   "empty": 17,
    "fails": 0
   },
   "bazos.cz": {
@@ -157,19 +157,19 @@
   },
   "blocket.se": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "dba.dk": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "finn.no": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 0,
+   "fails": 1,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -3499,6 +3499,12 @@
    "ts": 1797177459,
    "url": "https://www.kleinanzeigen.de/s-anzeige/initial-d-toyota-ae86-wireless-mouse/3598383220-23-423"
   },
+  "kleinanzeigen:3598527145": {
+   "status": "reject:model car / merchandise",
+   "title": "Ottomobile 1:18 Radsatz Toyota AE86 RWB",
+   "ts": 1797181351,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ottomobile-1-18-radsatz-toyota-ae86-rwb/3598527145-249-1457"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -6547,11 +6553,23 @@
    "ts": 1797177498,
    "url": "https://www.olx.pl/d/oferta/miecio-i-henio-niesmiali-chlopcy-szukaja-cierpliwych-ludzi-CID103-ID1cM5lg.html"
   },
+  "olx.pl:1104909494": {
+   "status": "reject:no AE86 keyword",
+   "title": "Henio i Miecio - dwa nieśmiałe urwisy szukają domu pełnego zrozumienia",
+   "ts": 1797181389,
+   "url": "https://www.olx.pl/d/oferta/henio-i-miecio-dwa-niesmiale-urwisy-szukaja-domu-pelnego-zrozumienia-CID103-ID1cM5qS.html"
+  },
   "olx.pl:1104910010": {
    "status": "reject:no AE86 keyword",
    "title": "Nieśmiali ale pełni nadziei - poznaj Miecia i Henia",
    "ts": 1797177498,
    "url": "https://www.olx.pl/d/oferta/niesmiali-ale-pelni-nadziei-poznaj-miecia-i-henia-CID103-ID1cM5zc.html"
+  },
+  "olx.pl:1104912372": {
+   "status": "reject:no AE86 keyword",
+   "title": "Henio i Miecio -daj im czas a podarujesz im może cały świat",
+   "ts": 1797181389,
+   "url": "https://www.olx.pl/d/oferta/henio-i-miecio-daj-im-czas-a-podarujesz-im-moze-caly-swiat-CID103-ID1cM6bi.html"
   },
   "olx.pl:1104912729": {
    "status": "reject:no AE86 keyword",
@@ -6781,6 +6799,18 @@
    "ts": 1797177498,
    "url": "https://www.olx.pl/d/oferta/fiat-lancia-alfa-romeo-iveco-jeep-fi001-fi064-sprezarka-kompresor-klimatyzacji-aukcja-1-CID5-ID1dfByI.html"
   },
+  "olx.pl:1111951698": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Premium Mountain Drifters Toyota AE86  Sprinter Trueno",
+   "ts": 1797181389,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-mountain-drifters-toyota-ae86-sprinter-trueno-CID88-ID1dfDqO.html"
+  },
+  "olx.pl:1111952507": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TOYOTA LEXUS SPRĘŻARKA KOMPRESOR KLIMATYZACJI",
+   "ts": 1797181389,
+   "url": "https://www.olx.pl/d/oferta/toyota-lexus-sprezarka-kompresor-klimatyzacji-CID5-ID1dfDDR.html"
+  },
   "olx.pl:1112059213": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla Corolla Sedan1.8 140KM Hybrid S GR SPORT , salon PL, FVAT23%",
@@ -6792,6 +6822,12 @@
    "title": "Toyota Corolla 1.6 Valvematic, Salon Polska, Serwis ASO, GAZ, Navi, Klimatronic,",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-1-6-valvematic-salon-polska-serwis-aso-gaz-navi-klimatronic-CID5-ID1dgQQd.html"
+  },
+  "olx.pl:1112407207": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kurtka 42 Trynite",
+   "ts": 1797181389,
+   "url": "https://www.olx.pl/d/oferta/kurtka-42-trynite-CID87-ID1dhxWJ.html"
   },
   "olx.pl:1113151321": {
    "status": "reject:price over 12000 EUR",
@@ -7698,6 +7734,12 @@
    "title": "Trotinete (Oxelo) Extensível em Altura com Travão traseiro",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-oxelo-extensvel-em-altura-com-travo-traseiro-IDGvBKg.html"
+  },
+  "olx.pt:633176508": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vendo Material Ae86",
+   "ts": 1797181413,
+   "url": "https://www.olx.pt/d/anuncio/vendo-material-ae86-IDGQK8k.html"
   },
   "olx.pt:635085316": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9402,6 +9444,12 @@
    "title": "Renault Clio 1.5 dCi GT Line",
    "ts": 1797157619,
    "url": "https://www.olx.pt/d/anuncio/renault-clio-1-5-dci-gt-line-IDJHVp3.html"
+  },
+  "olx.pt:675435510": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mechas de cabelo",
+   "ts": 1797181413,
+   "url": "https://www.olx.pt/d/anuncio/mechas-de-cabelo-IDJI3D8.html"
   },
   "olx.pt:675437382": {
    "status": "reject:price under 500 EUR (parts)",
