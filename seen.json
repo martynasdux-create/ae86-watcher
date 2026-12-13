@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 12,
+   "empty": 13,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 1,
+   "fails": 2,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -4879,6 +4879,12 @@
    "ts": 1797152313,
    "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/elektra-en-kabels/m2476504698-anker-solix-smart-meter-gen-2-3-fasen-ae1x0311"
   },
+  "marktplaats:m2476586806": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2026 Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797162311,
+   "url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-speelgoedvoertuigen/m2476586806-2026-hot-wheels-toyota-ae86-sprinter-trueno"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -6924,6 +6930,12 @@
    "title": "Renault Laguna Wersja  gt.faktura .zarejstrowany",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/renault-laguna-wersja-gt-faktura-zarejstrowany-CID5-ID1dHuOm.html"
+  },
+  "olx.pl:1118715402": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Oryginalny kalendarz firmowy Toyota 2027 A3 GR GT + GRATIS",
+   "ts": 1797162337,
+   "url": "https://www.olx.pl/d/oferta/oryginalny-kalendarz-firmowy-toyota-2027-a3-gr-gt-gratis-CID4042-ID1dI0YO.html"
   },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9703,6 +9715,18 @@
    "ts": 1797136990,
    "url": "https://www.olx.pt/d/anuncio/pneus-michelin-primacy-4-205-55-16-excelentes-IDJLh5T.html"
   },
+  "olx.pt:676204150": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 208 PureTech 100 EAT8 Active",
+   "ts": 1797162360,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-208-puretech-100-eat8-active-IDJLhAy.html"
+  },
+  "olx.pt:676204434": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla bem estimado",
+   "ts": 1797162360,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-bem-estimado-IDJLhF8.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -10116,6 +10140,12 @@
    "title": "Contact cu cheie 3m51-3f880-ae Ford Mondeo MK4 (2007 - 2010)",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/contact-cu-cheie-3m51-3f880-ae-ford-mondeo-mk4-2007-2010-IDkFCw5.html"
+  },
+  "olx.ro:305490433": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tricou negru Initial D graphic tee JDM anime streetwear",
+   "ts": 1797162344,
+   "url": "https://www.olx.ro/d/oferta/tricou-negru-initial-d-graphic-tee-jdm-anime-streetwear-IDkFO13.html"
   },
   "olx.ro:305664764": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11664,6 +11694,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae86-sprinter-trueno-1209663469/"
+  },
+  "willhaben.at:1224145545": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Set aus flauschiger Jacke und Hose von C&A, Größe 86",
+   "ts": 1797162394,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/set-aus-flauschiger-jacke-und-hose-von-c-a-groesse-86-1224145545/"
   },
   "willhaben.at:1256055022": {
    "status": "reject:price under 500 EUR (parts)",
