@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 10,
+   "empty": 11,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 3,
+   "fails": 0,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -1140,6 +1140,12 @@
    "title": "Toyota AE86 Sprinter Trueno Widebody 1/18ème",
    "ts": 1797089892,
    "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2476350604-toyota-ae86-sprinter-trueno-widebody-1-18eme"
+  },
+  "2dehands:m2476509442": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Volkswagen Caddy 2.0 CR TDi AIRCO 1E EIGENAAR",
+   "ts": 1797152330,
+   "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2476509442-volkswagen-caddy-2-0-cr-tdi-airco-1e-eigenaar"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -2760,6 +2766,54 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno 2pk",
    "ts": 1797095254,
    "url": "https://www.finn.no/recommerce/forsale/item/482618633"
+  },
+  "jofogas.hu:162367092": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels 2026 - Toyota AE86 Sprinter Trueno Új",
+   "ts": 1797152388,
+   "url": "https://www.jofogas.hu/hajdu_bihar/Hot_Wheels_2026___Toyota_AE86_Sprinter_Trueno_Uj_162367092.htm"
+  },
+  "jofogas.hu:162464540": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Sprinter Trueno AE86 1985 1:18 1/18 Otto Mobile OT444",
+   "ts": 1797152388,
+   "url": "https://www.jofogas.hu/budapest/Toyota_Sprinter_Trueno_AE86_1985_1_18_1_18_Otto_Mobile_OT444_162464540.htm"
+  },
+  "jofogas.hu:162509410": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Elit 64 Toyota Corolla Levin AE86",
+   "ts": 1797152388,
+   "url": "https://www.jofogas.hu/budapest/Hot_Wheels_Elit_64_Toyota_Corolla_Levin_AE86_162509410.htm"
+  },
+  "jofogas.hu:162594561": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "1:12 Cada Toyota Corolla AE86 Trueno \"Initial D\" hero car",
+   "ts": 1797152388,
+   "url": "https://www.jofogas.hu/budapest/1_12_Cada_Toyota_Corolla_AE86_Trueno__Initial_D__hero_car_162594561.htm"
+  },
+  "jofogas.hu:162931749": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Modell autó több típus",
+   "ts": 1797152388,
+   "url": "https://www.jofogas.hu/csongrad/Modell_auto_tobb_tipus_162931749.htm"
+  },
+  "jofogas.hu:162934100": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tomica Premium No.40 Toyota Sprinter Trueno (AE86) 1983 (1:60) 2020 új",
+   "ts": 1797152388,
+   "url": "https://www.jofogas.hu/budapest/Tomica_Premium_No_40_Toyota_Sprinter_Trueno__AE86__1983__1_60__2020_uj_162934100.htm"
+  },
+  "jofogas.hu:163034870": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels 2026 - Toyota AE86 Sprinter Trueno Új",
+   "ts": 1797152388,
+   "url": "https://www.jofogas.hu/hajdu_bihar/Hot_Wheels_2026___Toyota_AE86_Sprinter_Trueno_Uj_163034870.htm"
+  },
+  "jofogas.hu:163202766": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Premium Mountain Drifters Toyota AE86 Sprinter Trueno",
+   "ts": 1797152388,
+   "url": "https://www.jofogas.hu/pest/Hot_Wheels_Premium_Mountain_Drifters_Toyota_AE86_Sprinter_Trueno_163202766.htm"
   },
   "kleinanzeigen:1480300287": {
    "status": "reject:model car / merchandise",
@@ -4813,6 +4867,12 @@
    "ts": 1797129586,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2476482916-lancia-y-5-03-6-11-gasveer-achterklep-oes-46817935"
   },
+  "marktplaats:m2476504698": {
+   "status": "reject:no AE86 keyword",
+   "title": "Anker SOLIX Smart Meter Gen 2 – 3-fasen (AE1X0311)",
+   "ts": 1797152313,
+   "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/elektra-en-kabels/m2476504698-anker-solix-smart-meter-gen-2-3-fasen-ae1x0311"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -5556,6 +5616,12 @@
    "title": "Samochód Toyota AE86 Trueno Mabo Edition 1:24 Fujimi 185965",
    "ts": 1797145174,
    "url": "https://www.olx.pl/d/oferta/samochod-toyota-ae86-trueno-mabo-edition-124-fujimi-185965-CID88-ID16jKCx.html"
+  },
+  "olx.pl:1009502221": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Fujimi 046778 samochód Toyota AE86 Trueno TOHGE-3",
+   "ts": 1797152338,
+   "url": "https://www.olx.pl/d/oferta/fujimi-046778-samochod-toyota-ae86-trueno-tohge-3-CID88-ID16jLDT.html"
   },
   "olx.pl:1009974833": {
    "status": "reject:price under 500 EUR (parts)",
@@ -6361,6 +6427,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/ford-fiesta-mk8-lampa-lewa-zwykla-CID5-ID1cKR21.html"
   },
+  "olx.pl:1104736032": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "ZDERZAK TYLNY TYŁ TOYOTA COROLLA E21 18-&gt; SEDAN KOLOR BIAŁY 040 OTWORY PDC",
+   "ts": 1797152338,
+   "url": "https://www.olx.pl/d/oferta/zderzak-tylny-tyl-toyota-corolla-e21-18-ampgt-sedan-kolor-bialy-040-otwory-pdc-CID5-ID1cLmj6.html"
+  },
   "olx.pl:1105842612": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Podnośnik do szyby mechanizm naprawa regeneracja sprzedaż montaż VW Audi BMW Opel Ford Skoda Seat Renault Peugeot Citroe",
@@ -6858,6 +6930,12 @@
    "title": "FELGI R20 5X114,3 INFINITI QX50 QX55 J55 Q70 QX70 FX S51 G V36 M Y51",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/felgi-r20-5x114-3-infiniti-qx50-qx55-j55-q70-qx70-fx-s51-g-v36-m-y51-CID5-IDGJuNK.html"
+  },
+  "olx.pl:636565154": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "AMORTYZATOR L/P FORD ESCORT III, ESCORT IV, ORION I, ORION II 1.1-1.8D 09.80-10.90",
+   "ts": 1797152338,
+   "url": "https://www.olx.pl/d/oferta/amortyzator-l-p-ford-escort-iii-escort-iv-orion-i-orion-ii-1-1-1-8d-09-80-10-90-CID5-IDH4XFU.html"
   },
   "olx.pl:668677228": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11479,6 +11557,12 @@
    "ts": 1797112920,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-pyjama-86-1082799292/"
   },
+  "willhaben.at:1091238627": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Winterjacke",
+   "ts": 1797152402,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-1091238627/"
+  },
   "willhaben.at:1132158446": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Böschungsmulcher GEO AGF-180",
@@ -11514,6 +11598,12 @@
    "title": "Bekleidungspaket Kleider - Größe 80",
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bekleidungspaket-kleider-groesse-80-1199968997/"
+  },
+  "willhaben.at:1200919312": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "AE86 Wheels",
+   "ts": 1797152402,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ae86-wheels-1200919312/"
   },
   "willhaben.at:1209663469": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11587,6 +11677,18 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bmw-orginal-oel-twin-power-turbo-longlife04-sae-5w-30-motoroel-5w30-ll04-acea-c3-156889074/"
   },
+  "willhaben.at:1592664764": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hosen 86 92 Mädchen, Nr 196",
+   "ts": 1797152402,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hosen-86-92-maedchen-nr-196-1592664764/"
+  },
+  "willhaben.at:1712922574": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kleid für Hochzeiten/ Taufe o.ä. Gr. 86",
+   "ts": 1797152402,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kleid-fuer-hochzeiten-taufe-o-ae-gr-86-1712922574/"
+  },
   "willhaben.at:1729407159": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "NEU Winteroverall Gr. 86",
@@ -11647,6 +11749,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae-86-sprinter-trueno-fast-furious-premiun-serie-2040707775/"
   },
+  "willhaben.at:2048466040": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Shirts kurzarm",
+   "ts": 1797152402,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/shirts-kurzarm-2048466040/"
+  },
   "willhaben.at:2074310508": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "RETTER pneumatisches Bremskolben-Rückstellwerkzeug - 16-teilig mit Adaptern",
@@ -11694,6 +11802,12 @@
    "title": "1x Neuwertig 2 x Neu - Baby Mädchen Bodies Gr 86 92 H&M - C&A",
    "ts": 1797145227,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/1x-neuwertig-2-x-neu-baby-maedchen-bodies-gr-86-92-h-m-c-a-825296375/"
+  },
+  "willhaben.at:835613194": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2 Stk. langarmbodys Bodies Langarm Gr 80/86 H&M, C&A",
+   "ts": 1797152402,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stk-langarmbodys-bodies-langarm-gr-80-86-h-m-c-a-835613194/"
   },
   "willhaben.at:843656513": {
    "status": "reject:no AE86 keyword",
@@ -11972,7 +12086,8 @@
   "dba.dk",
   "bazos.cz",
   "bazos.sk",
-  "willhaben.at"
+  "willhaben.at",
+  "jofogas.hu"
  ],
  "texts": {
   "2dehands:m2312978977": {
