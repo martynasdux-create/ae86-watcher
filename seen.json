@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 18,
+   "empty": 19,
    "fails": 0
   },
   "bazos.cz": {
@@ -168,8 +168,8 @@
    "fails": 0
   },
   "jofogas.hu": {
-   "alerted": false,
-   "fails": 2,
+   "alerted": true,
+   "fails": 3,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -3403,6 +3403,12 @@
    "ts": 1796984596,
    "url": "https://www.kleinanzeigen.de/s-anzeige/tamiya-ta05-ver-ii-corolla-axio-apr-gt-1-10/3595776316-249-1408"
   },
+  "kleinanzeigen:3595855133": {
+   "status": "reject:no AE86 keyword",
+   "title": "Edelstahl Spülbecken mit Armatur 86 x 43,5 cm",
+   "ts": 1797191130,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/edelstahl-spuelbecken-mit-armatur-86-x-43-5-cm/3595855133-86-3127"
+  },
   "kleinanzeigen:3596064827": {
    "status": "reject:model car / merchandise",
    "title": "Toyota AE86 Trueno Timeless Classic wie Lego Top",
@@ -3510,6 +3516,36 @@
    "title": "Ottomobile 1:18 Radsatz Toyota AE86 RWB",
    "ts": 1797181351,
    "url": "https://www.kleinanzeigen.de/s-anzeige/ottomobile-1-18-radsatz-toyota-ae86-rwb/3598527145-249-1457"
+  },
+  "kleinanzeigen:3598653092": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Modellauto Toyota AE86 Sprinter Trueno",
+   "ts": 1797191127,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-modellauto-toyota-ae86-sprinter-trueno/3598653092-23-1783"
+  },
+  "kleinanzeigen:3598667689": {
+   "status": "reject:no AE86 keyword",
+   "title": "Hosen H&M 80(3x) C&A 86 (1x)",
+   "ts": 1797191127,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hosen-h-m-80-3x-c-a-86-1x-/3598667689-22-8906"
+  },
+  "kleinanzeigen:3598693651": {
+   "status": "reject:no AE86 keyword",
+   "title": "Schlafanzug C&A 86 - Winter",
+   "ts": 1797191123,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/schlafanzug-c-a-86-winter/3598693651-22-3156"
+  },
+  "kleinanzeigen:3598702267": {
+   "status": "reject:no AE86 keyword",
+   "title": "Bremsscheiben BOSCH 0 986 479 A86 für Dacia Sandero Renault Clio",
+   "ts": 1797191119,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/bremsscheiben-bosch-0-986-479-a86-fuer-dacia-sandero-renault-clio/3598702267-223-19638"
+  },
+  "kleinanzeigen:3598735210": {
+   "status": "reject:model car / merchandise",
+   "title": "Majorette Tune up's Serie 1 auch ultra rare Hachi-Roku *Neu*",
+   "ts": 1797191130,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/majorette-tune-up-s-serie-1-auch-ultra-rare-hachi-roku-neu-/3598735210-234-4223"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -4920,6 +4956,12 @@
    "title": "2026 Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797162311,
    "url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-speelgoedvoertuigen/m2476586806-2026-hot-wheels-toyota-ae86-sprinter-trueno"
+  },
+  "marktplaats:m2476806530": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Sprinter Trueno 1972 \"Groen of oranje \" 1:43 first43",
+   "ts": 1797191144,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2476806530-toyota-sprinter-trueno-1972-groen-of-oranje-1-43-first43"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7243,6 +7285,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/felgi-r16-5x114-3-mitsubishi-lancer-x-kia-sportage-iii-ql-peugeot-4007-CID5-IDQ02Gc.html"
   },
+  "olx.pl:768379976": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Felgi R15 5x114,3 Toyota Auris Suzuki Sx4 1 i Hyundai i30 i40 Kia Ceed",
+   "ts": 1797191165,
+   "url": "https://www.olx.pl/d/oferta/felgi-r15-5x114-3-toyota-auris-suzuki-sx4-1-i-hyundai-i30-i40-kia-ceed-CID5-IDQ02Jq.html"
+  },
   "olx.pl:768382858": {
    "status": "reject:generic Corolla without a 1983-1987 year",
    "title": "FELGI R17 5x114,3 Lexus UX Suzuki SX4 S-Cross Vitara Kizashi Rav4",
@@ -7278,6 +7326,12 @@
    "title": "FELGI R16 5x114,3 Kia Niro Magentis Optima Sorento Renault Megane 4",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/felgi-r16-5x114-3-kia-niro-magentis-optima-sorento-renault-megane-4-CID5-IDQ0rzj.html"
+  },
+  "olx.pl:768475468": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "FELGI R16 5x114,3 Renault Fluence Talisman Arkana I Subaru Levorg",
+   "ts": 1797191165,
+   "url": "https://www.olx.pl/d/oferta/felgi-r16-5x114-3-renault-fluence-talisman-arkana-i-subaru-levorg-CID5-IDQ0rzC.html"
   },
   "olx.pl:768482815": {
    "status": "reject:generic Corolla without a 1983-1987 year",
@@ -7338,6 +7392,12 @@
    "title": "FELGI R16 5x114,3 Lexus UX Suzuki SX4 S-Cross Vitara Kizashi Rav4",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/felgi-r16-5x114-3-lexus-ux-suzuki-sx4-s-cross-vitara-kizashi-rav4-CID5-IDQ197K.html"
+  },
+  "olx.pl:768643043": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "FELGI R16 5x114,3 Renault Megane 4 Latitude Laguna 3 Lexus ES GS IS NX",
+   "ts": 1797191165,
+   "url": "https://www.olx.pl/d/oferta/felgi-r16-5x114-3-renault-megane-4-latitude-laguna-3-lexus-es-gs-is-nx-CID5-IDQ19ar.html"
   },
   "olx.pl:768643105": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7818,6 +7878,12 @@
    "title": "COMICS TEBEOS ANTIGOS - GUERR. DEL ANTIFAZ, CAP. TRUENO, EL PUMA...",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/comics-tebeos-antigos-guerr-del-antifaz-cap-trueno-el-puma-IDHxCMU.html"
+  },
+  "olx.pt:645079756": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tubos radiador e soflagem silicon samco AE86 azul",
+   "ts": 1797191189,
+   "url": "https://www.olx.pt/d/anuncio/tubos-radiador-e-soflagem-silicon-samco-ae86-azul-IDHEGIc.html"
   },
   "olx.pt:645221147": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11983,6 +12049,12 @@
    "ts": 1797173115,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kurze-hose-c-a-groesse-86-buben-1123967545/"
   },
+  "willhaben.at:1129160490": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kurze Leinenhose Gr. 86 c&A",
+   "ts": 1797191216,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kurze-leinenhose-gr-86-c-a-1129160490/"
+  },
   "willhaben.at:1132158446": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Böschungsmulcher GEO AGF-180",
@@ -12348,6 +12420,12 @@
    "title": "Winterjacke",
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-940593191/"
+  },
+  "willhaben.at:965074201": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels JDM - Toyota AE86 & Mitsubishi Starion - Neu & OVP",
+   "ts": 1797191216,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-jdm-toyota-ae86-mitsubishi-starion-neu-ovp-965074201/"
   },
   "willhaben.at:991391145": {
    "status": "reject:price under 500 EUR (parts)",
