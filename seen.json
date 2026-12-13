@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 15,
+   "empty": 16,
    "fails": 0
   },
   "bazos.cz": {
@@ -157,19 +157,19 @@
   },
   "blocket.se": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "dba.dk": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "finn.no": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "jofogas.hu": {
-   "alerted": true,
-   "fails": 4,
+   "alerted": false,
+   "fails": 0,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -1146,6 +1146,12 @@
    "title": "Volkswagen Caddy 2.0 CR TDi AIRCO 1E EIGENAAR",
    "ts": 1797152330,
    "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2476509442-volkswagen-caddy-2-0-cr-tdi-airco-1e-eigenaar"
+  },
+  "2dehands:m2476729360": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Volkswagen Golf VII Sportsvan (3/14-1/18) achterlicht Rechts",
+   "ts": 1797177491,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/verlichting/m2476729360-volkswagen-golf-vii-sportsvan-3-14-1-18-achterlicht-rechts"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -3487,6 +3493,12 @@
    "ts": 1797166959,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-sprinter-trueno-ae86-otto-ottomobile-1-18-limitiert-ot444/3598052851-249-7337"
   },
+  "kleinanzeigen:3598383220": {
+   "status": "reject:model car / merchandise",
+   "title": "Initial D Toyota AE86 Wireless Mouse",
+   "ts": 1797177459,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/initial-d-toyota-ae86-wireless-mouse/3598383220-23-423"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -5107,6 +5119,12 @@
    "ts": 1797095196,
    "url": "https://www.olx.bg/d/ad/originalni-dzhanti-toyota-prius-17-5x100-et50-7j-stavat-i-za-vw-audi-subaru-koda-CID1625-ID9GO4B.html"
   },
+  "olx.bg:143351557": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Стопове Стоп за FORD TRANSIT, FIESTA 1986 - 2002/ Форд Транзит, Фиеста",
+   "ts": 1797177515,
+   "url": "https://www.olx.bg/d/ad/stopove-stop-za-ford-transit-fiesta-1986-2002-ford-tranzit-fiesta-CID1625-ID9HuhT.html"
+  },
   "olx.bg:144286082": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Поставка за ключове Toyota AE86 със светещи фарове",
@@ -5485,6 +5503,12 @@
    "ts": 1797095196,
    "url": "https://www.olx.bg/d/ad/razpredelitelen-val-CID1625-IDa9MqH.html"
   },
+  "olx.bg:150110269": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Japan Racing JR-11 17” червени джанти",
+   "ts": 1797177515,
+   "url": "https://www.olx.bg/d/ad/japan-racing-jr-11-17-cherveni-dzhanti-CID1625-IDa9Qxn.html"
+  },
   "olx.bg:83428584": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Инструменти за спирачни апарати с ляво и дясно въртене 21 ч. 50061",
@@ -5839,6 +5863,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-japan-historics-4-set-chase-box-20-CID88-ID18IZRQ.html"
   },
+  "olx.pl:1045272530": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels TOYOTA AE86 Sprinter Trueno HW Hatchbacks Drift 2022",
+   "ts": 1797177498,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-hw-hatchbacks-drift-2022-CID88-ID18JR8m.html"
+  },
   "olx.pl:1047825258": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kratka zderzaka lewa  przód Hyundai i30 86.553G.4AE0",
@@ -5934,6 +5964,12 @@
    "title": "Kurtyna powietrzna FERONO FK120Z",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/kurtyna-powietrzna-ferono-fk120z-CID99-ID19G95V.html"
+  },
+  "olx.pl:1061634411": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels premium toyota ae86 sprinter trueno fast&furious",
+   "ts": 1797177498,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-toyota-ae86-sprinter-trueno-fast-furious-CID88-ID19QwBF.html"
   },
   "olx.pl:1063831338": {
    "status": "reject:price under 500 EUR (parts)",
@@ -6054,6 +6090,12 @@
    "title": "pokrowce samochodowe na fotele uniwersalne ekoskóra alkantara gt",
    "ts": 1797173060,
    "url": "https://www.olx.pl/d/oferta/pokrowce-samochodowe-na-fotele-uniwersalne-ekoskora-alkantara-gt-CID5-ID1aEYMD.html"
+  },
+  "olx.pl:1074089262": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Kit Card - Model do składania 3D Druk 3D",
+   "ts": 1797177498,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae86-kit-card-model-do-skladania-3d-druk-3d-CID88-ID1aGLGm.html"
   },
   "olx.pl:1074282244": {
    "status": "reject:price under 500 EUR (parts)",
@@ -6499,6 +6541,24 @@
    "ts": 1797152338,
    "url": "https://www.olx.pl/d/oferta/zderzak-tylny-tyl-toyota-corolla-e21-18-ampgt-sedan-kolor-bialy-040-otwory-pdc-CID5-ID1cLmj6.html"
   },
+  "olx.pl:1104909146": {
+   "status": "reject:no AE86 keyword",
+   "title": "Miecio i Henio - nieśmiali chłopcy  szukają cierpliwych ludzi",
+   "ts": 1797177498,
+   "url": "https://www.olx.pl/d/oferta/miecio-i-henio-niesmiali-chlopcy-szukaja-cierpliwych-ludzi-CID103-ID1cM5lg.html"
+  },
+  "olx.pl:1104910010": {
+   "status": "reject:no AE86 keyword",
+   "title": "Nieśmiali ale pełni nadziei - poznaj Miecia i Henia",
+   "ts": 1797177498,
+   "url": "https://www.olx.pl/d/oferta/niesmiali-ale-pelni-nadziei-poznaj-miecia-i-henia-CID103-ID1cM5zc.html"
+  },
+  "olx.pl:1104912729": {
+   "status": "reject:no AE86 keyword",
+   "title": "Miecio i Henio - szukają domu z odważnym psim przewodnikiem",
+   "ts": 1797177498,
+   "url": "https://www.olx.pl/d/oferta/miecio-i-henio-szukaja-domu-z-odwaznym-psim-przewodnikiem-CID103-ID1cM6h3.html"
+  },
   "olx.pl:1105842612": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Podnośnik do szyby mechanizm naprawa regeneracja sprzedaż montaż VW Audi BMW Opel Ford Skoda Seat Renault Peugeot Citroe",
@@ -6714,6 +6774,12 @@
    "title": "ZDERZAK TYLNI PRZEDNI TOYOTA COROLLA E21 18r&gt;",
    "ts": 1797173060,
    "url": "https://www.olx.pl/d/oferta/zderzak-tylni-przedni-toyota-corolla-e21-18r-ampgt-CID5-ID1dftbQ.html"
+  },
+  "olx.pl:1111944500": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "FIAT LANCIA ALFA ROMEO IVECO JEEP FI001-FI064 SPRĘŻARKA KOMPRESOR KLIMATYZACJI AUKCJA (1)",
+   "ts": 1797177498,
+   "url": "https://www.olx.pl/d/oferta/fiat-lancia-alfa-romeo-iveco-jeep-fi001-fi064-sprezarka-kompresor-klimatyzacji-aukcja-1-CID5-ID1dfByI.html"
   },
   "olx.pl:1112059213": {
    "status": "reject:price over 12000 EUR",
@@ -7116,6 +7182,12 @@
    "title": "FELGI R17 5x114,3 Lexus UX Suzuki SX4 S-Cross Vitara Kizashi Rav4",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/felgi-r17-5x114-3-lexus-ux-suzuki-sx4-s-cross-vitara-kizashi-rav4-CID5-IDQ04qG.html"
+  },
+  "olx.pl:768470968": {
+   "status": "reject:generic Corolla without a 1983-1987 year",
+   "title": "FELGI R17 5x114,3 Kia Sportage IV 4 QL Venga Soul Carens Carnival Ceed",
+   "ts": 1797177498,
+   "url": "https://www.olx.pl/d/oferta/felgi-r17-5x114-3-kia-sportage-iv-4-ql-venga-soul-carens-carnival-ceed-CID5-IDQ0qp2.html"
   },
   "olx.pl:768471811": {
    "status": "reject:generic Corolla without a 1983-1987 year",
@@ -8773,6 +8845,12 @@
    "ts": 1797136990,
    "url": "https://www.olx.pt/d/anuncio/pneus-michelin-pilot-sport-4-225-45-19-excelentes-IDJAtp3.html"
   },
+  "olx.pt:673630716": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 5008 1.2 PureTech Allure Pack EAT8",
+   "ts": 1797177523,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-5008-1-2-puretech-allure-pack-eat8-IDJAu7y.html"
+  },
   "olx.pt:673632718": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kit embraiagem AUDI A1 (8X1, 8XK)",
@@ -9300,6 +9378,12 @@
    "title": "Toyota Corolla dx ke70 1984",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-dx-ke70-1984-IDJHN8y.html"
+  },
+  "olx.pt:675377198": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 508 SW 2.0 BlueHDi GT Line EAT8",
+   "ts": 1797177523,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-508-sw-2-0-bluehdi-gt-line-eat8-IDJHOsC.html"
   },
   "olx.pt:675381259": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11317,6 +11401,12 @@
    "ts": 1797095404,
    "url": "https://www.tori.fi/recommerce/forsale/item/12928540"
   },
+  "tori.fi:13745046": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla myyntiesite",
+   "ts": 1797177529,
+   "url": "https://www.tori.fi/recommerce/forsale/item/13745046"
+  },
   "tori.fi:15412667": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Defa moottorinlämmitin 411381, 600W lohkolämmitin",
@@ -11346,6 +11436,12 @@
    "title": "Toyota celica/corolla FX 1984-90 jäähdytin",
    "ts": 1797095397,
    "url": "https://www.tori.fi/recommerce/forsale/item/25994103"
+  },
+  "tori.fi:264921": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla käsikirja, 1987 vuoden Corollalle",
+   "ts": 1797177535,
+   "url": "https://www.tori.fi/recommerce/forsale/item/264921"
   },
   "tori.fi:27674977": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11418,6 +11514,12 @@
    "title": "AE86 lämmityslaite",
    "ts": 1797095392,
    "url": "https://www.tori.fi/recommerce/forsale/item/36006491"
+  },
+  "tori.fi:36421576": {
+   "status": "reject:no AE86 keyword",
+   "title": "Corolla XL varaosia",
+   "ts": 1797177533,
+   "url": "https://www.tori.fi/recommerce/forsale/item/36421576"
   },
   "tori.fi:36467738": {
    "status": "reject:no AE86 keyword",
@@ -11509,6 +11611,12 @@
    "ts": 1797095404,
    "url": "https://www.tori.fi/recommerce/forsale/item/44934852"
   },
+  "tori.fi:45230186": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla esite / myyntiesite",
+   "ts": 1797177529,
+   "url": "https://www.tori.fi/recommerce/forsale/item/45230186"
+  },
   "tori.fi:45911777": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota corolla esitteet suomi 4 kpl",
@@ -11532,6 +11640,12 @@
    "title": "HyperRev Corolla GT AE86 Levin Trueno tuning -kirja",
    "ts": 1797095392,
    "url": "https://www.tori.fi/recommerce/forsale/item/46945186"
+  },
+  "tori.fi:47355687": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla esite / tekniset tiedot",
+   "ts": 1797177529,
+   "url": "https://www.tori.fi/recommerce/forsale/item/47355687"
   },
   "tori.fi:47513375": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11689,6 +11803,18 @@
    "ts": 1797095397,
    "url": "https://www.tori.fi/recommerce/forsale/item/9026269"
   },
+  "tori.fi:9980005": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla 1988 Suomenkielinen esite",
+   "ts": 1797177529,
+   "url": "https://www.tori.fi/recommerce/forsale/item/9980005"
+  },
+  "tori.fi:9980432": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla 1988 Suomenkielinen esite",
+   "ts": 1797177529,
+   "url": "https://www.tori.fi/recommerce/forsale/item/9980432"
+  },
   "willhaben.at:1012444117": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "C&A langarm Shirt Gr. 86",
@@ -11821,6 +11947,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/buben-anzughose-1261344002/"
   },
+  "willhaben.at:1339399198": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Weste weiß Aufdruck bunte Schmetterlinge Glitzer Knöpfen Gr.86",
+   "ts": 1797177553,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-weste-weiss-aufdruck-bunte-schmetterlinge-glitzer-knoepfen-gr-86-1339399198/"
+  },
   "willhaben.at:1346845911": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "ELM327 V2.1 - OBDII Auto Bluetooth Diagnoseschnittstelle / Interface Scanner Tool für Windows und Android",
@@ -11899,6 +12031,12 @@
    "ts": 1797173115,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/strampler-gr-ca-50-56-1635105250/"
   },
+  "willhaben.at:1657504031": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Süße Winterjacke / Jacke / Mantel",
+   "ts": 1797177553,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/suesse-winterjacke-jacke-mantel-1657504031/"
+  },
   "willhaben.at:1712922574": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kleid für Hochzeiten/ Taufe o.ä. Gr. 86",
@@ -11910,6 +12048,12 @@
    "title": "NEU Winteroverall Gr. 86",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/neu-winteroverall-gr-86-1729407159/"
+  },
+  "willhaben.at:1753626991": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "T - Shirt lang weiss - rot - grün Gr 86",
+   "ts": 1797177553,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/t-shirt-lang-weiss-rot-gruen-gr-86-1753626991/"
   },
   "willhaben.at:1821138547": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12000,6 +12144,12 @@
    "title": "RETTER pneumatisches Bremskolben-Rückstellwerkzeug - 16-teilig mit Adaptern",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/retter-pneumatisches-bremskolben-rueckstellwerkzeug-16-teilig-mit-adaptern-2074310508/"
+  },
+  "willhaben.at:2092189489": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Winterjacke C&A Gr 86",
+   "ts": 1797177553,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-c-a-gr-86-2092189489/"
   },
   "willhaben.at:2111890793": {
    "status": "reject:price under 500 EUR (parts)",
