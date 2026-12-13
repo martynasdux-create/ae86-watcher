@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 9,
+   "empty": 10,
    "fails": 0
   },
   "bazos.cz": {
@@ -5551,6 +5551,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae-86-corolla-ha-workshop-greddy-brembo-sparco-2014-CID88-ID16hapz.html"
   },
+  "olx.pl:1009498293": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Samochód Toyota AE86 Trueno Mabo Edition 1:24 Fujimi 185965",
+   "ts": 1797145174,
+   "url": "https://www.olx.pl/d/oferta/samochod-toyota-ae86-trueno-mabo-edition-124-fujimi-185965-CID88-ID16jKCx.html"
+  },
   "olx.pl:1009974833": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "nowa MASKA - każdy KOLOR i dowolna MARKA i model - WYSYŁKA- Jakość SERWISOWA",
@@ -7158,6 +7164,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID114o7M.html"
+  },
+  "olx.pl:933541999": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Słuchawki TECNO True 1",
+   "ts": 1797145174,
+   "url": "https://www.olx.pl/d/oferta/sluchawki-tecno-true-1-CID99-ID11b2W1.html"
   },
   "olx.pl:943608422": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9018,6 +9030,12 @@
    "title": "Sonda lambda DACIA Sandero II (5S_)",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/sonda-lambda-dacia-sandero-ii-5s-IDJGAKN.html"
+  },
+  "olx.pt:675123739": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Guarda-lamas esquerdo TOYOTA Corolla Compact (_E10_)",
+   "ts": 1797145198,
+   "url": "https://www.olx.pt/d/anuncio/guarda-lamas-esquerdo-toyota-corolla-compact-e10-IDJGKvz.html"
   },
   "olx.pt:675162563": {
    "status": "reject:price over 12000 EUR",
@@ -11467,6 +11485,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/boeschungsmulcher-geo-agf-180-1132158446/"
   },
+  "willhaben.at:1167494287": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bademantel C&A 80/86",
+   "ts": 1797145227,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bademantel-c-a-80-86-1167494287/"
+  },
   "willhaben.at:1180935338": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Winteroverall",
@@ -11665,11 +11689,23 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/voll-ladekantenschutz-hochwertig-und-perfekt-passgenau-mit-abkantung-aus-abs-kunststoff-in-oem-qualitaet-sofort-erhaeltlich-fuer-ueber-600-fahrzeugtypen-ab-62-95-608660729/"
   },
+  "willhaben.at:825296375": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "1x Neuwertig 2 x Neu - Baby Mädchen Bodies Gr 86 92 H&M - C&A",
+   "ts": 1797145227,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/1x-neuwertig-2-x-neu-baby-maedchen-bodies-gr-86-92-h-m-c-a-825296375/"
+  },
   "willhaben.at:843656513": {
    "status": "reject:no AE86 keyword",
    "title": "Hobby - Das Magazin der Technik - verschiedene Zeitschriften ab 1977",
    "ts": 1797095497,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hobby-das-magazin-der-technik-verschiedene-zeitschriften-ab-1977-843656513/"
+  },
+  "willhaben.at:870642279": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinderpyjamer warm von C&A gr 86",
+   "ts": 1797145227,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinderpyjamer-warm-von-c-a-gr-86-870642279/"
   },
   "willhaben.at:876517741": {
    "status": "reject:price under 500 EUR (parts)",
