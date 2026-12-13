@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 13,
+   "empty": 14,
    "fails": 0
   },
   "bazos.cz": {
@@ -168,8 +168,8 @@
    "fails": 0
   },
   "jofogas.hu": {
-   "alerted": false,
-   "fails": 2,
+   "alerted": true,
+   "fails": 3,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -3475,6 +3475,12 @@
    "ts": 1797157559,
    "url": "https://www.kleinanzeigen.de/s-anzeige/kaido-house-toyota-ae-86/3597805618-249-9554"
   },
+  "kleinanzeigen:3598052851": {
+   "status": "reject:model car / merchandise",
+   "title": "Toyota Sprinter Trueno AE86 Otto Ottomobile 1:18 Limitiert OT444",
+   "ts": 1797166959,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-sprinter-trueno-ae86-otto-ottomobile-1-18-limitiert-ot444/3598052851-249-7337"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -5875,6 +5881,12 @@
    "ts": 1797157599,
    "url": "https://www.olx.pl/d/oferta/5449-mb-nowe-felgi-aluminiowe-15-5x100-toyota-avensis-corolla-CID5-ID19lUEl.html"
   },
+  "olx.pl:1054376505": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "5845 MB NOWE ALUFELGI 15 5x100 TOYOTA AVENSIS COROLLA MATRIX YARIS",
+   "ts": 1797166998,
+   "url": "https://www.olx.pl/d/oferta/5845-mb-nowe-alufelgi-15-5x100-toyota-avensis-corolla-matrix-yaris-CID5-ID19m3uF.html"
+  },
   "olx.pl:1054967061": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "4X Felgi Stalowe Toyota Subaru Lexus Daihatsu 5x100 6J ET39 (54.1MM)",
@@ -6660,6 +6672,18 @@
    "title": "Toyota GR Corolla",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-gr-corolla-CID5-ID1ddOjL.html"
+  },
+  "olx.pl:1111888822": {
+   "status": "reject:parts listing",
+   "title": "SILNIK TOYOTA YARIS II 2 06-&gt; 1ND  AURIS I COROLLA E12, E-12 1,4 D4D 17880-0N020 1.4 D4D, 1,4 D-4D",
+   "ts": 1797166998,
+   "url": "https://www.olx.pl/d/oferta/silnik-toyota-yaris-ii-2-06-ampgt-1nd-auris-i-corolla-e12-e-12-1-4-d4d-17880-0n020-1-4-d4d-1-4-d-4d-CID5-ID1dfn4G.html"
+  },
+  "olx.pl:1111895525": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797166998,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID1dfoON.html"
   },
   "olx.pl:1112059213": {
    "status": "reject:price over 12000 EUR",
@@ -8095,6 +8119,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-3-dx-IDJfGBc.html"
   },
+  "olx.pt:668680212": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Cubo Krayton frente",
+   "ts": 1797167021,
+   "url": "https://www.olx.pt/d/anuncio/cubo-krayton-frente-IDJfIgI.html"
+  },
   "olx.pt:668709257": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Triângulo  automóvel",
@@ -8485,6 +8515,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/discos-servidor-hdd-sata-1-2-3-e-4-tb-wd-toshiba-samsung-e-segate-IDJuwC7.html"
   },
+  "olx.pt:672229855": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Cross 1.8 Hybrid Luxury",
+   "ts": 1797167021,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-cross-1-8-hybrid-luxury-IDJuBH1.html"
+  },
   "olx.pt:672255163": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trotinete em bom estado",
@@ -8766,6 +8802,12 @@
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Comfort Plus",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-plus-IDJAOzq.html"
+  },
+  "olx.pt:673712142": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Exclusive",
+   "ts": 1797167021,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-exclusive-IDJAPiS.html"
   },
   "olx.pt:673890728": {
    "status": "reject:no AE86 keyword",
@@ -11958,6 +12000,12 @@
    "title": "Winterjacke",
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-940593191/"
+  },
+  "willhaben.at:991391145": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Shirt C&A Größe 86",
+   "ts": 1797167057,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/shirt-c-a-groesse-86-991391145/"
   }
  },
  "sent": {
