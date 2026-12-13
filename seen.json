@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 7,
+   "empty": 8,
    "fails": 0
   },
   "bazos.cz": {
@@ -4807,6 +4807,12 @@
    "ts": 1797121977,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2476477134-hot-wheels-toyota-ae86-sprinter-trueno"
   },
+  "marktplaats:m2476482916": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Lancia Y (5/03-6/11) Gasveer achterklep OES! 46817935",
+   "ts": 1797129586,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2476482916-lancia-y-5-03-6-11-gasveer-achterklep-oes-46817935"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -6006,6 +6012,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno ZAMAC",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-zamac-CID88-ID1b4h41.html"
+  },
+  "olx.pl:1080060782": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TOYOTA AE86 SPRINTER Tureno Hot Wheels Falken",
+   "ts": 1797129608,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-tureno-hot-wheels-falken-CID88-ID1b5P9c.html"
   },
   "olx.pl:1080622861": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8527,6 +8539,18 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/pneus-michelin-pilot-sport-4-225-45-19-excelentes-IDJAd3O.html"
   },
+  "olx.pt:673652846": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Continental Eco Contact 6 - 225/45/18 - Excelentes",
+   "ts": 1797129629,
+   "url": "https://www.olx.pt/d/anuncio/pneus-continental-eco-contact-6-225-45-18-excelentes-IDJAzSu.html"
+  },
+  "olx.pt:673652894": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Continental Eco Contact 6 - 225/45/18 - Excelentes",
+   "ts": 1797129629,
+   "url": "https://www.olx.pt/d/anuncio/pneus-continental-eco-contact-6-225-45-18-excelentes-IDJAzTg.html"
+  },
   "olx.pt:673663708": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Guarda-lamas direito TOYOTA Corolla Sedan (_E8_)",
@@ -9480,6 +9504,12 @@
    "title": "Toyota Corolla",
    "ts": 1797104810,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-IDJLg95.html"
+  },
+  "olx.pt:676202185": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Michelin Pilot Sport 5 - 225/45/18 - Excelentes",
+   "ts": 1797129629,
+   "url": "https://www.olx.pt/d/anuncio/pneus-michelin-pilot-sport-5-225-45-18-excelentes-IDJLh4R.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
