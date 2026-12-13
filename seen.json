@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 6,
+   "empty": 7,
    "fails": 0
   },
   "bazos.cz": {
@@ -3409,6 +3409,12 @@
    "ts": 1797112825,
    "url": "https://www.kleinanzeigen.de/s-anzeige/dunstabzug-dunstabzugshaube-abzug/3597627784-86-6150"
   },
+  "kleinanzeigen:3597668302": {
+   "status": "reject:model car / merchandise",
+   "title": "2026 Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797121963,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/2026-hot-wheels-toyota-ae86-sprinter-trueno/3597668302-23-16564"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -4788,6 +4794,18 @@
    "title": "Hachimaru Hero Vol.50 Japans automagazine JDM 80s 90s",
    "ts": 1797098486,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-boeken/m2476396099-hachimaru-hero-vol-50-japans-automagazine-jdm-80s-90s"
+  },
+  "marktplaats:m2476475551": {
+   "status": "reject:model car / merchandise",
+   "title": "Toyota Sprinter Trueno Ottomobile Limited 0336/2000",
+   "ts": 1797121977,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2476475551-toyota-sprinter-trueno-ottomobile-limited-0336-2000"
+  },
+  "marktplaats:m2476477134": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797121977,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2476477134-hot-wheels-toyota-ae86-sprinter-trueno"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11346,6 +11364,12 @@
    "title": "Aroba Edelstahl Ladekantenschutz passend an Lager für viele Fahrzeuge Stoßstangenschutz passgenau mit Abkantung V2A ab 3",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/aroba-edelstahl-ladekantenschutz-passend-an-lager-fuer-viele-fahrzeuge-stossstangenschutz-passgenau-mit-abkantung-v2a-ab-39-95-1022427543/"
+  },
+  "willhaben.at:1022609484": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Trägerkleid orange aus Polyester Schultern und Vorderteil Blüten verziert Gr.86",
+   "ts": 1797122054,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-traegerkleid-orange-aus-polyester-schultern-und-vorderteil-blueten-verziert-gr-86-1022609484/"
   },
   "willhaben.at:1039431269": {
    "status": "reject:price under 500 EUR (parts)",
