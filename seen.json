@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 17,
+   "empty": 18,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 1,
+   "fails": 2,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -3000,6 +3000,12 @@
    "title": "SUCHE Frontgrill emblem GT-i 16 für Toyota Corolla E9",
    "ts": 1796984618,
    "url": "https://www.kleinanzeigen.de/s-anzeige/suche-frontgrill-emblem-gt-i-16-fuer-toyota-corolla-e9-/3458494407-223-361"
+  },
+  "kleinanzeigen:3460335877": {
+   "status": "reject:no AE86 keyword",
+   "title": "Rasentraktor solo by AL-KO Easy pro T 14-86.6 HD-A 86 cm NEU",
+   "ts": 1797186092,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/rasentraktor-solo-by-al-ko-easy-pro-t-14-86-6-hd-a-86-cm-neu/3460335877-89-1236"
   },
   "kleinanzeigen:3468868282": {
    "status": "reject:model car / merchandise",
@@ -6565,6 +6571,12 @@
    "ts": 1797177498,
    "url": "https://www.olx.pl/d/oferta/niesmiali-ale-pelni-nadziei-poznaj-miecia-i-henia-CID103-ID1cM5zc.html"
   },
+  "olx.pl:1104911948": {
+   "status": "reject:no AE86 keyword",
+   "title": "Miecio i Henio - pomóż im uwierzyć że człowiek może być dobry",
+   "ts": 1797186132,
+   "url": "https://www.olx.pl/d/oferta/miecio-i-henio-pomoz-im-uwierzyc-ze-czlowiek-moze-byc-dobry-CID103-ID1cM64s.html"
+  },
   "olx.pl:1104912372": {
    "status": "reject:no AE86 keyword",
    "title": "Henio i Miecio -daj im czas a podarujesz im może cały świat",
@@ -6811,6 +6823,18 @@
    "ts": 1797181389,
    "url": "https://www.olx.pl/d/oferta/toyota-lexus-sprezarka-kompresor-klimatyzacji-CID5-ID1dfDDR.html"
   },
+  "olx.pl:1111966875": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TOYOTA / KIA SPORTAGE III , IV / COROLLA VERSO / SORENTO III GT LINE FOTEL / KANAPA",
+   "ts": 1797186132,
+   "url": "https://www.olx.pl/d/oferta/toyota-kia-sportage-iii-iv-corolla-verso-sorento-iii-gt-line-fotel-kanapa-CID5-ID1dfHnB.html"
+  },
+  "olx.pl:1111976704": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "DRZWI / BŁOTNIK TOYOTA COROLLA E21 19r-&gt;",
+   "ts": 1797186132,
+   "url": "https://www.olx.pl/d/oferta/drzwi-blotnik-toyota-corolla-e21-19r-ampgt-CID5-ID1dfJV8.html"
+  },
   "olx.pl:1112059213": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla Corolla Sedan1.8 140KM Hybrid S GR SPORT , salon PL, FVAT23%",
@@ -6852,6 +6876,12 @@
    "title": "Ford Mustang Ford Mustang GT Premium / Manual",
    "ts": 1797098510,
    "url": "https://www.olx.pl/d/oferta/ford-mustang-ford-mustang-gt-premium-manual-CID5-ID1doG5k.html"
+  },
+  "olx.pl:1114346180": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla Polski Salon, 1,4i+Gaz Bardzo zadbany. Zamiana",
+   "ts": 1797186132,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-polski-salon-1-4i-gaz-bardzo-zadbany-zamiana-CID5-ID1dpGlu.html"
   },
   "olx.pl:1114647372": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7098,6 +7128,12 @@
    "title": "Tuleja gumka końcówka linki lewarka zmiany biegów Toyota Hyundai Kia Nissan Suzuki Lexus Jeep",
    "ts": 1797173060,
    "url": "https://www.olx.pl/d/oferta/tuleja-gumka-koncowka-linki-lewarka-zmiany-biegow-toyota-hyundai-kia-nissan-suzuki-lexus-jeep-CID5-ID1dIaNl.html"
+  },
+  "olx.pl:1118790089": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels premium - Zestaw Toyota AE86 Sprinter Trueno & Fleet Street",
+   "ts": 1797186132,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-zestaw-toyota-ae86-sprinter-trueno-fleet-street-CID88-ID1dIkpr.html"
   },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7458,6 +7494,12 @@
    "title": "Słuchawki TECNO True 1",
    "ts": 1797145174,
    "url": "https://www.olx.pl/d/oferta/sluchawki-tecno-true-1-CID99-ID11b2W1.html"
+  },
+  "olx.pl:933621730": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Model 1:18 Otto Toyota Sprinter Trueno AE86 1985 white (OT444B)",
+   "ts": 1797186132,
+   "url": "https://www.olx.pl/d/oferta/model-118-otto-toyota-sprinter-trueno-ae86-1985-white-ot444b-CID4042-ID11bnF0.html"
   },
   "olx.pl:943608422": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8779,6 +8821,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/centralina-de-direo-toyota-corolla-hatchback-e12-IDJy90N.html"
   },
+  "olx.pt:673094042": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla",
+   "ts": 1797186156,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-IDJyewv.html"
+  },
   "olx.pt:673110138": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
@@ -10062,6 +10110,12 @@
    "title": "Topcase + tastatura + touchpad Laptop HP i7 15 ENVY - 15-ae166nz",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/topcase-tastatura-touchpad-laptop-hp-i7-15-envy-15-ae166nz-IDjkanF.html"
+  },
+  "olx.ro:287628021": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Balamale Laptop HP i7 15 ENVY - 15-ae166nz Bang & Olufsen",
+   "ts": 1797186141,
+   "url": "https://www.olx.ro/d/oferta/balamale-laptop-hp-i7-15-envy-15-ae166nz-bang-olufsen-IDjsRbD.html"
   },
   "olx.ro:294665470": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12252,6 +12306,12 @@
    "title": "Voll Ladekantenschutz, hochwertig und perfekt passgenau, mit Abkantung, aus ABS Kunststoff in OEM Qualität, sofort erhäl",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/voll-ladekantenschutz-hochwertig-und-perfekt-passgenau-mit-abkantung-aus-abs-kunststoff-in-oem-qualitaet-sofort-erhaeltlich-fuer-ueber-600-fahrzeugtypen-ab-62-95-608660729/"
+  },
+  "willhaben.at:801111613": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Weihnachtlicher Pyjama C&A Größe 86",
+   "ts": 1797186191,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachtlicher-pyjama-c-a-groesse-86-801111613/"
   },
   "willhaben.at:825296375": {
    "status": "reject:price under 500 EUR (parts)",
