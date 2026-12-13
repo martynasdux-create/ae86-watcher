@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 19,
+   "empty": 20,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,7 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 3,
+   "fails": 4,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -6691,6 +6691,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-truneo-CID88-ID1d2QwT.html"
   },
+  "olx.pl:1108920278": {
+   "status": "reject:parts listing",
+   "title": "Felgi ROTA HM3 3 spoke 18x9.5 5x114.3 et35 GR Yaris Corolla Mitsubishi 3000GT Lancer EVO V-X Mazda RX-7 RX-8 Lexus IS To",
+   "ts": 1797194872,
+   "url": "https://www.olx.pl/d/oferta/felgi-rota-hm3-3-spoke-18x9-5-5x114-3-et35-gr-yaris-corolla-mitsubishi-3000gt-lancer-evo-v-x-mazda-rx-7-rx-8-lexus-is-toyota-supra-nissan-s14-felgi4u-CID5-ID1d2UOV.html"
+  },
   "olx.pl:1109043475": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels autko \"Resorak\" TOYOTA AE86 SPRINTER TRUENO edycja 2026r.",
@@ -7176,6 +7182,12 @@
    "title": "Hot wheels premium - Zestaw Toyota AE86 Sprinter Trueno & Fleet Street",
    "ts": 1797186132,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-zestaw-toyota-ae86-sprinter-trueno-fleet-street-CID88-ID1dIkpr.html"
+  },
+  "olx.pl:1118823526": {
+   "status": "reject:no AE86 keyword",
+   "title": "Renault Laguna 2.0 Diesel GT",
+   "ts": 1797194872,
+   "url": "https://www.olx.pl/d/oferta/renault-laguna-2-0-diesel-gt-CID5-ID1dIt6K.html"
   },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8010,6 +8022,12 @@
    "title": "Reposicionador de Pistões de Travão 23Pcs. (Artigo Novo)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/reposicionador-de-pistes-de-travo-23pcs-artigo-novo-IDIsLNP.html"
+  },
+  "olx.pt:657026856": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mesa de centro retangular em madeira",
+   "ts": 1797194897,
+   "url": "https://www.olx.pt/d/anuncio/mesa-de-centro-retangular-em-madeira-IDIsOHm.html"
   },
   "olx.pt:657148953": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9720,6 +9738,12 @@
    "title": "Servidor/Homelab/NAS AMD RYZEN PRO",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/servidor-homelab-nas-amd-ryzen-pro-IDJKf1L.html"
+  },
+  "olx.pt:675963118": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Alfa Romeo GT Junior 1600",
+   "ts": 1797194897,
+   "url": "https://www.olx.pt/d/anuncio/alfa-romeo-gt-junior-1600-IDJKgSV.html"
   },
   "olx.pt:675980650": {
    "status": "reject:no AE86 keyword",
