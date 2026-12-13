@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 21,
+   "empty": 22,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,7 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 5,
+   "fails": 6,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -7195,6 +7195,12 @@
    "ts": 1797173060,
    "url": "https://www.olx.pl/d/oferta/tuleja-gumka-koncowka-linki-lewarka-zmiany-biegow-toyota-hyundai-kia-nissan-suzuki-lexus-jeep-CID5-ID1dIaNl.html"
   },
+  "olx.pl:1118790019": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Dysk Seagate IronWolf 3TB ST3000VN007 CMR NAS – raport SMART, 2 szt.",
+   "ts": 1797202781,
+   "url": "https://www.olx.pl/d/oferta/dysk-seagate-ironwolf-3tb-st3000vn007-cmr-nas-raport-smart-2-szt-CID99-ID1dIkoj.html"
+  },
   "olx.pl:1118790089": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot wheels premium - Zestaw Toyota AE86 Sprinter Trueno & Fleet Street",
@@ -9031,6 +9037,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/pneus-michelin-pilot-sport-4-225-45-19-excelentes-IDJAd3O.html"
   },
+  "olx.pt:673600700": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Livro - Grécia Clássica - 1986",
+   "ts": 1797202805,
+   "url": "https://www.olx.pt/d/anuncio/livro-grcia-clssica-1986-IDJAmjq.html"
+  },
   "olx.pt:673627670": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Pneus Uniroyal RainSport 5 - 225/45/19 - Excelentes",
@@ -10038,6 +10050,12 @@
    "title": "Pinça travão Campagnolo Veloce",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/pina-travo-campagnolo-veloce-IDJLamU.html"
+  },
+  "olx.pt:676176464": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Comfort",
+   "ts": 1797202805,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-IDJLao0.html"
   },
   "olx.pt:676180829": {
    "status": "reject:price over 12000 EUR",
@@ -12264,6 +12282,12 @@
    "title": "Süße Winterjacke / Jacke / Mantel",
    "ts": 1797177553,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/suesse-winterjacke-jacke-mantel-1657504031/"
+  },
+  "willhaben.at:1658146581": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Übergangs- Jacke 86/ 92",
+   "ts": 1797202836,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangs-jacke-86-92-1658146581/"
   },
   "willhaben.at:1712922574": {
    "status": "reject:price under 500 EUR (parts)",
