@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 20,
+   "empty": 21,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,7 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 4,
+   "fails": 5,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -2772,6 +2772,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno 2pk",
    "ts": 1797095254,
    "url": "https://www.finn.no/recommerce/forsale/item/482618633"
+  },
+  "finn.no:482849238": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797199035,
+   "url": "https://www.finn.no/recommerce/forsale/item/482849238"
   },
   "jofogas.hu:162367092": {
    "status": "reject:price under 500 EUR (parts)",
@@ -6697,6 +6703,12 @@
    "ts": 1797194872,
    "url": "https://www.olx.pl/d/oferta/felgi-rota-hm3-3-spoke-18x9-5-5x114-3-et35-gr-yaris-corolla-mitsubishi-3000gt-lancer-evo-v-x-mazda-rx-7-rx-8-lexus-is-toyota-supra-nissan-s14-felgi4u-CID5-ID1d2UOV.html"
   },
+  "olx.pl:1108926694": {
+   "status": "reject:parts listing",
+   "title": "Felgi ROTA GTR 18x9.5 5x114.3 et30 GR Yaris Corolla Mitsubishi 3000GT Lancer EVO V-X Mazda RX-7 RX-8 Lexus IS Toyota Sup",
+   "ts": 1797199008,
+   "url": "https://www.olx.pl/d/oferta/felgi-rota-gtr-18x9-5-5x114-3-et30-gr-yaris-corolla-mitsubishi-3000gt-lancer-evo-v-x-mazda-rx-7-rx-8-lexus-is-toyota-supra-nissan-s14-felgi4u-CID5-ID1d2Vuq.html"
+  },
   "olx.pl:1109043475": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels autko \"Resorak\" TOYOTA AE86 SPRINTER TRUENO edycja 2026r.",
@@ -6882,6 +6894,12 @@
    "title": "DRZWI / BŁOTNIK TOYOTA COROLLA E21 19r-&gt;",
    "ts": 1797186132,
    "url": "https://www.olx.pl/d/oferta/drzwi-blotnik-toyota-corolla-e21-19r-ampgt-CID5-ID1dfJV8.html"
+  },
+  "olx.pl:1112016687": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "hot wchils, nowe",
+   "ts": 1797199008,
+   "url": "https://www.olx.pl/d/oferta/hot-wchils-nowe-CID88-ID1dfUl1.html"
   },
   "olx.pl:1112059213": {
    "status": "reject:price over 12000 EUR",
@@ -7542,6 +7560,12 @@
    "title": "Toyota AE86 Sprinter Trueno 1/5 Hot Wheels Fast & Furious Premium NEW",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-1-5-hot-wheels-fast-furious-premium-new-CID88-IDYNXee.html"
+  },
+  "olx.pl:908291745": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Unikat stary Track Stars Hot Wheels Toyota AE-86 Corolla resorak model",
+   "ts": 1797199008,
+   "url": "https://www.olx.pl/d/oferta/unikat-stary-track-stars-hot-wheels-toyota-ae-86-corolla-resorak-model-CID4042-IDZt6aR.html"
   },
   "olx.pl:917178909": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10087,6 +10111,12 @@
    "ts": 1797162360,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-bem-estimado-IDJLhF8.html"
   },
+  "olx.pt:676213401": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Umbreon 86 - Pokémon Card",
+   "ts": 1797199029,
+   "url": "https://www.olx.pt/d/anuncio/umbreon-86-pokmon-card-IDJLjZL.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -12360,6 +12390,12 @@
    "title": "Gefütterte Jean C&A Größe 86",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gefuetterte-jean-c-a-groesse-86-2118022064/"
+  },
+  "willhaben.at:2125856398": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2 Stk. Langarm Pullover c&a, H&M",
+   "ts": 1797199059,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stk-langarm-pullover-c-a-h-m-2125856398/"
   },
   "willhaben.at:345229845": {
    "status": "reject:price under 500 EUR (parts)",
