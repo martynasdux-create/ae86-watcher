@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 8,
+   "empty": 9,
    "fails": 0
   },
   "bazos.cz": {
@@ -7711,6 +7711,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/tranca-para-porta-IDINbsT.html"
   },
+  "olx.pt:662493294": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete com travão e descanso. Travassós-Fafe",
+   "ts": 1797136990,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-com-travo-e-descanso-travasss-fafe-IDIPKLI.html"
+  },
   "olx.pt:662639855": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot WHEELS Premium - Fast & Furious Toyota AE86 Sprinter Trueno",
@@ -8539,11 +8545,29 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/pneus-michelin-pilot-sport-4-225-45-19-excelentes-IDJAd3O.html"
   },
+  "olx.pt:673627670": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Uniroyal RainSport 5 - 225/45/19 - Excelentes",
+   "ts": 1797136990,
+   "url": "https://www.olx.pt/d/anuncio/pneus-uniroyal-rainsport-5-225-45-19-excelentes-IDJAtkq.html"
+  },
+  "olx.pt:673627957": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Michelin Pilot Sport 4 - 225/45/19 - Excelentes",
+   "ts": 1797136990,
+   "url": "https://www.olx.pt/d/anuncio/pneus-michelin-pilot-sport-4-225-45-19-excelentes-IDJAtp3.html"
+  },
   "olx.pt:673652846": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Pneus Continental Eco Contact 6 - 225/45/18 - Excelentes",
    "ts": 1797129629,
    "url": "https://www.olx.pt/d/anuncio/pneus-continental-eco-contact-6-225-45-18-excelentes-IDJAzSu.html"
+  },
+  "olx.pt:673652874": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Bridgestone Turanza T005 - 225/45/17 - Como NOVOS",
+   "ts": 1797136990,
+   "url": "https://www.olx.pt/d/anuncio/pneus-bridgestone-turanza-t005-225-45-17-como-novos-IDJAzSV.html"
   },
   "olx.pt:673652894": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8742,6 +8766,12 @@
    "title": "Motor Auto Usado Multimarcas",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/motor-auto-usado-multimarcas-IDJDU0L.html"
+  },
+  "olx.pt:674468321": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete criança azul",
+   "ts": 1797136990,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-criana-azul-IDJE01j.html"
   },
   "olx.pt:674483288": {
    "status": "reject:price over 12000 EUR",
@@ -9066,6 +9096,12 @@
    "title": "Toyota Corolla 1.5 VVT-i Exclusive",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-5-vvt-i-exclusive-IDJICCB.html"
+  },
+  "olx.pt:675628186": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Módulo / leitor de navegação do GPS TOYOTA Corolla Hatchback (_E21_)",
+   "ts": 1797136990,
+   "url": "https://www.olx.pt/d/anuncio/mdulo-leitor-de-navegao-do-gps-toyota-corolla-hatchback-e21-IDJIRKO.html"
   },
   "olx.pt:675632928": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9510,6 +9546,12 @@
    "title": "Pneus Michelin Pilot Sport 5 - 225/45/18 - Excelentes",
    "ts": 1797129629,
    "url": "https://www.olx.pt/d/anuncio/pneus-michelin-pilot-sport-5-225-45-18-excelentes-IDJLh4R.html"
+  },
+  "olx.pt:676202249": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Michelin Primacy 4 - 205/55/16 - Excelentes",
+   "ts": 1797136990,
+   "url": "https://www.olx.pt/d/anuncio/pneus-michelin-primacy-4-205-55-16-excelentes-IDJLh5T.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
