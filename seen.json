@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 25,
+   "empty": 26,
    "fails": 0
   },
   "bazos.cz": {
@@ -161,20 +161,20 @@
   },
   "dba.dk": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "finn.no": {
    "alerted": false,
    "fails": 0
   },
   "jofogas.hu": {
-   "alerted": true,
-   "fails": 9,
+   "alerted": false,
+   "fails": 0,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "marktplaats": {
    "alerted": false,
@@ -318,6 +318,18 @@
    "title": "TOYOTA COROLLA CROSS FULL LED KOPLAMP ALLES LEVERBAAR !!!",
    "ts": 1796901090,
    "url": "https://www.2dehands.be/v/auto-onderdelen/verlichting/m2367833627-toyota-corolla-cross-full-led-koplamp-alles-leverbaar"
+  },
+  "2dehands:m2375603391": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla led koplamp rechts 81110-02S70 origineel",
+   "ts": 1797226845,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/verlichting/m2375603391-toyota-corolla-led-koplamp-rechts-81110-02s70-origineel"
+  },
+  "2dehands:m2375605291": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla airbag Airbagset op aanvraag",
+   "ts": 1797226845,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/dashboard-en-schakelaars/m2375605291-toyota-corolla-airbag-airbagset-op-aanvraag"
   },
   "2dehands:m2375962721": {
    "status": "reject:no AE86 keyword",
