@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 23,
+   "empty": 24,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,7 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 7,
+   "fails": 8,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -1152,6 +1152,12 @@
    "title": "Volkswagen Golf VII Sportsvan (3/14-1/18) achterlicht Rechts",
    "ts": 1797177491,
    "url": "https://www.2dehands.be/v/auto-onderdelen/verlichting/m2476729360-volkswagen-golf-vii-sportsvan-3-14-1-18-achterlicht-rechts"
+  },
+  "2dehands:m2476851618": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2 velgen velgen Toyota gt ae86 coupe",
+   "ts": 1797212076,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/banden-en-velgen/m2476851618-2-velgen-velgen-toyota-gt-ae86-coupe"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
