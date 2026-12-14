@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 22,
+   "empty": 23,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,7 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 6,
+   "fails": 7,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -8743,6 +8743,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/initial-d-ae86-trueno-tomica-premium-drift-turn-stage-IDJq8MQ.html"
   },
+  "olx.pt:671211994": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Mercedes-Benz A 180 d BlueEFFICIENCY Edition",
+   "ts": 1797206388,
+   "url": "https://www.olx.pt/d/anuncio/mercedes-benz-a-180-d-blueefficiency-edition-IDJqkTU.html"
+  },
   "olx.pt:671238538": {
    "status": "reject:price over 12000 EUR",
    "title": "Peugeot 3008 1.5 BlueHDi Allure EAT8",
@@ -12390,6 +12396,12 @@
    "title": "Shirts kurzarm",
    "ts": 1797152402,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/shirts-kurzarm-2048466040/"
+  },
+  "willhaben.at:2056267622": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Übergangsjacke Gr. 86",
+   "ts": 1797206419,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacke-gr-86-2056267622/"
   },
   "willhaben.at:2074310508": {
    "status": "reject:price under 500 EUR (parts)",
