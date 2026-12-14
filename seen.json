@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 24,
+   "empty": 25,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,7 +169,7 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 8,
+   "fails": 9,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
@@ -10680,6 +10680,12 @@
    "title": "Set motor Steyr Seria 100 / 1200 / 700 / 8000 / 9000 / Profi",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/set-motor-steyr-seria-100-1200-700-8000-9000-profi-IDkUUG3.html"
+  },
+  "olx.ro:309175853": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Masinute hot wheels de coletie sau ideale cadou",
+   "ts": 1797219078,
+   "url": "https://www.olx.ro/d/oferta/masinute-hot-wheels-de-coletie-sau-ideale-cadou-IDkWgLj.html"
   },
   "olx.ro:309927062": {
    "status": "reject:price under 500 EUR (parts)",
