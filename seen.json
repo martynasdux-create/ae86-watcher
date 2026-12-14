@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 33,
+   "empty": 34,
    "fails": 0
   },
   "bazos.cz": {
@@ -5407,6 +5407,12 @@
    "ts": 1797271940,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477106756-hot-wheels-toyota-ae86-sprinter-trueno"
   },
+  "marktplaats:m2477132326": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Premium Team Transport 1972 Toyota Corolla Levin",
+   "ts": 1797278021,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477132326-hot-wheels-premium-team-transport-1972-toyota-corolla-levin"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -7093,6 +7099,12 @@
    "ts": 1797181389,
    "url": "https://www.olx.pl/d/oferta/henio-i-miecio-dwa-niesmiale-urwisy-szukaja-domu-pelnego-zrozumienia-CID103-ID1cM5qS.html"
   },
+  "olx.pl:1104909677": {
+   "status": "reject:no AE86 keyword",
+   "title": "Henio i Miecio - dwa psiaki które potrzebują kogoś kto pokaże im świat",
+   "ts": 1797278044,
+   "url": "https://www.olx.pl/d/oferta/henio-i-miecio-dwa-psiaki-ktore-potrzebuja-kogos-kto-pokaze-im-swiat-CID103-ID1cM5tP.html"
+  },
   "olx.pl:1104910010": {
    "status": "reject:no AE86 keyword",
    "title": "Nieśmiali ale pełni nadziei - poznaj Miecia i Henia",
@@ -7783,6 +7795,12 @@
    "ts": 1797152338,
    "url": "https://www.olx.pl/d/oferta/amortyzator-l-p-ford-escort-iii-escort-iv-orion-i-orion-ii-1-1-1-8d-09-80-10-90-CID5-IDH4XFU.html"
   },
+  "olx.pl:637531665": {
+   "status": "reject:generic Corolla without a 1983-1987 year",
+   "title": "FELGI R18 5x114,3 Honda Accord Civic X CR-V HR-V Mazda 3 6 CX-30",
+   "ts": 1797278044,
+   "url": "https://www.olx.pl/d/oferta/felgi-r18-5x114-3-honda-accord-civic-x-cr-v-hr-v-mazda-3-6-cx-30-CID5-IDH916N.html"
+  },
   "olx.pl:668677228": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "LAMPA POZYCYJNA Z OPR. ŻARÓW. TOYOTA COROLLA E8  84-88- 8161019585",
@@ -7873,6 +7891,12 @@
    "ts": 1797177498,
    "url": "https://www.olx.pl/d/oferta/felgi-r17-5x114-3-kia-sportage-iv-4-ql-venga-soul-carens-carnival-ceed-CID5-IDQ0qp2.html"
   },
+  "olx.pl:768471655": {
+   "status": "reject:generic Corolla without a 1983-1987 year",
+   "title": "FELGI R17 5x114,3 Renault Fluence Talisman Arkana I Subaru Levorg",
+   "ts": 1797278044,
+   "url": "https://www.olx.pl/d/oferta/felgi-r17-5x114-3-renault-fluence-talisman-arkana-i-subaru-levorg-CID5-IDQ0qA7.html"
+  },
   "olx.pl:768471811": {
    "status": "reject:generic Corolla without a 1983-1987 year",
    "title": "FELGI R17 5x114,3 Renault Fluence Talisman Arkana I Subaru Levorg",
@@ -7921,6 +7945,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/felgi-r16-5x114-3-lexus-ux-suzuki-sx4-s-cross-vitara-kizashi-rav4-CID5-IDQ0u2k.html"
   },
+  "olx.pl:768485041": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "FELGI R16 5x114,3 Kia Sportage IV 4 QL Venga Soul Carens Carnival Ceed",
+   "ts": 1797278044,
+   "url": "https://www.olx.pl/d/oferta/felgi-r16-5x114-3-kia-sportage-iv-4-ql-venga-soul-carens-carnival-ceed-CID5-IDQ0u41.html"
+  },
   "olx.pl:768485189": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "FELGI R16 5x114,3 Renault Megane 4 Latitude Laguna 3 Lexus ES GS IS NX",
@@ -7944,6 +7974,12 @@
    "title": "FELGI R17 5x114,3 Renault Megane 4 Latitude Laguna 3 Lexus ES GS IS NX",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/felgi-r17-5x114-3-renault-megane-4-latitude-laguna-3-lexus-es-gs-is-nx-CID5-IDQ0uhl.html"
+  },
+  "olx.pl:768486168": {
+   "status": "reject:generic Corolla without a 1983-1987 year",
+   "title": "FELGI R18 5x114,3 Subaru Legacy Levorg Outback Kia Carens Ceed Niro",
+   "ts": 1797278044,
+   "url": "https://www.olx.pl/d/oferta/felgi-r18-5x114-3-subaru-legacy-levorg-outback-kia-carens-ceed-niro-CID5-IDQ0umc.html"
   },
   "olx.pl:768487350": {
    "status": "reject:generic Corolla without a 1983-1987 year",
@@ -8280,6 +8316,12 @@
    "title": "Osłona poszycie słupka prawa środkowa Land Rover Discovery Sport FK72-243A86-AE",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/oslona-poszycie-slupka-prawa-srodkowa-land-rover-discovery-sport-fk72-243a86-ae-CID5-ID14CCOA.html"
+  },
+  "olx.pl:991590015": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TOYOTA COROLLA XII E21 HB 18-&gt; ZDERZAK TYŁ TYLNY",
+   "ts": 1797278044,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-xii-e21-hb-18-ampgt-zderzak-tyl-tylny-CID5-ID156BRl.html"
   },
   "olx.pl:997056576": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8953,6 +8995,12 @@
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/mquina-fotogrfica-compacta-fujifilm-finepix-s9400w-IDJ9jcZ.html"
   },
+  "olx.pt:667228618": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 5008 1.5 BlueHDi Allure EAT8",
+   "ts": 1797278065,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-5008-1-5-bluehdi-allure-eat8-IDJ9CDU.html"
+  },
   "olx.pt:667281634": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Porta tras lado esquerdo Audi A4 b6 avant",
@@ -9000,6 +9048,12 @@
    "title": "Servidor HP ML30 Gen9 - 16GB Ram - 2x600Gb SAS",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/servidor-hp-ml30-gen9-16gb-ram-2x600gb-sas-IDJbJ92.html"
+  },
+  "olx.pt:667829697": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "medalha Clube Militar Naval 1966 - Ø 66mm",
+   "ts": 1797278065,
+   "url": "https://www.olx.pt/d/anuncio/medalha-clube-militar-naval-1966-66mm-IDJc90J.html"
   },
   "olx.pt:667910242": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9313,6 +9367,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/moeda-1968-d-luis-i-50-reis-1886-IDJmILG.html"
   },
+  "olx.pt:670472912": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Renault Mégane E-Tech EV60 Evolution Autonomia Conforto",
+   "ts": 1797278065,
+   "url": "https://www.olx.pt/d/anuncio/renault-mgane-e-tech-ev60-evolution-autonomia-conforto-IDJneDe.html"
+  },
   "olx.pt:670541114": {
    "status": "reject:price over 12000 EUR",
    "title": "Terreno para construção em urbanização",
@@ -9439,6 +9499,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-oxelo-IDJtAtQ.html"
   },
+  "olx.pt:672168260": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 3008 1.6 BlueHDi Allure EAT6",
+   "ts": 1797278065,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-6-bluehdi-allure-eat6-IDJulFy.html"
+  },
   "olx.pt:672189965": {
    "status": "reject:no AE86 keyword",
    "title": "Servidor / Homelab 24 Cores 48 Threads 384GB ECC 10GbE Supermicro",
@@ -9475,11 +9541,29 @@
    "ts": 1797116619,
    "url": "https://www.olx.pt/d/anuncio/acessorio-phones-triton-IDJuPvM.html"
   },
+  "olx.pt:672347867": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Armaçao Limpa Vidros AUDI 80 (89, 89Q, 8A, B3)",
+   "ts": 1797278065,
+   "url": "https://www.olx.pt/d/anuncio/armaao-limpa-vidros-audi-80-89-89q-8a-b3-IDJw6or.html"
+  },
+  "olx.pt:672355206": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Corazón Trueno/Coração de Trovão (Blu-Ray)",
+   "ts": 1797278065,
+   "url": "https://www.olx.pt/d/anuncio/corazn-trueno-corao-de-trovo-blu-ray-IDJw8iO.html"
+  },
   "olx.pt:672357955": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota AE86 Sprinter Trueno Hot Wheels 2026",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-ae86-sprinter-trueno-hot-wheels-2026-IDJw919.html"
+  },
+  "olx.pt:672436764": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Elevador vidro bmw E87",
+   "ts": 1797278065,
+   "url": "https://www.olx.pt/d/anuncio/elevador-vidro-bmw-e87-IDJwtvg.html"
   },
   "olx.pt:672512947": {
    "status": "notified",
@@ -9546,6 +9630,12 @@
    "title": "Apoio de braço BMW E87",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/apoio-de-brao-bmw-e87-IDJxgxw.html"
+  },
+  "olx.pt:672895169": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete Decatlhon",
+   "ts": 1797278065,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-decatlhon-IDJxoLT.html"
   },
   "olx.pt:673054354": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10026,6 +10116,12 @@
    "title": "Farolim esquerdo TOYOTA Corolla Coupé (AE86_)",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/farolim-esquerdo-toyota-corolla-coup-ae86-IDJEUe9.html"
+  },
+  "olx.pt:674688143": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Capot AUDI 80 (89, 89Q, 8A, B3)",
+   "ts": 1797278065,
+   "url": "https://www.olx.pt/d/anuncio/capot-audi-80-89-89q-8a-b3-IDJEWcP.html"
   },
   "olx.pt:674691975": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10794,6 +10890,12 @@
    "title": "Toyota corola D4D 1.4",
    "ts": 1797259867,
    "url": "https://www.olx.pt/d/anuncio/toyota-corola-d4d-1-4-IDJLkI1.html"
+  },
+  "olx.pt:676226823": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "trenós para neve",
+   "ts": 1797278065,
+   "url": "https://www.olx.pt/d/anuncio/trens-para-neve-IDJLnuf.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
