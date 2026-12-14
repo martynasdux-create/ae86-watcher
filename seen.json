@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 26,
+   "empty": 27,
    "fails": 0
   },
   "bazos.cz": {
@@ -161,7 +161,7 @@
   },
   "dba.dk": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "finn.no": {
    "alerted": false,
@@ -169,12 +169,12 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 0,
+   "fails": 1,
    "retry_at": 1797148029.582379
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "marktplaats": {
    "alerted": false,
@@ -5832,6 +5832,12 @@
    "title": "ZDERZAK PRZEDNI GRILL TOYOTA COROLLA GT AE90",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/zderzak-przedni-grill-toyota-corolla-gt-ae90-CID5-ID17tJPS.html"
+  },
+  "olx.pl:1026892080": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "boczek tapicerka drzwi prawy przód LANCIA VOYAGER 15r.1PE86BD1AE",
+   "ts": 1797230631,
+   "url": "https://www.olx.pl/d/oferta/boczek-tapicerka-drzwi-prawy-przod-lancia-voyager-15r-1pe86bd1ae-CID5-ID17uJxu.html"
   },
   "olx.pl:1026984324": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12145,6 +12151,12 @@
    "ts": 1797152402,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-1091238627/"
   },
+  "willhaben.at:1100678235": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jogginganzüge / Trainingsanzüge / Freizeitanzüge / Sportanzüge / Jogginganzug / Mädchen Trainingsanzug / Sportanzug / Ha",
+   "ts": 1797230686,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jogginganzuege-trainingsanzuege-freizeitanzuege-sportanzuege-jogginganzug-maedchen-trainingsanzug-sportanzug-hausanzug-wohlfuehlanzug-2teiler-jogginghose-trainings-weste-trainingsweste-sport-oberteil-ev-moeglich-1100678235/"
+  },
   "willhaben.at:1123967545": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "kurze Hose C&A Grösse 86 Buben",
@@ -12259,6 +12271,12 @@
    "ts": 1797095500,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hobby-das-magazin-der-technik-verschiedene-zeitschriften-bis-1976-1391152424/"
   },
+  "willhaben.at:1407731245": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pyjama",
+   "ts": 1797230686,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pyjama-1407731245/"
+  },
   "willhaben.at:1421420757": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "MISS GRANT HOSENROCK",
@@ -12349,6 +12367,12 @@
    "ts": 1797157648,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/skianzug-schneeset-gr-86-98-1825396733/"
   },
+  "willhaben.at:1851031107": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hotwheels Toyota AE 86 Trueno",
+   "ts": 1797230686,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hotwheels-toyota-ae-86-trueno-1851031107/"
+  },
   "willhaben.at:1908451185": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "AMD Ryzen 5 - Boxed - UNLOCKED",
@@ -12432,6 +12456,12 @@
    "title": "RETTER pneumatisches Bremskolben-Rückstellwerkzeug - 16-teilig mit Adaptern",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/retter-pneumatisches-bremskolben-rueckstellwerkzeug-16-teilig-mit-adaptern-2074310508/"
+  },
+  "willhaben.at:2085933027": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Thermojeans Hello Kitty",
+   "ts": 1797230686,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/thermojeans-hello-kitty-2085933027/"
   },
   "willhaben.at:2092189489": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12546,6 +12576,12 @@
    "title": "Hot Wheels JDM - Toyota AE86 & Mitsubishi Starion - Neu & OVP",
    "ts": 1797191216,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-jdm-toyota-ae86-mitsubishi-starion-neu-ovp-965074201/"
+  },
+  "willhaben.at:989537357": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trainingsanzüge / Jogginganzüge / Sportanzüge / Freizeitanzüge / Trainingsanzug / Mädchen Sportanzug / Jogginganzug / Fr",
+   "ts": 1797230686,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/trainingsanzuege-jogginganzuege-sportanzuege-freizeitanzuege-trainingsanzug-maedchen-sportanzug-jogginganzug-freizeitanzug-hausanzug-sport-freizeit-anzug-bequemer-kuscheliger-2teiler-zweiteiler-hose-jacke-989537357/"
   },
   "willhaben.at:991391145": {
    "status": "reject:price under 500 EUR (parts)",
