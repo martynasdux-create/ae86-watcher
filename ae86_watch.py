@@ -1626,9 +1626,12 @@ def record_health(state: dict, site: str, ok: bool, detail: str, notifier: Notif
     h = state["health"].setdefault(site, {"fails": 0, "alerted": False})
     if ok:
         h.update(fails=0, alerted=False)
+        h.pop("retry_at", None)
         return
     h["fails"] += 1
     log(f"{site}: check failed ({detail}), {h['fails']} in a row")
+    if h["fails"] >= 3:   # pause 3h, then 6h, 12h ... up to 24h, so blocked sites stop being hammered
+        h["retry_at"] = time.time() + min(24, 3 * 2 ** (h["fails"] - 3)) * 3600
     if h["fails"] >= 3 and not h["alerted"]:
         if site == "mobile.de":
             hint = ("mobile.de refuses connections from cloud servers. Run the watcher on your "
@@ -1705,8 +1708,10 @@ def run_once(state: dict, notifier: Notifier, site_names: list[str], seed: bool 
         experimental = getattr(site, "experimental", False)
         trial = experimental and site.name not in state["sites_ok"]   # not proven to work yet
         h = state["health"].get(site.name) or {}
-        if trial and h.get("fails", 0) >= 3 and time.time() < h.get("retry_at", 0):
-            log(f"{site.name}: couldn't be read earlier; trying again later")
+        if h.get("fails", 0) >= 3 and time.time() < h.get("retry_at", 0):
+            # blocked / broken: leave it alone until its pause is over, check the working sites only
+            hrs = (h["retry_at"] - time.time()) / 3600
+            log(f"{site.name}: skipped (no access earlier), next try in {hrs:.0f}h")
             continue
         site_pages = FIRST_RUN_PAGES if (first or trial) else PAGES_PER_RUN
         found: dict[str, Listing] = {}
