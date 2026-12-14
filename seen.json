@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 30,
+   "empty": 31,
    "fails": 0
   },
   "bazos.cz": {
@@ -157,24 +157,24 @@
   },
   "blocket.se": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "dba.dk": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "finn.no": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 3,
-   "retry_at": 1797255468.7791076
+   "fails": 4,
+   "retry_at": 1797281485.8051918
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "marktplaats": {
    "alerted": false,
@@ -3697,6 +3697,12 @@
    "ts": 1796894040,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/remmen-en-aandrijving/m2138291731-achteras-voorwielaandrijving-van-een-ford-fiesta"
   },
+  "marktplaats:m2211182198": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Achterbumper Voor Toyota Corolla (E12) 2004-2007 Gespoten in",
+   "ts": 1797259821,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2211182198-achterbumper-voor-toyota-corolla-e12-2004-2007-gespoten-in"
+  },
   "marktplaats:m2211227875": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Motorkap Voor Toyota Corolla (E14/E15) 2007-2010 Gespoten in",
@@ -3834,6 +3840,12 @@
    "title": "Mini Gt – 1983 Toyota AE86 Sprinter Trueno *Kaido Racing* V1",
    "ts": 1796893988,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2431404767-mini-gt-1983-toyota-ae86-sprinter-trueno-kaido-racing-v1"
+  },
+  "marktplaats:m2437313832": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Trueno stuur.",
+   "ts": 1797259821,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/besturing/m2437313832-toyota-corolla-trueno-stuur"
   },
   "marktplaats:m2441339864": {
    "status": "reject:model car / merchandise",
@@ -5203,6 +5215,12 @@
    "ts": 1797085718,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2476310894-koplamp-links-nieuw-toyota-corolla-iv-e12-e120"
   },
+  "marktplaats:m2476331198": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid GR-Sport",
+   "ts": 1797259821,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2476331198-toyota-corolla-touring-sports-1-8-hybrid-gr-sport"
+  },
   "marktplaats:m2476348526": {
    "status": "reject:model car / merchandise",
    "title": "Hotwheels Toyota Trueno Sprinter AE86 crème",
@@ -5316,6 +5334,30 @@
    "title": "Toyota Corolla MK12 [E210] - Voorbumper spoiler",
    "ts": 1797251614,
    "url": "https://www.marktplaats.nl/v/auto-diversen/tuning-en-styling/m2476973962-toyota-corolla-mk12-e210-voorbumper-spoiler"
+  },
+  "marktplaats:m2476977967": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla E11 - Indiglo Tellerplaten",
+   "ts": 1797259821,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/tuning-en-styling/m2476977967-toyota-corolla-e11-indiglo-tellerplaten"
+  },
+  "marktplaats:m2476978424": {
+   "status": "reject:model car / merchandise",
+   "title": "Trueno",
+   "ts": 1797259821,
+   "url": "https://www.marktplaats.nl/v/boeken/stripboeken/m2476978424-trueno"
+  },
+  "marktplaats:m2476984825": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zeus LED lamp Bluetooth luidspreker",
+   "ts": 1797259821,
+   "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2476984825-zeus-led-lamp-bluetooth-luidspreker"
+  },
+  "marktplaats:m2477019773": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Business Aut. [ Adapt.cruise Camer",
+   "ts": 1797259821,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477019773-toyota-corolla-1-8-hybrid-business-aut-adapt-cruise-camer"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -5917,6 +5959,12 @@
    "ts": 1797177515,
    "url": "https://www.olx.bg/d/ad/japan-racing-jr-11-17-cherveni-dzhanti-CID1625-IDa9Qxn.html"
   },
+  "olx.bg:150119600": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Универсален комплект за спирачни апарати и бутала 12 части geko",
+   "ts": 1797259858,
+   "url": "https://www.olx.bg/d/ad/universalen-komplekt-za-spirachni-aparati-i-butala-12-chasti-geko-CID1012-IDa9SXS.html"
+  },
   "olx.bg:83428584": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Инструменти за спирачни апарати с ляво и дясно въртене 21 ч. 50061",
@@ -6402,6 +6450,12 @@
    "title": "Hot wheels premium toyota ae86 sprinter trueno fast&furious",
    "ts": 1797177498,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-toyota-ae86-sprinter-trueno-fast-furious-CID88-ID19QwBF.html"
+  },
+  "olx.pl:1062119919": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sniper Ghost Warrior XBox 360 Wersja pudełkowa",
+   "ts": 1797259843,
+   "url": "https://www.olx.pl/d/oferta/sniper-ghost-warrior-xbox-360-wersja-pudelkowa-CID99-ID19SxUr.html"
   },
   "olx.pl:1063831338": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7315,6 +7369,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-mainline-CID88-ID1dlkyZ.html"
   },
+  "olx.pl:1113670306": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota GR Corolla Toyota GR COROLLA CIRCUIT EDITION, 1.6 Turbo, 305 KM, 2023",
+   "ts": 1797259843,
+   "url": "https://www.olx.pl/d/oferta/toyota-gr-corolla-toyota-gr-corolla-circuit-edition-1-6-turbo-305-km-2023-CID5-ID1dmQvi.html"
+  },
   "olx.pl:1113817442": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla Jedyna taka w polsce zobacz",
@@ -7416,6 +7476,12 @@
    "title": "Henio – wciąż wierzy, że gdzieś czeka na niego prawdziwy dom…",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/henio-wciaz-wierzy-ze-gdzies-czeka-na-niego-prawdziwy-dom-CID103-ID1dy7am.html"
+  },
+  "olx.pl:1116362187": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 2022 Hybryda-LPG",
+   "ts": 1797259843,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-2022-hybryda-lpg-CID5-ID1dy8NJ.html"
   },
   "olx.pl:1116530318": {
    "status": "reject:no AE86 keyword",
@@ -10615,6 +10681,12 @@
    "ts": 1797199029,
    "url": "https://www.olx.pt/d/anuncio/umbreon-86-pokmon-card-IDJLjZL.html"
   },
+  "olx.pt:676216145": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota corola D4D 1.4",
+   "ts": 1797259867,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corola-d4d-1-4-IDJLkI1.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -12529,6 +12601,18 @@
    "ts": 1797095397,
    "url": "https://www.tori.fi/recommerce/forsale/item/51105864"
   },
+  "tori.fi:51248044": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Thule SquareBar Evo 127 cm 712300 telineputkipari",
+   "ts": 1797259880,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51248044"
+  },
+  "tori.fi:51248629": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Thule Evo Clamp 710500 4 kpl jalkasarja",
+   "ts": 1797259880,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51248629"
+  },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kaasuvaijereita vanhoihin autoihin 1960-92",
@@ -12600,6 +12684,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae86-sprinter-trueno-1044794715/"
+  },
+  "willhaben.at:1049600204": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Steyr Ersatzteile",
+   "ts": 1797259898,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/steyr-ersatzteile-1049600204/"
   },
   "willhaben.at:1082799292": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12895,6 +12985,12 @@
    "ts": 1797157648,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/amd-ryzen-5-boxed-unlocked-1908451185/"
   },
+  "willhaben.at:1914989142": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2 Paar Baby-Winterfäustlinge",
+   "ts": 1797259898,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-paar-baby-winterfaeustlinge-1914989142/"
+  },
   "willhaben.at:1916908398": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Baby-Weihnachtspullover und -Sweatshirt, Größe 86",
@@ -13092,6 +13188,12 @@
    "title": "1x Neuwertig 2 x Neu - Baby Mädchen Bodies Gr 86 92 H&M - C&A",
    "ts": 1797145227,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/1x-neuwertig-2-x-neu-baby-maedchen-bodies-gr-86-92-h-m-c-a-825296375/"
+  },
+  "willhaben.at:834970647": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Jacken & Schneeoveral Gr. 80, 86 & 92",
+   "ts": 1797259898,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-jacken-schneeoveral-gr-80-86-92-834970647/"
   },
   "willhaben.at:835613194": {
    "status": "reject:price under 500 EUR (parts)",
