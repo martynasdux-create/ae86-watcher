@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 34,
+   "empty": 35,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,8 +169,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 4,
-   "retry_at": 1797281485.8051918
+   "fails": 5,
+   "retry_at": 1797325833.379072
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -3625,6 +3625,12 @@
    "ts": 1797271926,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-sprinter-trueno-vitrinenmodell/3599480570-23-8235"
   },
+  "kleinanzeigen:3599641609": {
+   "status": "reject:model car / merchandise",
+   "title": "HotWheels Toyota AE86 - Abholung oder Versand",
+   "ts": 1797282548,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hotwheels-toyota-ae86-abholung-oder-versand/3599641609-23-8255"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -3852,6 +3858,12 @@
    "title": "Toyota Corolla Trueno stuur.",
    "ts": 1797259821,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/besturing/m2437313832-toyota-corolla-trueno-stuur"
+  },
+  "marktplaats:m2440984784": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Steun (diversen) van een Toyota Corolla",
+   "ts": 1797282564,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2440984784-steun-diversen-van-een-toyota-corolla"
   },
   "marktplaats:m2441339864": {
    "status": "reject:model car / merchandise",
@@ -12859,6 +12871,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/babyjeans-gr-86-1017990337/"
   },
+  "willhaben.at:1018770268": {
+   "status": "reject:parts listing",
+   "title": "Alle Hersteller Armaturenbrett ohne Airbags gurte",
+   "ts": 1797282645,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/alle-hersteller-armaturenbrett-ohne-airbags-gurte-1018770268/"
+  },
   "willhaben.at:1022427543": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Aroba Edelstahl Ladekantenschutz passend an Lager für viele Fahrzeuge Stoßstangenschutz passgenau mit Abkantung V2A ab 3",
@@ -13434,6 +13452,12 @@
    "title": "2 Stk. langarmbodys Bodies Langarm Gr 80/86 H&M, C&A",
    "ts": 1797152402,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stk-langarmbodys-bodies-langarm-gr-80-86-h-m-c-a-835613194/"
+  },
+  "willhaben.at:841045029": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sportluftfilter Offen immer wieder verwendbar",
+   "ts": 1797282645,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sportluftfilter-offen-immer-wieder-verwendbar-841045029/"
   },
   "willhaben.at:843656513": {
    "status": "reject:no AE86 keyword",
