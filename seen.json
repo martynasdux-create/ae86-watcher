@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 32,
+   "empty": 33,
    "fails": 0
   },
   "bazos.cz": {
@@ -3619,6 +3619,12 @@
    "ts": 1797244588,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-team-transport-2er-set-ae86-nissan-180sx/3599054593-23-1674"
   },
+  "kleinanzeigen:3599480570": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota Sprinter Trueno Vitrinenmodell",
+   "ts": 1797271926,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-sprinter-trueno-vitrinenmodell/3599480570-23-8235"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -5353,6 +5359,18 @@
    "ts": 1797259821,
    "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2476984825-zeus-led-lamp-bluetooth-luidspreker"
   },
+  "marktplaats:m2476984845": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla E12 - Voorbumper spoiler",
+   "ts": 1797271940,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/tuning-en-styling/m2476984845-toyota-corolla-e12-voorbumper-spoiler"
+  },
+  "marktplaats:m2477015103": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "REPAIR MANUAL CHASSIS-BODY TOYOTA COROLLA EE90 AE92 CE90",
+   "ts": 1797271940,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2477015103-repair-manual-chassis-body-toyota-corolla-ee90-ae92-ce90"
+  },
   "marktplaats:m2477019773": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla 1.8 Hybrid Business Aut. [ Adapt.cruise Camer",
@@ -5376,6 +5394,18 @@
    "title": "Hotwheels Toyota AE86 Sprinter",
    "ts": 1797265898,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477074229-hotwheels-toyota-ae86-sprinter"
+  },
+  "marktplaats:m2477096891": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797271940,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477096891-hot-wheels-toyota-ae86-sprinter-trueno"
+  },
+  "marktplaats:m2477106756": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797271940,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477106756-hot-wheels-toyota-ae86-sprinter-trueno"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8268,6 +8298,12 @@
    "title": "1051 MB FELGI 15 5x100 TOYOTA AVENSIS COROLLA",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/1051-mb-felgi-15-5x100-toyota-avensis-corolla-CID5-ID15vVW4.html"
+  },
+  "olx.pl:997905347": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Sprinter Trueno Hot Wheels 2022 r. 17/250 HCW77-M524nr1357",
+   "ts": 1797271959,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-2022-r-17-250-hcw77-m524nr1357-CID88-ID15x6Lx.html"
   },
   "olx.pl:998078691": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12852,6 +12888,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae86-sprinter-trueno-1209663469/"
+  },
+  "willhaben.at:1216577626": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Body Kurzarm Größe 92",
+   "ts": 1797272007,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/body-kurzarm-groesse-92-1216577626/"
   },
   "willhaben.at:1224145545": {
    "status": "reject:price under 500 EUR (parts)",
