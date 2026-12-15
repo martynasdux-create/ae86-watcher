@@ -60,6 +60,10 @@
    "h": "498e123396f42d9e",
    "url": "https://www.dba.dk/recommerce/forsale/item/8767569"
   },
+  "kleinanzeigen:2813932318": {
+   "h": "a8b92470f4e0ffed",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-coupe-gt-16-v-ae86-getriebe/2813932318-223-1377"
+  },
   "kleinanzeigen:3535227095": {
    "h": "1e3d4dcd990b8bc7",
    "url": "https://www.kleinanzeigen.de/s-anzeige/maxilite-felgen-satz-4x-7x13-4x114-3-toyota-ae86-minilight-style/3535227095-223-17116"
@@ -144,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 48,
+   "empty": 49,
    "fails": 0
   },
   "bazos.cz": {
@@ -1254,6 +1258,12 @@
    "title": "AutoGids 218",
    "ts": 1797335780,
    "url": "https://www.2dehands.be/v/boeken/auto-s-folders-en-tijdschriften/m2477297917-autogids-218"
+  },
+  "2dehands:m2477487780": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Motorkap nieuw org. Toyota Corolla Cross ->20 53301-16170",
+   "ts": 1797367418,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2477487780-motorkap-nieuw-org-toyota-corolla-cross-20-53301-16170"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -3043,6 +3053,12 @@
    "ts": 1797104755,
    "url": "https://www.kleinanzeigen.de/s-anzeige/anhaengerkupplung-audi-80-89-b3-8a-86-94-16361/2718495610-223-17038"
   },
+  "kleinanzeigen:2813932318": {
+   "status": "notified",
+   "title": "Toyota corolla coupe gt 16 v ae86 Getriebe",
+   "ts": 1797367385,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-coupe-gt-16-v-ae86-getriebe/2813932318-223-1377"
+  },
   "kleinanzeigen:2843428247": {
    "status": "reject:parts listing",
    "title": "❗ Motor FA20 1ND-TV 1NDTV SUBARU TOYOTA 2.0 1.4 D D4D GT 86 TREZIA AURIS VAN COROLLA IQ URBAN CRUISER VERSO S YARIS 75PS",
@@ -3804,6 +3820,24 @@
    "title": "Jeans Latzhose Blumen Spitze C&A 86",
    "ts": 1797344381,
    "url": "https://www.kleinanzeigen.de/s-anzeige/jeans-latzhose-blumen-spitze-c-a-86/3600083936-22-1704"
+  },
+  "kleinanzeigen:3600373733": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota AE86",
+   "ts": 1797367381,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86/3600373733-23-1577"
+  },
+  "kleinanzeigen:3600391060": {
+   "status": "reject:model car / merchandise",
+   "title": "Toyota AE86 1:18",
+   "ts": 1797367381,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-1-18/3600391060-249-8450"
+  },
+  "kleinanzeigen:3600392686": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota AE86",
+   "ts": 1797367381,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86/3600392686-23-1577"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -5749,6 +5783,12 @@
    "ts": 1797350487,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477373685-toyota-corolla-touring-sports-hybrid-180-gr-sport-originee"
   },
+  "marktplaats:m2477410443": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Koplamp Links LED (90154118)",
+   "ts": 1797367399,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2477410443-toyota-corolla-koplamp-links-led-90154118"
+  },
   "marktplaats:m2477441523": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Autoweek Classics 12 2026 Ford Sierra Cosworth, Citroèn ZX",
@@ -5766,6 +5806,12 @@
    "title": "Winterjas 2 kanten draagbaar",
    "ts": 1797361889,
    "url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/kinderkleding-kinder-kledingpakketten/m2477452906-winterjas-2-kanten-draagbaar"
+  },
+  "marktplaats:m2477486726": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Motorkap nieuw org. Toyota Corolla Cross ->20 53301-16170",
+   "ts": 1797367399,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477486726-motorkap-nieuw-org-toyota-corolla-cross-20-53301-16170"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7158,6 +7204,18 @@
    "title": "ASA - BBS 18\" 5x114,3 Toyota Mazda ,Honda ,Kia ,Hyundai ,Nissan -KUTE",
    "ts": 1797335787,
    "url": "https://www.olx.pl/d/oferta/asa-bbs-18-5x114-3-toyota-mazda-honda-kia-hyundai-nissan-kute-CID5-ID1b8bKW.html"
+  },
+  "olx.pl:1080704363": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Drift",
+   "ts": 1797367424,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-drift-CID88-ID1b8vzx.html"
+  },
+  "olx.pl:1080705071": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Drift 2",
+   "ts": 1797367424,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-drift-2-CID88-ID1b8vKX.html"
   },
   "olx.pl:1081817046": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9235,6 +9293,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/1-18-toyota-trueno-ae86-initial-d-otto-ot444-IDIxGcq.html"
   },
+  "olx.pt:658261665": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Casaco comprido acolchoado",
+   "ts": 1797367448,
+   "url": "https://www.olx.pt/d/anuncio/casaco-comprido-acolchoado-IDIxZWD.html"
+  },
   "olx.pt:658485529": {
    "status": "reject:part listing",
    "title": "Kit Travagem Wilwood AP EBC Toyota AE86 BMW E30 Nissan S14 GT86",
@@ -9612,6 +9676,12 @@
    "title": "Volantes Toyota (2005–2025)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/volantes-toyota-20052025-IDJctXQ.html"
+  },
+  "olx.pt:668266360": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete como nova",
+   "ts": 1797367448,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-como-nova-IDJdYBG.html"
   },
   "olx.pt:668484074": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13873,6 +13943,12 @@
    "ts": 1797244680,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bilder-1459646591/"
   },
+  "willhaben.at:1480300590": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "C&A Baby Club T-Shirt und Leggings Gr. 86 rot/ weiß",
+   "ts": 1797367478,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-baby-club-t-shirt-und-leggings-gr-86-rot-weiss-1480300590/"
+  },
   "willhaben.at:1482156301": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
@@ -14550,6 +14626,13 @@
    "t": "toyota corolla ae86 og ae82 rat",
    "url": "https://www.dba.dk/recommerce/forsale/item/8767569"
   },
+  "kleinanzeigen:2813932318": {
+   "F": "4c4a8c48eb8d8585",
+   "h": "a8b92470f4e0ffed",
+   "p": 980.0,
+   "t": "toyota corolla coupe gt 16 v ae86 getriebe",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-coupe-gt-16-v-ae86-getriebe/2813932318-223-1377"
+  },
   "kleinanzeigen:3535227095": {
    "F": null,
    "h": "1e3d4dcd990b8bc7",
@@ -14735,6 +14818,10 @@
   "dba.dk:23174737": {
    "f": "011c4aaac3cd5e6c",
    "url": "https://www.dba.dk/recommerce/forsale/item/23174737"
+  },
+  "kleinanzeigen:2813932318": {
+   "f": "4c4a8c48eb8d8585",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-coupe-gt-16-v-ae86-getriebe/2813932318-223-1377"
   },
   "kleinanzeigen:3535227095": {
    "f": "cc4136a78565f33d",
