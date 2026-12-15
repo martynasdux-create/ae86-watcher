@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 37,
+   "empty": 38,
    "fails": 0
   },
   "bazos.cz": {
@@ -1512,6 +1512,12 @@
    "title": "modely 1:18 - Toyota Sprinter ,Toyota Soarer",
    "ts": 1797095470,
    "url": "https://ostatne.bazos.sk/inzerat/198296400/modely-118-toyota-sprinter-toyota-soarer.php"
+  },
+  "bazos.sk:198529634": {
+   "status": "reject:no AE86 keyword",
+   "title": "Honda civic ep3 Type-R",
+   "ts": 1797300806,
+   "url": "https://auto.bazos.sk/inzerat/198529634/honda-civic-ep3-type-r.php"
   },
   "blocket.se:20758036": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7207,6 +7213,12 @@
    "ts": 1797292997,
    "url": "https://www.olx.pl/d/oferta/sentino-krol-bluza-z-kapturem-koncertowa-merch-nowa-unisex-m-CID87-ID1cNbBf.html"
   },
+  "olx.pl:1105172179": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sentino Król Bluza z Kapturem Koncertowa Merch Nowa Unisex XL",
+   "ts": 1797300756,
+   "url": "https://www.olx.pl/d/oferta/sentino-krol-bluza-z-kapturem-koncertowa-merch-nowa-unisex-xl-CID87-ID1cNbLJ.html"
+  },
   "olx.pl:1105842612": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Podnośnik do szyby mechanizm naprawa regeneracja sprzedaż montaż VW Audi BMW Opel Ford Skoda Seat Renault Peugeot Citroe",
@@ -9625,6 +9637,12 @@
    "ts": 1797116619,
    "url": "https://www.olx.pt/d/anuncio/acessorio-phones-triton-IDJuPvM.html"
   },
+  "olx.pt:672306969": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Iphone 6s 64gb usado",
+   "ts": 1797300777,
+   "url": "https://www.olx.pt/d/anuncio/iphone-6s-64gb-usado-IDJuWKN.html"
+  },
   "olx.pt:672347867": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Armaçao Limpa Vidros AUDI 80 (89, 89Q, 8A, B3)",
@@ -10452,6 +10470,12 @@
    "title": "Motor completo TOYOTA Corolla Sedan (_E10_)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/motor-completo-toyota-corolla-sedan-e10-IDJI47k.html"
+  },
+  "olx.pt:675455395": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kyosho Toyota Sprinter Trueno AE86",
+   "ts": 1797300777,
+   "url": "https://www.olx.pt/d/anuncio/kyosho-toyota-sprinter-trueno-ae86-IDJI8NR.html"
   },
   "olx.pt:675494911": {
    "status": "reject:price over 12000 EUR",
