@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 43,
+   "empty": 44,
    "fails": 0
   },
   "bazos.cz": {
@@ -6667,6 +6667,12 @@
    "ts": 1797335787,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-f-f-toyota-ae86-box-5-CID88-ID18L0iX.html"
   },
+  "olx.pl:1045552120": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels - Boulevard - Toyota AE86 Sprinter Trueno- BOX 5",
+   "ts": 1797337399,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-boulevard-toyota-ae86-sprinter-trueno-box-5-CID88-ID18L1RS.html"
+  },
   "olx.pl:1047825258": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kratka zderzaka lewa  przód Hyundai i30 86.553G.4AE0",
@@ -11299,6 +11305,12 @@
    "ts": 1797278065,
    "url": "https://www.olx.pt/d/anuncio/trens-para-neve-IDJLnuf.html"
   },
+  "olx.pt:676235325": {
+   "status": "reject:no AE86 keyword",
+   "title": "Mini Clubman cooper D",
+   "ts": 1797337419,
+   "url": "https://www.olx.pt/d/anuncio/mini-clubman-cooper-d-IDJLpHn.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -14004,6 +14016,12 @@
    "title": "Hose und Sweatshirt für Buben Gr. 86",
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hose-und-sweatshirt-fuer-buben-gr-86-848551839/"
+  },
+  "willhaben.at:853363111": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Wintermantel mit abnehmbarem Webpelz",
+   "ts": 1797337449,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/wintermantel-mit-abnehmbarem-webpelz-853363111/"
   },
   "willhaben.at:865468879": {
    "status": "reject:price under 500 EUR (parts)",
