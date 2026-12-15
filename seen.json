@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 36,
+   "empty": 37,
    "fails": 0
   },
   "bazos.cz": {
@@ -1182,6 +1182,12 @@
    "title": "AutoGids 678 Nissan Micra 160SR/Porsche Cayman S/Dacia Logan",
    "ts": 1797251628,
    "url": "https://www.2dehands.be/v/boeken/auto-s-folders-en-tijdschriften/m2476970133-autogids-678-nissan-micra-160sr-porsche-cayman-s-dacia-logan"
+  },
+  "2dehands:m2477189779": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Brandstofpomp Seat Leon 1P 2.0 FSI VDO 1K0919051AE 2005-2013",
+   "ts": 1797292989,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/brandstofsystemen/m2477189779-brandstofpomp-seat-leon-1p-2-0-fsi-vdo-1k0919051ae-2005-2013"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -5425,6 +5431,12 @@
    "ts": 1797271940,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477106756-hot-wheels-toyota-ae86-sprinter-trueno"
   },
+  "marktplaats:m2477118514": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Touring Sports 2.0 Hybrid Carplay&Android/ACC",
+   "ts": 1797292973,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477118514-toyota-corolla-touring-sports-2-0-hybrid-carplay-android-acc"
+  },
   "marktplaats:m2477132326": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Premium Team Transport 1972 Toyota Corolla Levin",
@@ -5442,6 +5454,12 @@
    "title": "Thuiskomer SUZUKI Vitara S-Cross TOYOTA Yaris Cr CHR Corolla",
    "ts": 1797288325,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/banden-en-velgen/m2477178608-thuiskomer-suzuki-vitara-s-cross-toyota-yaris-cr-chr-corolla"
+  },
+  "marktplaats:m2477188253": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "instruktieboekje Toyota Corolla 30",
+   "ts": 1797292973,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2477188253-instruktieboekje-toyota-corolla-30"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7177,6 +7195,18 @@
    "ts": 1797251634,
    "url": "https://www.olx.pl/d/oferta/vw-touran-19-tdi-avq-03r-turbo-turbina-turbosprezarka-kolektor-komplet-CID5-ID1cMT1g.html"
   },
+  "olx.pl:1105171270": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sentino Król Bluza z Kapturem Koncertowa Merch Nowa Unisex XL",
+   "ts": 1797292997,
+   "url": "https://www.olx.pl/d/oferta/sentino-krol-bluza-z-kapturem-koncertowa-merch-nowa-unisex-xl-CID87-ID1cNbx4.html"
+  },
+  "olx.pl:1105171529": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sentino Król Bluza z Kapturem Koncertowa Merch Nowa Unisex M",
+   "ts": 1797292997,
+   "url": "https://www.olx.pl/d/oferta/sentino-krol-bluza-z-kapturem-koncertowa-merch-nowa-unisex-m-CID87-ID1cNbBf.html"
+  },
   "olx.pl:1105842612": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Podnośnik do szyby mechanizm naprawa regeneracja sprzedaż montaż VW Audi BMW Opel Ford Skoda Seat Renault Peugeot Citroe",
@@ -8599,6 +8629,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/espelho-em-muito-bom-estado-IDHR1IJ.html"
   },
+  "olx.pt:648734039": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 508 1.6 Hybrid Allure e-EAT8",
+   "ts": 1797293020,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-508-1-6-hybrid-allure-e-eat8-IDHU1mf.html"
+  },
   "olx.pt:648866654": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "1:64 Miniaturas Por Race e Mini GT",
@@ -9408,6 +9444,12 @@
    "title": "Moeda (1968) D.Luis I - 50 Reis 1886",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/moeda-1968-d-luis-i-50-reis-1886-IDJmILG.html"
+  },
+  "olx.pt:670371644": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "AUDI A2 MÓDULO AMPLIFICADOR SOM RÁDIO - MD048",
+   "ts": 1797293020,
+   "url": "https://www.olx.pt/d/anuncio/audi-a2-mdulo-amplificador-som-rdio-md048-IDJmOhS.html"
   },
   "olx.pt:670472912": {
    "status": "reject:price over 12000 EUR",
@@ -13308,6 +13350,12 @@
    "title": "Briefmarken österreich postfrisch MarkenBücher personalisierte Marken",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/briefmarken-oesterreich-postfrisch-markenbuecher-personalisierte-marken-1949811082/"
+  },
+  "willhaben.at:2004558348": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "JAPAN RACING JR21 17\" 18\" 19\" 20\"",
+   "ts": 1797293053,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/japan-racing-jr21-17-18-19-20-2004558348/"
   },
   "willhaben.at:2005213393": {
    "status": "reject:price under 500 EUR (parts)",
