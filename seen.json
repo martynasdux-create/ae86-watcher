@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 41,
+   "empty": 42,
    "fails": 0
   },
   "bazos.cz": {
@@ -169,8 +169,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 5,
-   "retry_at": 1797325833.379072
+   "fails": 6,
+   "retry_at": 1797417544.8116598
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -1597,6 +1597,18 @@
    "ts": 1797095378,
    "url": "https://www.blocket.se/recommerce/forsale/item/25561331"
   },
+  "blocket.se:26012989": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla 2020 golvmattor",
+   "ts": 1797331136,
+   "url": "https://www.blocket.se/recommerce/forsale/item/26012989"
+  },
+  "blocket.se:26541788": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Carina reparationshandbok 1968–1981",
+   "ts": 1797331136,
+   "url": "https://www.blocket.se/recommerce/forsale/item/26541788"
+  },
   "blocket.se:27029903": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Vinterdäck och fälgar",
@@ -1663,6 +1675,12 @@
    "ts": 1797095419,
    "url": "https://www.dba.dk/recommerce/forsale/item/11083740"
   },
+  "dba.dk:1312623": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Andet biltilbehør, Toyota Corolla",
+   "ts": 1797331144,
+   "url": "https://www.dba.dk/recommerce/forsale/item/1312623"
+  },
   "dba.dk:13161907": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota corolla",
@@ -1698,6 +1716,12 @@
    "title": "Mattel - Hotwheels, Toyota",
    "ts": 1797095413,
    "url": "https://www.dba.dk/recommerce/forsale/item/17154667"
+  },
+  "dba.dk:17855315": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Corolla EE90",
+   "ts": 1797331144,
+   "url": "https://www.dba.dk/recommerce/forsale/item/17855315"
   },
   "dba.dk:17875840": {
    "status": "reject:price under 500 EUR (parts)",
@@ -1818,6 +1842,12 @@
    "title": "Mattel - Hotwheels, Toyota",
    "ts": 1797095417,
    "url": "https://www.dba.dk/recommerce/forsale/item/2219459"
+  },
+  "dba.dk:2243909": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Klistermærker, Klistermærke",
+   "ts": 1797331144,
+   "url": "https://www.dba.dk/recommerce/forsale/item/2243909"
   },
   "dba.dk:22544822": {
    "status": "reject:price under 500 EUR (parts)",
@@ -1992,6 +2022,12 @@
    "title": "Toyota Corolla AE86 og AE82. Rat",
    "ts": 1797095417,
    "url": "https://www.dba.dk/recommerce/forsale/item/8767569"
+  },
+  "dba.dk:8931615": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Corolla KE70 håndtag til bagklap",
+   "ts": 1797331144,
+   "url": "https://www.dba.dk/recommerce/forsale/item/8931615"
   },
   "finn.no:170999363": {
    "status": "reject:price under 500 EUR (parts)",
@@ -3744,6 +3780,12 @@
    "title": "TOYOTA COROLLA ESTATE KOPLAMP LINKS 81150-02S70 ORGINEEL",
    "ts": 1796901040,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m1976966092-toyota-corolla-estate-koplamp-links-81150-02s70-orgineel"
+  },
+  "marktplaats:m2014847776": {
+   "status": "reject:no AE86 keyword",
+   "title": "TOYOTA COROLLA DEUR PORTİER E21",
+   "ts": 1797331078,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2014847776-toyota-corolla-deur-portier-e21"
   },
   "marktplaats:m2034625553": {
    "status": "reject:price under 500 EUR (parts)",
@@ -5568,6 +5610,12 @@
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Business Plus + tre",
    "ts": 1797315211,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477214341-toyota-corolla-touring-sports-1-8-hybrid-business-plus-tre"
+  },
+  "marktplaats:m2477277128": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Touch 2  Go, Go Plus Navigation ✅ 2026 Europa",
+   "ts": 1797331078,
+   "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2477277128-toyota-touch-2-go-go-plus-navigation-2026-europa"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7933,6 +7981,12 @@
    "ts": 1797265919,
    "url": "https://www.olx.pl/d/oferta/alufelgi-5x114-3-r17-oryginalne-toyota-corolla-auris-camry-nowe-opony-CID5-ID1dJ31K.html"
   },
+  "olx.pl:1119083340": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota GR Corolla Toyota Corolla 2 0 Hybrid Df 195KM GR Sport",
+   "ts": 1797331103,
+   "url": "https://www.olx.pl/d/oferta/toyota-gr-corolla-toyota-corolla-2-0-hybrid-df-195km-gr-sport-CID5-ID1dJyHi.html"
+  },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "LAMPA PRZEDNIA PRZÓD PRAWA FORD B-MAX 2012-",
@@ -9487,6 +9541,18 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-criana-IDJl33d.html"
   },
+  "olx.pt:669965280": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Injetor AUDI 80 (89, 89Q, 8A, B3)",
+   "ts": 1797331128,
+   "url": "https://www.olx.pt/d/anuncio/injetor-audi-80-89-89q-8a-b3-IDJl6zC.html"
+  },
+  "olx.pt:669982975": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Alternador AUDI 80 (89, 89Q, 8A, B3)",
+   "ts": 1797331128,
+   "url": "https://www.olx.pt/d/anuncio/alternador-audi-80-89-89q-8a-b3-IDJlbb1.html"
+  },
   "olx.pt:669983089": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Amplificador de colunas TOYOTA Corolla Sedan (_E10_)",
@@ -9541,11 +9607,23 @@
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/kit-distribuio-toyota-corolla-celica-mr-2-1-6-novo-IDJm0el.html"
   },
+  "olx.pt:670181606": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Parachoque renault talismã",
+   "ts": 1797331128,
+   "url": "https://www.olx.pt/d/anuncio/parachoque-renault-talism-IDJm0QK.html"
+  },
   "olx.pt:670181610": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Parachoque Bmw e87",
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/parachoque-bmw-e87-IDJm0QO.html"
+  },
+  "olx.pt:670181978": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Parachoque renault talismã",
+   "ts": 1797331128,
+   "url": "https://www.olx.pt/d/anuncio/parachoque-renault-talism-IDJm0VK.html"
   },
   "olx.pt:670279181": {
    "status": "reject:price over 12000 EUR",
@@ -12631,6 +12709,12 @@
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/roata-de-rezerva-slim-mercedes-audi-bmw-hyundai-volkswagen-volvo-IDlaSiK.html"
   },
+  "olx.ro:312991759": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Cross Toyota Corolla Cross 1.8 Hybrid Active e-cvt FWD – in stoc la Sibiu",
+   "ts": 1797331111,
+   "url": "https://www.olx.ro/d/oferta/toyota-corolla-cross-toyota-corolla-cross-1-8-hybrid-active-e-cvt-fwd-in-stoc-la-sibiu-IDlbhsb.html"
+  },
   "otomoto.pl:6E9fO8": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla",
@@ -13093,6 +13177,12 @@
    "ts": 1797177529,
    "url": "https://www.tori.fi/recommerce/forsale/item/9980432"
   },
+  "willhaben.at:1008510767": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Anzug Junge Größe 86",
+   "ts": 1797331157,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/anzug-junge-groesse-86-1008510767/"
+  },
   "willhaben.at:1012444117": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "C&A langarm Shirt Gr. 86",
@@ -13417,6 +13507,12 @@
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-t-shirts-gr-86-92-1649728789/"
   },
+  "willhaben.at:1654201773": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Weihnachts Pullover",
+   "ts": 1797331157,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachts-pullover-1654201773/"
+  },
   "willhaben.at:1657504031": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Süße Winterjacke / Jacke / Mantel",
@@ -13470,6 +13566,12 @@
    "title": "kleid c&a gr 86",
    "ts": 1797323877,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kleid-c-a-gr-86-1761021690/"
+  },
+  "willhaben.at:1797112854": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Neuwertig Bodies C&A Gr86",
+   "ts": 1797331157,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/neuwertig-bodies-c-a-gr86-1797112854/"
   },
   "willhaben.at:1821138547": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13543,6 +13645,18 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/briefmarken-oesterreich-postfrisch-markenbuecher-personalisierte-marken-1949811082/"
   },
+  "willhaben.at:1962762448": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Weihnachtsbody C&A Gr86",
+   "ts": 1797331157,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachtsbody-c-a-gr86-1962762448/"
+  },
+  "willhaben.at:1995256182": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2er Set C&A Pyjamas mit Füsschen 92 (eher klein geschnitten)",
+   "ts": 1797331157,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2er-set-c-a-pyjamas-mit-fuesschen-92-eher-klein-geschnitten-1995256182/"
+  },
   "willhaben.at:2004558348": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "JAPAN RACING JR21 17\" 18\" 19\" 20\"",
@@ -13572,6 +13686,12 @@
    "title": "2 Stück LED Xenonlampen - Xenonbrenner, 6000 Kelvin, Neu!",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stueck-led-xenonlampen-xenonbrenner-6000-kelvin-neu-2020778617/"
+  },
+  "willhaben.at:2021647696": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bodies C&A Gr86",
+   "ts": 1797331157,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bodies-c-a-gr86-2021647696/"
   },
   "willhaben.at:2040707775": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13692,6 +13812,18 @@
    "title": "BLACK FRIDAY RABATT -10% auf ALLES!! Passgenaue EVA Fußmattenset oder Kofferraumwannen um nur 69,99 €",
    "ts": 1797235447,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/black-friday-rabatt-10-auf-alles-passgenaue-eva-fussmattenset-oder-kofferraumwannen-um-nur-69-99-465495603/"
+  },
+  "willhaben.at:466361778": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aroba Design Passform Gummi Fußmatten mit Rand, passgenau in bester Qualität, größte Auswahl für fast alle Fahrzeuge, au",
+   "ts": 1797331157,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/aroba-design-passform-gummi-fussmatten-mit-rand-passgenau-in-bester-qualitaet-groesste-auswahl-fuer-fast-alle-fahrzeuge-aus-hochwertigem-oeko-material-gummimatten-automatten-ab-29-95-466361778/"
+  },
+  "willhaben.at:466361964": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2X Premium Auto Kennzeichenhalter 100% EDELSTAHL HOCHGLANZ POLIERT für Österreich Kennzeichen (520MM X 120MM) Nummernsch",
+   "ts": 1797331157,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2x-premium-auto-kennzeichenhalter-100-edelstahl-hochglanz-poliert-fuer-oesterreich-kennzeichen-520mm-x-120mm-nummernschildhalter-kennzeichenhalterung-inox-v2a-rostfreier-stahl-466361964/"
   },
   "willhaben.at:466362038": {
    "status": "reject:price under 500 EUR (parts)",
