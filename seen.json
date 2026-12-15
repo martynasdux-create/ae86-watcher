@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 45,
+   "empty": 46,
    "fails": 0
   },
   "bazos.cz": {
@@ -5569,6 +5569,12 @@
    "ts": 1797271940,
    "url": "https://www.marktplaats.nl/v/auto-diversen/tuning-en-styling/m2476984845-toyota-corolla-e12-voorbumper-spoiler"
   },
+  "marktplaats:m2476991892": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla E12 - Dakspoiler II",
+   "ts": 1797350487,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/tuning-en-styling/m2476991892-toyota-corolla-e12-dakspoiler-ii"
+  },
   "marktplaats:m2477015103": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "REPAIR MANUAL CHASSIS-BODY TOYOTA COROLLA EE90 AE92 CE90",
@@ -5706,6 +5712,12 @@
    "title": "2024 Hot Wheel '72 Toyota Corolla Levin - Japan Historics 4",
    "ts": 1797344396,
    "url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-speelgoedvoertuigen/m2477367559-2024-hot-wheel-72-toyota-corolla-levin-japan-historics-4"
+  },
+  "marktplaats:m2477373685": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 180 GR Sport - ORIGINEE",
+   "ts": 1797350487,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477373685-toyota-corolla-touring-sports-hybrid-180-gr-sport-originee"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -6595,6 +6607,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/elite-64-toyota-corolla-levin-ae86-custon-CID88-ID17OGhT.html"
   },
+  "olx.pl:1033587094": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Termowentylator Volteno VO0280 Nowy",
+   "ts": 1797350510,
+   "url": "https://www.olx.pl/d/oferta/termowentylator-volteno-vo0280-nowy-CID99-ID17VPdA.html"
+  },
   "olx.pl:1034636076": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Zestaw audio kolumny Pylon + wzmacniacz Denon",
@@ -6648,6 +6666,12 @@
    "title": "Mould king Auto Toyota AE86 + box - Klocki MOULD KING 399el. TECHNIC",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/mould-king-auto-toyota-ae86-box-klocki-mould-king-399el-technic-CID88-ID18frC3.html"
+  },
+  "olx.pl:1040172943": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zestaw samochodzików Hot Wheels Premium Car Culture Japan Historics 4",
+   "ts": 1797350510,
+   "url": "https://www.olx.pl/d/oferta/zestaw-samochodzikow-hot-wheels-premium-car-culture-japan-historics-4-CID88-ID18osuX.html"
   },
   "olx.pl:1040556143": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7777,6 +7801,12 @@
    "ts": 1797335787,
    "url": "https://www.olx.pl/d/oferta/tuya-inteligentny-termostat-wi-fi-do-ogrzewania-podlogowego-do-wody-pilot-do-pomiaru-temperatury-w-pomieszczeniu-google-home-axax-CID628-ID1dh0W9.html"
   },
+  "olx.pl:1112335677": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels Premium Factory Box 2026 Chase 0/5 Car Culture Japan Historics Thrill Climbers Team Transport",
+   "ts": 1797350510,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-factory-box-2026-chase-0-5-car-culture-japan-historics-thrill-climbers-team-transport-CID88-ID1dhfk1.html"
+  },
   "olx.pl:1112407207": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kurtka 42 Trynite",
@@ -8118,6 +8148,12 @@
    "title": "Toyota GR Corolla Toyota Corolla 2 0 Hybrid Df 195KM GR Sport",
    "ts": 1797331103,
    "url": "https://www.olx.pl/d/oferta/toyota-gr-corolla-toyota-corolla-2-0-hybrid-df-195km-gr-sport-CID5-ID1dJyHi.html"
+  },
+  "olx.pl:1119168933": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Rower gravel GT Grade Sport 2023, rama L, karbonowy widelec, Poznań",
+   "ts": 1797350510,
+   "url": "https://www.olx.pl/d/oferta/rower-gravel-gt-grade-sport-2023-rama-l-karbonowy-widelec-poznan-CID767-ID1dJUXP.html"
   },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9493,6 +9529,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-de-criana-IDJfYRG.html"
   },
+  "olx.pt:668837923": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PC Servidor / NAS 16GB RAM – Ideal TrueNAS, Plex, Home Assistant",
+   "ts": 1797350531,
+   "url": "https://www.olx.pt/d/anuncio/pc-servidor-nas-16gb-ram-ideal-truenas-plex-home-assistant-IDJgnir.html"
+  },
   "olx.pt:668885686": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Coluna de direção TOYOTA Corolla Hatchback (_E12_)",
@@ -10014,6 +10056,12 @@
    "title": "Corazón Trueno/Coração de Trovão (Blu-Ray)",
    "ts": 1797278065,
    "url": "https://www.olx.pt/d/anuncio/corazn-trueno-corao-de-trovo-blu-ray-IDJw8iO.html"
+  },
+  "olx.pt:672355334": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Conjunto de sacos de peso",
+   "ts": 1797350531,
+   "url": "https://www.olx.pt/d/anuncio/conjunto-de-sacos-de-peso-IDJw8kS.html"
   },
   "olx.pt:672357955": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10849,6 +10897,12 @@
    "ts": 1797300777,
    "url": "https://www.olx.pt/d/anuncio/kyosho-toyota-sprinter-trueno-ae86-IDJI8NR.html"
   },
+  "olx.pt:675461464": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete decatlhon crianca menino",
+   "ts": 1797350531,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-decatlhon-crianca-menino-IDJIanK.html"
+  },
   "olx.pt:675494911": {
    "status": "reject:price over 12000 EUR",
    "title": "Peugeot 3008 1.6 Hybrid GT e-EAT8",
@@ -11400,6 +11454,12 @@
    "title": "Mini Clubman cooper D",
    "ts": 1797337419,
    "url": "https://www.olx.pt/d/anuncio/mini-clubman-cooper-d-IDJLpHn.html"
+  },
+  "olx.pt:676238578": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota corolla 1.4 D-4D 2005",
+   "ts": 1797350531,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-4-d-4d-2005-IDJLqxQ.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13465,6 +13525,12 @@
    "ts": 1797230686,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jogginganzuege-trainingsanzuege-freizeitanzuege-sportanzuege-jogginganzug-maedchen-trainingsanzug-sportanzug-hausanzug-wohlfuehlanzug-2teiler-jogginghose-trainings-weste-trainingsweste-sport-oberteil-ev-moeglich-1100678235/"
   },
+  "willhaben.at:1104377989": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Badehose gelb Gummizug mit 2 Druckknöpfe an der Seite Meeresaufdruck Gr. Medium",
+   "ts": 1797350562,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-badehose-gelb-gummizug-mit-2-druckknoepfe-an-der-seite-meeresaufdruck-gr-medium-1104377989/"
+  },
   "willhaben.at:1123967545": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "kurze Hose C&A Grösse 86 Buben",
@@ -13800,6 +13866,12 @@
    "title": "Regen Gewand C&A Gr.86/92",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/regen-gewand-c-a-gr-86-92-1821138547/"
+  },
+  "willhaben.at:1821923679": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Cordhose schwarz Bund rückwärts mit Gummizug Beinenden kleinen Gürtel verziert Gr. 86/92",
+   "ts": 1797350562,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-cordhose-schwarz-bund-rueckwaerts-mit-gummizug-beinenden-kleinen-guertel-verziert-gr-86-92-1821923679/"
   },
   "willhaben.at:1825396733": {
    "status": "reject:price under 500 EUR (parts)",
