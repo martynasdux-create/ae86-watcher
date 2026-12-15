@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 38,
+   "empty": 39,
    "fails": 0
   },
   "bazos.cz": {
@@ -4969,6 +4969,12 @@
    "ts": 1797244606,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2475142290-toyota-corolla-e21-3-19-sedan-corolla-modderkuip-links"
   },
+  "marktplaats:m2475156859": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Sedan achterbumper 52159-02E60",
+   "ts": 1797307388,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2475156859-toyota-corolla-sedan-achterbumper-52159-02e60"
+  },
   "marktplaats:m2475168555": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Touch 2  Go, Go Plus Navigation ✅ 2026 Europa",
@@ -5466,6 +5472,12 @@
    "title": "instruktieboekje Toyota Corolla 30",
    "ts": 1797292973,
    "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2477188253-instruktieboekje-toyota-corolla-30"
+  },
+  "marktplaats:m2477206947": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 140 Dynamic (bj 2026)",
+   "ts": 1797307388,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477206947-toyota-corolla-touring-sports-hybrid-140-dynamic-bj-2026"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
