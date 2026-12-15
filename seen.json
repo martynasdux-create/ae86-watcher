@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 40,
+   "empty": 41,
    "fails": 0
   },
   "bazos.cz": {
@@ -1231,6 +1231,12 @@
    "ts": 1797292989,
    "url": "https://www.2dehands.be/v/auto-onderdelen/brandstofsystemen/m2477189779-brandstofpomp-seat-leon-1p-2-0-fsi-vdo-1k0919051ae-2005-2013"
   },
+  "2dehands:m2477245700": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Volkswagen Caddy 2.0 CR TDi AIRCO 1E EIGENAAR",
+   "ts": 1797323811,
+   "url": "https://www.2dehands.be/v/auto-s/bestelwagens-en-lichte-vracht/m2477245700-volkswagen-caddy-2-0-cr-tdi-airco-1e-eigenaar"
+  },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla GTi",
@@ -1446,6 +1452,18 @@
    "title": "Toyota Corolla KE-71",
    "ts": 1797235435,
    "url": "https://auto.bazos.cz/inzerat/227731766/toyota-corolla-ke-71.php"
+  },
+  "bazos.cz:227779262": {
+   "status": "reject:no AE86 keyword",
+   "title": "Prodám náhr. díly Toyota celica , corolla , TA 23 ........",
+   "ts": 1797323867,
+   "url": "https://auto.bazos.cz/inzerat/227779262/prodam-nahr-dily-toyota-celica-corolla-ta-23.php"
+  },
+  "bazos.cz:227780575": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kryt rezervy Toyota Corolla AE86",
+   "ts": 1797323863,
+   "url": "https://auto.bazos.cz/inzerat/227780575/kryt-rezervy-toyota-corolla-ae86.php"
   },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
@@ -3691,6 +3709,12 @@
    "ts": 1797315197,
    "url": "https://www.kleinanzeigen.de/s-anzeige/byd-batterie-0d9cb02a-86-4kwh-2022-39864457/3599721869-223-20185"
   },
+  "kleinanzeigen:3599749458": {
+   "status": "reject:no AE86 keyword",
+   "title": "BYD TANG Batterie 0D9CB02A 86.4kWh 2020 34069426",
+   "ts": 1797323778,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/byd-tang-batterie-0d9cb02a-86-4kwh-2020-34069426/3599749458-223-20185"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -3918,6 +3942,12 @@
    "title": "Toyota Corolla Trueno stuur.",
    "ts": 1797259821,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/besturing/m2437313832-toyota-corolla-trueno-stuur"
+  },
+  "marktplaats:m2437655040": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kyosho First Mini-Z Toyota Sprinter Trueno 1/28 rc auto",
+   "ts": 1797323794,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2437655040-kyosho-first-mini-z-toyota-sprinter-trueno-1-28-rc-auto"
   },
   "marktplaats:m2440984784": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8545,6 +8575,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/manometro-stack-pressao-turbo-oleo-temp-agua-depo-2bar-200sx-delta-IDAwgRL.html"
   },
+  "olx.pt:549344299": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Campeonato Nacional 86-87",
+   "ts": 1797323836,
+   "url": "https://www.olx.pt/d/anuncio/campeonato-nacional-86-87-IDBaZxW.html"
+  },
   "olx.pt:549344682": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Mundial 86",
@@ -9463,6 +9499,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/guarda-lamas-esquerdo-toyota-corolla-sedan-e15-IDJlcps.html"
   },
+  "olx.pt:669996814": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Botão / interruptor aquecimento de bancos AUDI 80 (89, 89Q, 8A, B3)",
+   "ts": 1797323836,
+   "url": "https://www.olx.pt/d/anuncio/boto-interruptor-aquecimento-de-bancos-audi-80-89-89q-8a-b3-IDJleMe.html"
+  },
   "olx.pt:670053237": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Motor do teto de abrir AUDI 80 (89, 89Q, 8A, B3)",
@@ -9516,6 +9558,12 @@
    "title": "Mazda CX-6e 78 kWh Takumi",
    "ts": 1797116619,
    "url": "https://www.olx.pt/d/anuncio/mazda-cx-6e-78-kwh-takumi-IDJmD6k.html"
+  },
+  "olx.pt:670340094": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "CANHÃO DE IGNIÇÃO FORD FIESTA III - 89-96",
+   "ts": 1797323836,
+   "url": "https://www.olx.pt/d/anuncio/canho-de-ignio-ford-fiesta-iii-89-96-IDJmG50.html"
   },
   "olx.pt:670346635": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11256,6 +11304,12 @@
    "title": "Senzori presiune aer roti jante noi originali TPMS  Arad",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/senzori-presiune-aer-roti-jante-noi-originali-tpms-arad-IDkmK5c.html"
+  },
+  "olx.ro:301010937": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Amplificator Denon PMA-710 AE",
+   "ts": 1797323823,
+   "url": "https://www.olx.ro/d/oferta/amplificator-denon-pma-710-ae-IDkn0H7.html"
   },
   "olx.ro:301191423": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13099,6 +13153,12 @@
    "ts": 1797259898,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/steyr-ersatzteile-1049600204/"
   },
+  "willhaben.at:1082454979": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "C&A Baby Jacke Gr.92 Love the Planet Love the Sea Blau",
+   "ts": 1797323877,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-baby-jacke-gr-92-love-the-planet-love-the-sea-blau-1082454979/"
+  },
   "willhaben.at:1082799292": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "C&A Pyjama 86",
@@ -13146,6 +13206,12 @@
    "title": "Bademantel C&A 80/86",
    "ts": 1797145227,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bademantel-c-a-80-86-1167494287/"
+  },
+  "willhaben.at:1172506161": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Shirt, gr. 92",
+   "ts": 1797323877,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/shirt-gr-92-1172506161/"
   },
   "willhaben.at:1180147581": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13399,6 +13465,12 @@
    "ts": 1797235447,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/black-friday-woche-10-auf-alles-passgenauer-ladekantenschutz-und-einstiegsleisten-aus-edelstahl-oder-carbon-ab-39-99-175634290/"
   },
+  "willhaben.at:1761021690": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "kleid c&a gr 86",
+   "ts": 1797323877,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kleid-c-a-gr-86-1761021690/"
+  },
   "willhaben.at:1821138547": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Regen Gewand C&A Gr.86/92",
@@ -13416,6 +13488,12 @@
    "title": "Hotwheels Toyota AE 86 Trueno",
    "ts": 1797230686,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hotwheels-toyota-ae-86-trueno-1851031107/"
+  },
+  "willhaben.at:1907974249": {
+   "status": "reject:no AE86 keyword",
+   "title": "Pelznähmaschine / Industrienähmaschine",
+   "ts": 1797323877,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pelznaehmaschine-industrienaehmaschine-1907974249/"
   },
   "willhaben.at:1908451185": {
    "status": "reject:price under 500 EUR (parts)",
