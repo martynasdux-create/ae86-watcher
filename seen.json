@@ -144,7 +144,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 44,
+   "empty": 45,
    "fails": 0
   },
   "bazos.cz": {
@@ -1470,6 +1470,12 @@
    "title": "Kryt rezervy Toyota Corolla AE86",
    "ts": 1797323863,
    "url": "https://auto.bazos.cz/inzerat/227780575/kryt-rezervy-toyota-corolla-ae86.php"
+  },
+  "bazos.cz:227792501": {
+   "status": "reject:no AE86 keyword",
+   "title": "Riverside r101",
+   "ts": 1797344469,
+   "url": "https://auto.bazos.cz/inzerat/227792501/riverside-r101.php"
   },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
@@ -3775,6 +3781,12 @@
    "ts": 1797335749,
    "url": "https://www.kleinanzeigen.de/s-anzeige/audi-a1-s-line-exterieur-paket-tuev-bis-08-2028/3599924925-216-7628"
   },
+  "kleinanzeigen:3600083936": {
+   "status": "reject:no AE86 keyword",
+   "title": "Jeans Latzhose Blumen Spitze C&A 86",
+   "ts": 1797344381,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/jeans-latzhose-blumen-spitze-c-a-86/3600083936-22-1704"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -3792,6 +3804,12 @@
    "title": "Toyota Corolla led koplamp rechts 81110-02S70 origineel",
    "ts": 1797108961,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m1582642179-toyota-corolla-led-koplamp-rechts-81110-02s70-origineel"
+  },
+  "marktplaats:m1820891333": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "VW Golf Seat Audi ('03-'08) 1.4/1.6 Benzinepomp 1K0919051AE",
+   "ts": 1797344396,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m1820891333-vw-golf-seat-audi-03-08-1-4-1-6-benzinepomp-1k0919051ae"
   },
   "marktplaats:m1968715420": {
    "status": "reject:no AE86 keyword",
@@ -5647,6 +5665,12 @@
    "ts": 1797331078,
    "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2477277128-toyota-touch-2-go-go-plus-navigation-2026-europa"
   },
+  "marktplaats:m2477283607": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Executive | Head-Up Display | Stoe",
+   "ts": 1797344396,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477283607-toyota-corolla-1-8-hybrid-executive-head-up-display-stoe"
+  },
   "marktplaats:m2477309525": {
    "status": "reject:model car / merchandise",
    "title": "Toyota Corolla Hatch back boekje",
@@ -5658,6 +5682,30 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno Nieuw",
    "ts": 1797335765,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2477315995-hot-wheels-toyota-ae86-sprinter-trueno-nieuw"
+  },
+  "marktplaats:m2477330354": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zeus LED lamp Bluetooth luidspreker",
+   "ts": 1797344396,
+   "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2477330354-zeus-led-lamp-bluetooth-luidspreker"
+  },
+  "marktplaats:m2477339869": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "FORD FIESTA ACHTERAS H1BC5K952AE",
+   "ts": 1797344396,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ophanging-en-onderstel/m2477339869-ford-fiesta-achteras-h1bc5k952ae"
+  },
+  "marktplaats:m2477355160": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "ELECTRICAL WIRING DIAGRAM TOYOTA COROLLA AE111 EE111",
+   "ts": 1797344396,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2477355160-electrical-wiring-diagram-toyota-corolla-ae111-ee111"
+  },
+  "marktplaats:m2477367559": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2024 Hot Wheel '72 Toyota Corolla Levin - Japan Historics 4",
+   "ts": 1797344396,
+   "url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-speelgoedvoertuigen/m2477367559-2024-hot-wheel-72-toyota-corolla-levin-japan-historics-4"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -6673,6 +6721,12 @@
    "ts": 1797337399,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-boulevard-toyota-ae86-sprinter-trueno-box-5-CID88-ID18L1RS.html"
   },
+  "olx.pl:1045567985": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels - Elite -Toyota Corolla Levin (AE86) Custom - BOX 24",
+   "ts": 1797344422,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-elite-toyota-corolla-levin-ae86-custom-box-24-CID88-ID18L5ZL.html"
+  },
   "olx.pl:1047825258": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kratka zderzaka lewa  przód Hyundai i30 86.553G.4AE0",
@@ -6804,6 +6858,12 @@
    "title": "Toyota AE86 Sprinter Hot Wheels",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-hot-wheels-CID88-ID1a5RT3.html"
+  },
+  "olx.pl:1065921420": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Kia Sorento wersja GT Line + TE2+ SRF",
+   "ts": 1797344422,
+   "url": "https://www.olx.pl/d/oferta/kia-sorento-wersja-gt-line-te2-srf-CID5-ID1a8uQY.html"
   },
   "olx.pl:1067492984": {
    "status": "reject:parts listing",
@@ -7092,6 +7152,12 @@
    "title": "Rura Wydechowa Chrysler Voyager IV 3.8 - Egh",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/rura-wydechowa-chrysler-voyager-iv-3-8-egh-CID5-ID1btM5V.html"
+  },
+  "olx.pl:1086092986": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vintage brelok rewolwer Trueno Redondo Made in Spain",
+   "ts": 1797344422,
+   "url": "https://www.olx.pl/d/oferta/vintage-brelok-rewolwer-trueno-redondo-made-in-spain-CID4042-ID1bw8oO.html"
   },
   "olx.pl:1087171050": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9085,6 +9151,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/cobertura-alumnio-rplica-racing-imitao-tampa-depsitos-combustvel-IDIKjD4.html"
   },
+  "olx.pt:661246677": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Controlador da traktor x1    mais bolça tranporte esta como novo…",
+   "ts": 1797344444,
+   "url": "https://www.olx.pt/d/anuncio/controlador-da-traktor-x1-mais-bola-tranporte-esta-como-novo-IDIKvsZ.html"
+  },
   "olx.pt:661558998": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Unidade Controlo de antena BMW E81 E82 E87 E90 E91",
@@ -9504,6 +9576,12 @@
    "title": "Botao luzes bmw e82 e88 e87 serie 1 automaticas",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/botao-luzes-bmw-e82-e88-e87-serie-1-automaticas-IDJibJe.html"
+  },
+  "olx.pt:669273692": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Carro Para Peças Toyota Corolla 2002 - 2006",
+   "ts": 1797344444,
+   "url": "https://www.olx.pt/d/anuncio/carro-para-peas-toyota-corolla-2002-2006-IDJicEY.html"
   },
   "olx.pt:669319430": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11305,6 +11383,18 @@
    "ts": 1797278065,
    "url": "https://www.olx.pt/d/anuncio/trens-para-neve-IDJLnuf.html"
   },
+  "olx.pt:676233812": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla G6",
+   "ts": 1797344444,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-g6-IDJLpiY.html"
+  },
+  "olx.pt:676233895": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.2T Comfort+P.Sport",
+   "ts": 1797344444,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-2t-comfort-p-sport-IDJLpkj.html"
+  },
   "olx.pt:676235325": {
    "status": "reject:no AE86 keyword",
    "title": "Mini Clubman cooper D",
@@ -11928,6 +12018,12 @@
    "title": "Condensator AC, aer conditionat Ford Fiesta 2008-2011, 1.6 Tdci, 500x355x16mm, OE 1513110, Th-Series",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/condensator-ac-aer-conditionat-ford-fiesta-2008-2011-1-6-tdci-500x355x16mm-oe-1513110-th-series-IDl1jBm.html"
+  },
+  "olx.ro:310699260": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels TH Ferrari Skyline Mazda Audi Plymouth",
+   "ts": 1797344430,
+   "url": "https://www.olx.ro/d/oferta/hot-wheels-th-ferrari-skyline-mazda-audi-plymouth-IDl1F4o.html"
   },
   "olx.ro:310711088": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13471,6 +13567,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/buben-anzughose-1261344002/"
   },
+  "willhaben.at:1263508311": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Winter Jacke mit Kapuze Zippverschluss 2seitliche Taschen mit Zipp blau/ schwarz/ orange Gr.86",
+   "ts": 1797344475,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-winter-jacke-mit-kapuze-zippverschluss-2seitliche-taschen-mit-zipp-blau-schwarz-orange-gr-86-1263508311/"
+  },
   "willhaben.at:1339399198": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kinder Weste weiß Aufdruck bunte Schmetterlinge Glitzer Knöpfen Gr.86",
@@ -13524,6 +13626,12 @@
    "title": "Hobby - Das Magazin der Technik - verschiedene Zeitschriften bis 1976",
    "ts": 1797095500,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hobby-das-magazin-der-technik-verschiedene-zeitschriften-bis-1976-1391152424/"
+  },
+  "willhaben.at:1406811105": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Langarm Bodys",
+   "ts": 1797344475,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/langarm-bodys-1406811105/"
   },
   "willhaben.at:1407731245": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13699,6 +13807,12 @@
    "ts": 1797157648,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/skianzug-schneeset-gr-86-98-1825396733/"
   },
+  "willhaben.at:1840995474": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Hose Schnürlsamthose hellblau Gummizug bei Bund und Beinende warm gefüttert 2Taschen vorne und rückwärts Gr.86",
+   "ts": 1797344475,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-hose-schnuerlsamthose-hellblau-gummizug-bei-bund-und-beinende-warm-gefuettert-2taschen-vorne-und-rueckwaerts-gr-86-1840995474/"
+  },
   "willhaben.at:1851031107": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hotwheels Toyota AE 86 Trueno",
@@ -13753,6 +13867,12 @@
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bekleidungsset-hosen-groesse-80-1935202072/"
   },
+  "willhaben.at:1940605018": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Übergangsjacke",
+   "ts": 1797344475,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacke-1940605018/"
+  },
   "willhaben.at:1940938764": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "4 Pullover Jungs 80",
@@ -13770,6 +13890,12 @@
    "title": "Weihnachtsbody C&A Gr86",
    "ts": 1797331157,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachtsbody-c-a-gr86-1962762448/"
+  },
+  "willhaben.at:1991235589": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2er Set Langarm Pyjamas, C&A, Gr. 86",
+   "ts": 1797344475,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2er-set-langarm-pyjamas-c-a-gr-86-1991235589/"
   },
   "willhaben.at:1995256182": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13866,6 +13992,12 @@
    "title": "Gefütterte Jean C&A Größe 86",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gefuetterte-jean-c-a-groesse-86-2118022064/"
+  },
+  "willhaben.at:2123579683": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Kaputzen-Jacke mit Zippverschluss 2 Taschen aufgenäht 1973 rot Gr.86/92",
+   "ts": 1797344475,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-kaputzen-jacke-mit-zippverschluss-2-taschen-aufgenaeht-1973-rot-gr-86-92-2123579683/"
   },
   "willhaben.at:2125856398": {
    "status": "reject:price under 500 EUR (parts)",
