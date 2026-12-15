@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 49,
+   "empty": 50,
    "fails": 0
   },
   "bazos.cz": {
@@ -8111,6 +8111,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/xlo-reference-3-2-metry-orginal-CID99-ID1dzBrr.html"
   },
+  "olx.pl:1116760273": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Inferno, Winyl. Nowy Produkt",
+   "ts": 1797372222,
+   "url": "https://www.olx.pl/d/oferta/inferno-winyl-nowy-produkt-CID751-ID1dzOmt.html"
+  },
   "olx.pl:1116892024": {
    "status": "reject:parts listing",
    "title": "Felgi 19  TEC GT6 19x8  5x114,3 Lexus Hyundai Toyota  Honda Kia Mazda Mistsubishi Nissan",
@@ -9167,6 +9173,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/hot-wheels-real-riders-variados-ver-todas-as-fotos-IDHY2Zk.html"
   },
+  "olx.pt:649988394": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aparelho de soldar",
+   "ts": 1797372247,
+   "url": "https://www.olx.pt/d/anuncio/aparelho-de-soldar-IDHZhFM.html"
+  },
   "olx.pt:650356464": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Tampa traseira para MacBook Pro 15\" A1286",
@@ -9994,6 +10006,12 @@
    "title": "Botão / interruptor de luzes FORD Escort 86 (IV) Express (AVF)",
    "ts": 1797265940,
    "url": "https://www.olx.pt/d/anuncio/boto-interruptor-de-luzes-ford-escort-86-iv-express-avf-IDJluZt.html"
+  },
+  "olx.pt:670151327": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Mustang + Alfa Romeo + Toyota + Miura + Fiat (Selados)",
+   "ts": 1797372247,
+   "url": "https://www.olx.pt/d/anuncio/hot-wheels-mustang-alfa-romeo-toyota-miura-fiat-selados-IDJlSYn.html"
   },
   "olx.pt:670179225": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13499,6 +13517,12 @@
    "ts": 1797095392,
    "url": "https://www.tori.fi/recommerce/forsale/item/47844888"
   },
+  "tori.fi:48370760": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla myyntiesite",
+   "ts": 1797372263,
+   "url": "https://www.tori.fi/recommerce/forsale/item/48370760"
+  },
   "tori.fi:48517692": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Sytec TCP012 polttoainepumppu",
@@ -13613,6 +13637,12 @@
    "ts": 1797095397,
    "url": "https://www.tori.fi/recommerce/forsale/item/51105864"
   },
+  "tori.fi:51237338": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota corolla tsport osina",
+   "ts": 1797372263,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51237338"
+  },
   "tori.fi:51248044": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Thule SquareBar Evo 127 cm 712300 telineputkipari",
@@ -13630,6 +13660,12 @@
    "title": "LDR/C Toyota Sprinter Trueno AE86 RC-auto 1:18",
    "ts": 1797361956,
    "url": "https://www.tori.fi/recommerce/forsale/item/51299166"
+  },
+  "tori.fi:51304684": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "3 kpl metallisia pikkuautoja (Ford Mustang, Toyota Corolla, kilpa-auto)",
+   "ts": 1797372263,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51304684"
   },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
