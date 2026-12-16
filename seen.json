@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 75,
+   "empty": 76,
    "fails": 0
   },
   "bazos.cz": {
@@ -1316,6 +1316,18 @@
    "title": "TOYOTA AE86 TRUENO Racing V1 kaido house Mini GT",
    "ts": 1797460094,
    "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477820290-toyota-ae86-trueno-racing-v1-kaido-house-mini-gt"
+  },
+  "2dehands:m2477823978": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Trueno sprinter ADVAN kaido house",
+   "ts": 1797462069,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477823978-toyota-ae86-trueno-sprinter-advan-kaido-house"
+  },
+  "2dehands:m2477824123": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 sprinter trueno Touge V1 Kaido house Mini GT",
+   "ts": 1797462069,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477824123-toyota-ae86-sprinter-trueno-touge-v1-kaido-house-mini-gt"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -6081,6 +6093,12 @@
    "ts": 1797460080,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2477818504-toyota-corolla-1200-e20-test-in-autokampioen-1971"
   },
+  "marktplaats:m2477823835": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "16 inch 5x114,3 velgen Hyundai Kia Mazda Toyota zie adv.",
+   "ts": 1797462056,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/banden-en-velgen/m2477823835-16-inch-5x114-3-velgen-hyundai-kia-mazda-toyota-zie-adv"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -10359,6 +10377,12 @@
    "ts": 1797116619,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-plus-IDJirYS.html"
   },
+  "olx.pt:669478783": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797462098,
+   "url": "https://www.olx.pt/d/anuncio/hot-wheels-toyota-ae86-sprinter-trueno-IDJj40T.html"
+  },
   "olx.pt:669490825": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Guarda-lamas esquerdo TOYOTA Corolla Compact (_E10_)",
@@ -13856,6 +13880,12 @@
    "title": "Toyota Corolla Cross Toyota Corolla Cross 1.8 Hybrid Active e-cvt FWD – in stoc la Sibiu",
    "ts": 1797331111,
    "url": "https://www.olx.ro/d/oferta/toyota-corolla-cross-toyota-corolla-cross-1-8-hybrid-active-e-cvt-fwd-in-stoc-la-sibiu-IDlbhsb.html"
+  },
+  "olx.ro:313015662": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Camry Hybrid Sport Edition 2018 Prim Proprietar (Corolla, Prius, GT86, Yaris, Comfort, Executive, Luxury)",
+   "ts": 1797462082,
+   "url": "https://www.olx.ro/d/oferta/toyota-camry-hybrid-sport-edition-2018-prim-proprietar-corolla-prius-gt86-yaris-comfort-executive-luxury-IDlbnFI.html"
   },
   "otomoto.pl:6E9fO8": {
    "status": "reject:no AE86 keyword",
