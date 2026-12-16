@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 68,
+   "empty": 69,
    "fails": 0
   },
   "bazos.cz": {
@@ -178,7 +178,7 @@
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "marktplaats": {
    "alerted": false,
@@ -1300,6 +1300,12 @@
    "title": "Audi Q3 2.0 TDI Automaat",
    "ts": 1797414296,
    "url": "https://www.2dehands.be/v/auto-s/audi/m2477592145-audi-q3-2-0-tdi-automaat"
+  },
+  "2dehands:m2477739438": {
+   "status": "reject:parts listing",
+   "title": "Te koop, 3 extra grote 13 inch ATS velgen.",
+   "ts": 1797441279,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/banden-en-velgen/m2477739438-te-koop-3-extra-grote-13-inch-ats-velgen"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -7643,6 +7649,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-team-transport-toyota-ae86-sprinter-trueno-fleet-street-CID4042-ID1cjwl4.html"
   },
+  "olx.pl:1098958133": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels zestaw toyota ae86 sprinter trueno",
+   "ts": 1797441286,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-zestaw-toyota-ae86-sprinter-trueno-CID88-ID1cn7db.html"
+  },
   "olx.pl:1099600799": {
    "status": "reject:parts listing",
    "title": "Felgi ROTA Grid FF Flow Forged 18x9.5 5x114.3 GR Yaris Corolla Mitsubishi Lancer EVO V-X 3000GT WRX-STi Mazda RX-7 RX-8 ",
@@ -13930,6 +13942,12 @@
    "title": "Toyota Corolla esite / myyntiesite",
    "ts": 1797177529,
    "url": "https://www.tori.fi/recommerce/forsale/item/45230186"
+  },
+  "tori.fi:45441452": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TOYOTA COROLLA HT  KONEPELTI",
+   "ts": 1797441323,
+   "url": "https://www.tori.fi/recommerce/forsale/item/45441452"
   },
   "tori.fi:45911777": {
    "status": "reject:price under 500 EUR (parts)",
