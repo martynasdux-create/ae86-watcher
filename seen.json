@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 55,
+   "empty": 56,
    "fails": 0
   },
   "bazos.cz": {
@@ -5879,6 +5879,12 @@
    "ts": 1797388904,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477526917-motorkap-van-een-toyota-corolla"
   },
+  "marktplaats:m2477527045": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Voorbumper van een Toyota Corolla",
+   "ts": 1797395938,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477527045-voorbumper-van-een-toyota-corolla"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -10367,6 +10373,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-ae86-sprinter-trueno-hot-wheels-2026-IDJw919.html"
   },
+  "olx.pt:672410799": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Michelin Primacy 4 - 205/55/16 - Como NOVOS",
+   "ts": 1797395987,
+   "url": "https://www.olx.pt/d/anuncio/pneus-michelin-primacy-4-205-55-16-como-novos-IDJwmLt.html"
+  },
   "olx.pt:672436764": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Elevador vidro bmw E87",
@@ -10907,6 +10919,24 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/farolim-esquerdo-toyota-corolla-liftback-e10-IDJEsRC.html"
   },
+  "olx.pt:674604372": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Continental Premium Contact 7 EV - 225/45/17 - Excelentes",
+   "ts": 1797395987,
+   "url": "https://www.olx.pt/d/anuncio/pneus-continental-premium-contact-7-ev-225-45-17-excelentes-IDJEzpG.html"
+  },
+  "olx.pt:674604377": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Continental Sport Contact 2 - 225/45/17 - Como NOVOS",
+   "ts": 1797395987,
+   "url": "https://www.olx.pt/d/anuncio/pneus-continental-sport-contact-2-225-45-17-como-novos-IDJEzpL.html"
+  },
+  "olx.pt:674604420": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Pirelli Powergy - 225/45/18 - Como NOVOS",
+   "ts": 1797395987,
+   "url": "https://www.olx.pt/d/anuncio/pneus-pirelli-powergy-225-45-18-como-novos-IDJEzqs.html"
+  },
   "olx.pt:674623829": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Exclusive",
@@ -11230,6 +11260,12 @@
    "title": "1:64 Kaido House / Mini GT 1:64 – Lote de 16 Miniaturas",
    "ts": 1797357373,
    "url": "https://www.olx.pt/d/anuncio/164-kaido-house-mini-gt-164-lote-de-16-miniaturas-IDJIbrm.html"
+  },
+  "olx.pt:675492801": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Michelin Pilot Sport 5 - 225/45/17 - Excelentes",
+   "ts": 1797395987,
+   "url": "https://www.olx.pt/d/anuncio/pneus-michelin-pilot-sport-5-225-45-17-excelentes-IDJIixb.html"
   },
   "olx.pt:675494911": {
    "status": "reject:price over 12000 EUR",
