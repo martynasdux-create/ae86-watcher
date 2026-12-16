@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 52,
+   "empty": 53,
    "fails": 0
   },
   "bazos.cz": {
@@ -9544,6 +9544,12 @@
    "title": "Trotinete criança",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-criana-IDIZN6L.html"
+  },
+  "olx.pt:665193423": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vestido de verão, em bom estado 86cm",
+   "ts": 1797386351,
+   "url": "https://www.olx.pt/d/anuncio/vestido-de-vero-em-bom-estado-86cm-IDJ15cb.html"
   },
   "olx.pt:665339081": {
    "status": "reject:price under 500 EUR (parts)",
