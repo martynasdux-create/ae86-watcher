@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 60,
+   "empty": 61,
    "fails": 0
   },
   "bazos.cz": {
@@ -1295,6 +1295,12 @@
    "ts": 1797392132,
    "url": "https://www.2dehands.be/v/auto-onderdelen/overige-auto-onderdelen/m2477538654-dorpel-rechts-toyota-corolla-cross-01-2020"
   },
+  "2dehands:m2477592145": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Audi Q3 2.0 TDI Automaat",
+   "ts": 1797414296,
+   "url": "https://www.2dehands.be/v/auto-s/audi/m2477592145-audi-q3-2-0-tdi-automaat"
+  },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla GTi",
@@ -1528,6 +1534,12 @@
    "title": "Riverside r101",
    "ts": 1797344469,
    "url": "https://auto.bazos.cz/inzerat/227792501/riverside-r101.php"
+  },
+  "bazos.cz:227823102": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "1/24 plastikové modely Tamiya, Aoshima, Fujimi",
+   "ts": 1797414351,
+   "url": "https://ostatni.bazos.cz/inzerat/227823102/124-plastikove-modely-tamiya-aoshima-fujimi.php"
   },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
@@ -4217,6 +4229,12 @@
    "ts": 1797392117,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/overige-auto-onderdelen/m2454048642-grille-toyota-corolla"
   },
+  "marktplaats:m2454063671": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Achterlicht carrosserie rechts Toyota Corolla",
+   "ts": 1797414279,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2454063671-achterlicht-carrosserie-rechts-toyota-corolla"
+  },
   "marktplaats:m2454216020": {
    "status": "reject:model car / merchandise",
    "title": "Ebbro Toyota Corolla Levin 1600GTV",
@@ -5926,6 +5944,12 @@
    "title": "Autovisie 22 1983 : Austin Maestro - Toyota Corolla Coupe GT",
    "ts": 1797410928,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2477564585-autovisie-22-1983-austin-maestro-toyota-corolla-coupe-gt"
+  },
+  "marktplaats:m2477592284": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "hot wheels premium Mountain drifters container set",
+   "ts": 1797414279,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477592284-hot-wheels-premium-mountain-drifters-container-set"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9616,6 +9640,12 @@
    "title": "Toyota ae86 sprinter trueno hot wheels rodas de borracha",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-ae86-sprinter-trueno-hot-wheels-rodas-de-borracha-IDITlhT.html"
+  },
+  "olx.pt:663537768": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Motor eléctrico 12/24v",
+   "ts": 1797414326,
+   "url": "https://www.olx.pt/d/anuncio/motor-elctrico-12-24v-IDIU8u4.html"
   },
   "olx.pt:663552291": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14356,6 +14386,12 @@
    "title": "T - Shirt lang weiss - rot - grün Gr 86",
    "ts": 1797177553,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/t-shirt-lang-weiss-rot-gruen-gr-86-1753626991/"
+  },
+  "willhaben.at:1754345565": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Denver Twin Screen DVD Player MTW-984TWIN fürs Auto - neu & originalverpackt",
+   "ts": 1797414358,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/denver-twin-screen-dvd-player-mtw-984twin-fuers-auto-neu-originalverpackt-1754345565/"
   },
   "willhaben.at:175634290": {
    "status": "reject:price under 500 EUR (parts)",
