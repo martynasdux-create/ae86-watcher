@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 58,
+   "empty": 59,
    "fails": 0
   },
   "bazos.cz": {
@@ -2056,6 +2056,18 @@
    "title": "5x114,3 18\" ET38 TESLA 3 vinterhjul/vinterdæk/fælge/hjul/Kia/Hyundai/ 235-45R18",
    "ts": 1797095419,
    "url": "https://www.dba.dk/recommerce/forsale/item/27521770"
+  },
+  "dba.dk:27670409": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE82 tårn",
+   "ts": 1797407538,
+   "url": "https://www.dba.dk/recommerce/forsale/item/27670409"
+  },
+  "dba.dk:27670508": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Corolla AE82 GT",
+   "ts": 1797407538,
+   "url": "https://www.dba.dk/recommerce/forsale/item/27670508"
   },
   "dba.dk:3124571": {
    "status": "reject:price under 500 EUR (parts)",
@@ -5891,6 +5903,18 @@
    "ts": 1797395938,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477527045-voorbumper-van-een-toyota-corolla"
   },
+  "marktplaats:m2477563218": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Autovisie 12 1983 : Ford Thunderbird - Alfa Romeo 33 - Rover",
+   "ts": 1797407476,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2477563218-autovisie-12-1983-ford-thunderbird-alfa-romeo-33-rover"
+  },
+  "marktplaats:m2477563558": {
+   "status": "reject:parts listing",
+   "title": "J.Blood voorbumper bumper - Toyota Corolla AE86 Trueno",
+   "ts": 1797407476,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/tuning-en-styling/m2477563558-j-blood-voorbumper-bumper-toyota-corolla-ae86-trueno"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -8368,6 +8392,12 @@
    "title": "Model Toyota AE86 Norev Japonia! Nowy!  2009 rok!",
    "ts": 1797357350,
    "url": "https://www.olx.pl/d/oferta/model-toyota-ae86-norev-japonia-nowy-2009-rok-CID4042-ID1dK0BQ.html"
+  },
+  "olx.pl:1119277417": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797407496,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID1dKnbz.html"
   },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14087,6 +14117,12 @@
    "ts": 1797235447,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/suesses-jeanskleid-c-a-gr-86-mit-blumen-stickereien-1360972526/"
   },
+  "willhaben.at:1363214750": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bodys",
+   "ts": 1797407553,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bodys-1363214750/"
+  },
   "willhaben.at:1380756602": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels 1:64 - JDM, Toyota, Nissan, Mitsubishi, Formel 1 - NEU",
@@ -14158,6 +14194,12 @@
    "title": "3 Pullover und 1 Hose im Set C&A Größe 86",
    "ts": 1797235447,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/3-pullover-und-1-hose-im-set-c-a-groesse-86-1494962792/"
+  },
+  "willhaben.at:1499180222": {
+   "status": "reject:no AE86 keyword",
+   "title": "Absauganlage Holzmann ABS850 / ABS1080 / ABS2480 / ABS3880",
+   "ts": 1797407553,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/absauganlage-holzmann-abs850-abs1080-abs2480-abs3880-1499180222/"
   },
   "willhaben.at:1500180432": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14326,6 +14368,12 @@
    "title": "Hotwheels Toyota AE 86 Trueno",
    "ts": 1797230686,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hotwheels-toyota-ae-86-trueno-1851031107/"
+  },
+  "willhaben.at:1888980010": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "C&A Fliege schwarz, Größe 86",
+   "ts": 1797407553,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-fliege-schwarz-groesse-86-1888980010/"
   },
   "willhaben.at:1894987546": {
    "status": "reject:price under 500 EUR (parts)",
