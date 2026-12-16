@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 53,
+   "empty": 54,
    "fails": 0
   },
   "bazos.cz": {
@@ -5357,6 +5357,12 @@
    "ts": 1797244606,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/interieur-en-bekleding/m2475541555-toyota-corolla-touring-sport-voorstoelen-met-stoelverwarming"
   },
+  "marktplaats:m2475545111": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "OWNERS MANUAL - TOYOTA COROLLA E10 + 4EFE",
+   "ts": 1797388904,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2475545111-owners-manual-toyota-corolla-e10-4efe"
+  },
   "marktplaats:m2475587630": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Business | Camera |",
@@ -5824,6 +5830,12 @@
    "title": "Siemens Vastwaser inbouw",
    "ts": 1797378317,
    "url": "https://www.marktplaats.nl/v/witgoed-en-apparatuur/vaatwasmachines/m2477513895-siemens-vastwaser-inbouw"
+  },
+  "marktplaats:m2477526917": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Motorkap van een Toyota Corolla",
+   "ts": 1797388904,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477526917-motorkap-van-een-toyota-corolla"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
