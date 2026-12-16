@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 70,
+   "empty": 71,
    "fails": 0
   },
   "bazos.cz": {
@@ -3152,6 +3152,12 @@
    "title": "Toyota Celica 2TG 2T-G Kolben NEU +0,5 Ta22 23 40 GT Corolla Te71",
    "ts": 1796984618,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-celica-2tg-2t-g-kolben-neu-0-5-ta22-23-40-gt-corolla-te71/3033647597-223-11895"
+  },
+  "kleinanzeigen:3067424878": {
+   "status": "reject:no AE86 keyword",
+   "title": "A12986000859A86 Neuer Sicherheitsgurt hinten Mercedes R129 Becken",
+   "ts": 1797446605,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/a12986000859a86-neuer-sicherheitsgurt-hinten-mercedes-r129-becken/3067424878-223-21584"
   },
   "kleinanzeigen:3075252517": {
    "status": "reject:no AE86 keyword",
@@ -9705,6 +9711,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-com-travo-e-suspenso-IDICSmQ.html"
   },
+  "olx.pt:659968904": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zordon 15 (BD erótica)",
+   "ts": 1797446667,
+   "url": "https://www.olx.pt/d/anuncio/zordon-15-bd-ertica-IDIFa3K.html"
+  },
   "olx.pt:660585010": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Fifa 08 wii embalado",
@@ -11030,6 +11042,12 @@
    "title": "Pisca frente direito TOYOTA Corolla Coupé (AE86_)",
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/pisca-frente-direito-toyota-corolla-coup-ae86-IDJAEFN.html"
+  },
+  "olx.pt:673676644": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Comfort",
+   "ts": 1797446667,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-IDJAG4k.html"
   },
   "olx.pt:673679026": {
    "status": "reject:price over 12000 EUR",
