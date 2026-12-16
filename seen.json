@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 54,
+   "empty": 55,
    "fails": 0
   },
   "bazos.cz": {
@@ -1264,6 +1264,36 @@
    "title": "Motorkap nieuw org. Toyota Corolla Cross ->20 53301-16170",
    "ts": 1797367418,
    "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2477487780-motorkap-nieuw-org-toyota-corolla-cross-20-53301-16170"
+  },
+  "2dehands:m2477538415": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "DORPEL LINKS Toyota Corolla Cross (01-2020/-)",
+   "ts": 1797392132,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/overige-auto-onderdelen/m2477538415-dorpel-links-toyota-corolla-cross-01-2020"
+  },
+  "2dehands:m2477538535": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "BINNENSPATSCHERM LINKS VOOR Toyota Corolla Cross (01-2020/-)",
+   "ts": 1797392132,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2477538535-binnenspatscherm-links-voor-toyota-corolla-cross-01-2020"
+  },
+  "2dehands:m2477538548": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "SPATBORD RECHTS ACHTER Toyota Corolla Cross (01-2020/-)",
+   "ts": 1797392132,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2477538548-spatbord-rechts-achter-toyota-corolla-cross-01-2020"
+  },
+  "2dehands:m2477538636": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "BINNENSPATSCHERM RECHTS VOOR Toyota Corolla Cross",
+   "ts": 1797392132,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2477538636-binnenspatscherm-rechts-voor-toyota-corolla-cross"
+  },
+  "2dehands:m2477538654": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "DORPEL RECHTS Toyota Corolla Cross (01-2020/-)",
+   "ts": 1797392132,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/overige-auto-onderdelen/m2477538654-dorpel-rechts-toyota-corolla-cross-01-2020"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -4169,6 +4199,12 @@
    "ts": 1796901058,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2453783350-hot-wheels-team-transport-corolla-levin-sakura-sprinter"
   },
+  "marktplaats:m2454048642": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Grille Toyota Corolla",
+   "ts": 1797392117,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/overige-auto-onderdelen/m2454048642-grille-toyota-corolla"
+  },
   "marktplaats:m2454216020": {
    "status": "reject:model car / merchandise",
    "title": "Ebbro Toyota Corolla Levin 1600GTV",
@@ -5830,6 +5866,12 @@
    "title": "Siemens Vastwaser inbouw",
    "ts": 1797378317,
    "url": "https://www.marktplaats.nl/v/witgoed-en-apparatuur/vaatwasmachines/m2477513895-siemens-vastwaser-inbouw"
+  },
+  "marktplaats:m2477523984": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Motorkap van een Toyota Corolla",
+   "ts": 1797392117,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477523984-motorkap-van-een-toyota-corolla"
   },
   "marktplaats:m2477526917": {
    "status": "reject:price under 500 EUR (parts)",
