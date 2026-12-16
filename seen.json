@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 72,
+   "empty": 73,
    "fails": 0
   },
   "bazos.cz": {
@@ -3038,6 +3038,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797199035,
    "url": "https://www.finn.no/recommerce/forsale/item/482849238"
+  },
+  "finn.no:482998702": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797453148,
+   "url": "https://www.finn.no/recommerce/forsale/item/482998702"
   },
   "jofogas.hu:162367092": {
    "status": "reject:price under 500 EUR (parts)",
@@ -5937,6 +5943,12 @@
    "ts": 1797378320,
    "url": "https://www.marktplaats.nl/v/auto-diversen/tuning-en-styling/m2477485044-toyota-corolla-e9-sedan-nette-staat"
   },
+  "marktplaats:m2477486445": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Achterbumper nieuw orgineel Toyota Corolla E21 HB 2019-2023",
+   "ts": 1797453098,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477486445-achterbumper-nieuw-orgineel-toyota-corolla-e21-hb-2019-2023"
+  },
   "marktplaats:m2477486726": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Motorkap nieuw org. Toyota Corolla Cross ->20 53301-16170",
@@ -7904,6 +7916,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Truneo",
    "ts": 1797403505,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-truneo-CID88-ID1cOoLk.html"
+  },
+  "olx.pl:1105602166": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Case Q 2026",
+   "ts": 1797453120,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-case-q-2026-CID88-ID1cOZD0.html"
   },
   "olx.pl:1105842612": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14253,6 +14271,12 @@
    "ts": 1797372263,
    "url": "https://www.tori.fi/recommerce/forsale/item/51304684"
   },
+  "tori.fi:51336891": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno JDM",
+   "ts": 1797453157,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51336891"
+  },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kaasuvaijereita vanhoihin autoihin 1960-92",
@@ -15044,6 +15068,12 @@
    "title": "audi",
    "ts": 1797265974,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/audi-2095880987/"
+  },
+  "willhaben.at:2106166331": {
+   "status": "reject:model car / merchandise",
+   "title": "Lego / Cada Konvolut z. B. Lego 21330, Lego 10274 uvm.",
+   "ts": 1797453176,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/lego-cada-konvolut-z-b-lego-21330-lego-10274-uvm-2106166331/"
   },
   "willhaben.at:2111890793": {
    "status": "reject:price under 500 EUR (parts)",
