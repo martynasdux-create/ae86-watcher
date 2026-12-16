@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 57,
+   "empty": 58,
    "fails": 0
   },
   "bazos.cz": {
@@ -7709,6 +7709,12 @@
    "ts": 1797300756,
    "url": "https://www.olx.pl/d/oferta/sentino-krol-bluza-z-kapturem-koncertowa-merch-nowa-unisex-xl-CID87-ID1cNbLJ.html"
   },
+  "olx.pl:1105460454": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Truneo",
+   "ts": 1797403505,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-truneo-CID88-ID1cOoLk.html"
+  },
   "olx.pl:1105842612": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Podnośnik do szyby mechanizm naprawa regeneracja sprzedaż montaż VW Audi BMW Opel Ford Skoda Seat Renault Peugeot Citroe",
@@ -8764,6 +8770,12 @@
    "title": "Samochód zdalnie sterowany Do Driftu, Drift 2,4 GHz 4WD CZARNY",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/samochod-zdalnie-sterowany-do-driftu-drift-2-4-ghz-4wd-czarny-CID88-IDXRojS.html"
+  },
+  "olx.pl:887529304": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ponczo samochodowe wełna merino dla dziecka niemowlaka 2-5lat warszawa",
+   "ts": 1797403505,
+   "url": "https://www.olx.pl/d/oferta/ponczo-samochodowe-welna-merino-dla-dziecka-niemowlaka-2-5lat-warszawa-CID88-IDY3YUM.html"
   },
   "olx.pl:890938431": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13895,6 +13907,12 @@
    "ts": 1797259898,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/steyr-ersatzteile-1049600204/"
   },
+  "willhaben.at:1075220228": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hemden Set",
+   "ts": 1797403562,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hemden-set-1075220228/"
+  },
   "willhaben.at:1082454979": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "C&A Baby Jacke Gr.92 Love the Planet Love the Sea Blau",
@@ -14098,6 +14116,12 @@
    "title": "Pyjama",
    "ts": 1797230686,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pyjama-1407731245/"
+  },
+  "willhaben.at:1409066737": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "langarm Shirt Gr 86 Mickey Mouse",
+   "ts": 1797403562,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/langarm-shirt-gr-86-mickey-mouse-1409066737/"
   },
   "willhaben.at:1421420757": {
    "status": "reject:price under 500 EUR (parts)",
