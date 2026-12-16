@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 64,
+   "empty": 65,
    "fails": 0
   },
   "bazos.cz": {
@@ -161,7 +161,7 @@
   },
   "blocket.se": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "dba.dk": {
    "alerted": false,
@@ -1540,6 +1540,12 @@
    "title": "1/24 plastikové modely Tamiya, Aoshima, Fujimi",
    "ts": 1797414351,
    "url": "https://ostatni.bazos.cz/inzerat/227823102/124-plastikove-modely-tamiya-aoshima-fujimi.php"
+  },
+  "bazos.cz:227832933": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "225/40 R18 92W Falken ZIEX ZE914B – NOVÉ LETNÍ PNEU",
+   "ts": 1797428979,
+   "url": "https://auto.bazos.cz/inzerat/227832933/22540-r18-92w-falken-ziex-ze914b-nove-letni-pneu.php"
   },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
@@ -5915,6 +5921,12 @@
    "ts": 1797392117,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477523984-motorkap-van-een-toyota-corolla"
   },
+  "marktplaats:m2477524796": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Achterlicht links van een Toyota Corolla",
+   "ts": 1797428915,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2477524796-achterlicht-links-van-een-toyota-corolla"
+  },
   "marktplaats:m2477526917": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Motorkap van een Toyota Corolla",
@@ -5962,6 +5974,12 @@
    "title": "Toyota Corolla Touring Sports 2.0 Hybrid Business Intro | Vo",
    "ts": 1797417754,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477611718-toyota-corolla-touring-sports-2-0-hybrid-business-intro-vo"
+  },
+  "marktplaats:m2477668847": {
+   "status": "reject:parts listing",
+   "title": "TOYOTA COROLLA CROSS VOORBUMPER BUMPER COMPLEET ORIGINEEL!!!",
+   "ts": 1797428915,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477668847-toyota-corolla-cross-voorbumper-bumper-compleet-origineel"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7445,6 +7463,12 @@
    "ts": 1797344422,
    "url": "https://www.olx.pl/d/oferta/vintage-brelok-rewolwer-trueno-redondo-made-in-spain-CID4042-ID1bw8oO.html"
   },
+  "olx.pl:1086230581": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86",
+   "ts": 1797428939,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-CID88-ID1bwIc5.html"
+  },
   "olx.pl:1087171050": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kurtyna powietrzna Volteno Life Energy VO0443",
@@ -8206,6 +8230,12 @@
    "title": "Model LEGO Toyota AE86 Trueno Initial D (CaDA C55018) + pudełko",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/model-lego-toyota-ae86-trueno-initial-d-cada-c55018-pudelko-CID88-ID1dx4jQ.html"
+  },
+  "olx.pl:1116124028": {
+   "status": "reject:no AE86 keyword",
+   "title": "Peugeot 508",
+   "ts": 1797428939,
+   "url": "https://www.olx.pl/d/oferta/peugeot-508-CID5-ID1dx8Qs.html"
   },
   "olx.pl:1116355902": {
    "status": "reject:no AE86 keyword",
@@ -9239,6 +9269,12 @@
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/variador-brushed-aeromodelismo-radiomodelismo-IDFBlqr.html"
   },
+  "olx.pt:615095807": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Manipulo Rolon",
+   "ts": 1797428961,
+   "url": "https://www.olx.pt/d/anuncio/manipulo-rolon-IDFCSv7.html"
+  },
   "olx.pt:616136032": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "1:64, hot Wheels loose, Majorette e matcbox. Ver fotos",
@@ -9820,6 +9856,12 @@
    "title": "Airsoft carregador",
    "ts": 1797244651,
    "url": "https://www.olx.pt/d/anuncio/airsoft-carregador-IDJ6fvc.html"
+  },
+  "olx.pt:666470909": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Túnel para brincar",
+   "ts": 1797428961,
+   "url": "https://www.olx.pt/d/anuncio/tnel-para-brincar-IDJ6rvN.html"
   },
   "olx.pt:666642694": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11266,6 +11308,12 @@
    "title": "Toyota Corolla AE86 Peças Novas ORIGINAIS",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-ae86-peas-novas-originais-IDJGa5z.html"
+  },
+  "olx.pt:674995411": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Display / Ecrã de Informações 8V0857273M - AUDI A3 8V",
+   "ts": 1797428961,
+   "url": "https://www.olx.pt/d/anuncio/display-ecr-de-informaes-8v0857273m-audi-a3-8v-IDJGd8L.html"
   },
   "olx.pt:675013529": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14087,6 +14135,12 @@
    "ts": 1797112920,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-pyjama-86-1082799292/"
   },
+  "willhaben.at:1090305434": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Jean-Short Gummizug Reißverschluss rückwärts + vorne 2Taschen Gr.110",
+   "ts": 1797428987,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-jean-short-gummizug-reissverschluss-rueckwaerts-vorne-2taschen-gr-110-1090305434/"
+  },
   "willhaben.at:1091238627": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Winterjacke",
@@ -14584,6 +14638,12 @@
    "title": "2 Paar Baby-Winterfäustlinge",
    "ts": 1797259898,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-paar-baby-winterfaeustlinge-1914989142/"
+  },
+  "willhaben.at:1916354444": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Set",
+   "ts": 1797428987,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-set-1916354444/"
   },
   "willhaben.at:1916908398": {
    "status": "reject:price under 500 EUR (parts)",
