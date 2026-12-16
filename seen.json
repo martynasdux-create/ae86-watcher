@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 63,
+   "empty": 64,
    "fails": 0
   },
   "bazos.cz": {
@@ -8459,6 +8459,12 @@
    "ts": 1797407496,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID1dKnbz.html"
   },
+  "olx.pl:1119339740": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Comfort+Tech+Nawigacja Connected",
+   "ts": 1797424984,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-1-8-hybrid-comfort-tech-nawigacja-connected-CID5-ID1dKDoM.html"
+  },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "LAMPA PRZEDNIA PRZÓD PRAWA FORD B-MAX 2012-",
@@ -9364,6 +9370,12 @@
    "title": "Hot wheels Real Riders variados, ver todas as fotos.",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/hot-wheels-real-riders-variados-ver-todas-as-fotos-IDHY2Zk.html"
+  },
+  "olx.pt:649955648": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "3186\n\nMosteiro de Tibães",
+   "ts": 1797425004,
+   "url": "https://www.olx.pt/d/anuncio/3186mosteiro-de-tibes-IDHZ99C.html"
   },
   "olx.pt:649988394": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11471,6 +11483,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/painel-trs-direito-toyota-corolla-hatchback-e21-IDJIZtT.html"
   },
+  "olx.pt:675749842": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Apoio do Motor 8D0199382AE - AUDI A4 B6 8E",
+   "ts": 1797425004,
+   "url": "https://www.olx.pt/d/anuncio/apoio-do-motor-8d0199382ae-audi-a4-b6-8e-IDJJnp0.html"
+  },
   "olx.pt:675759691": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Lote 10x Hot Wheels (Ferrari F2004, AE86 Trueno, Civic Type R, Taycan, Simpsons)",
@@ -11596,6 +11614,12 @@
    "title": "Toyota Corolla",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-IDJKpTP.html"
+  },
+  "olx.pt:676002758": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Audi A3",
+   "ts": 1797425004,
+   "url": "https://www.olx.pt/d/anuncio/audi-a3-IDJKrci.html"
   },
   "olx.pt:676008605": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12094,6 +12118,12 @@
    "title": "Senzori presiune roti jante TPMS BMW G20 G30 G11 F40 G01 G05 Mercedes W213 Toyota Auris Avensis Aygo Corolla Prius Rav 4",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/senzori-presiune-roti-jante-tpms-bmw-g20-g30-g11-f40-g01-g05-mercedes-w213-toyota-auris-avensis-aygo-corolla-prius-rav-4-yaris-lexus-IDjVnVS.html"
+  },
+  "olx.ro:295441582": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "bara stanga man tgx ii 2020-2025",
+   "ts": 1797424991,
+   "url": "https://www.olx.ro/d/oferta/bara-stanga-man-tgx-ii-2020-2025-IDjZDQO.html"
   },
   "olx.ro:295786090": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14735,11 +14765,23 @@
    "ts": 1797244680,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/langarm-hemd-c-a-gr-86-2128640628/"
   },
+  "willhaben.at:2133999540": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Schneeanzug Overall",
+   "ts": 1797425034,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/schneeanzug-overall-2133999540/"
+  },
   "willhaben.at:2139377546": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "3x Baby Mädchen langsam Pyjama, Gr.86",
    "ts": 1797421187,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/3x-baby-maedchen-langsam-pyjama-gr-86-2139377546/"
+  },
+  "willhaben.at:228519596": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Für alle Marken Reifendruck-Kontrollsystem (RDKS) TPMS AUDI VW BMW Mercedes f10 f11 F32 F33 F36 F22 F23 F45 Audi Mercede",
+   "ts": 1797425034,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fuer-alle-marken-reifendruck-kontrollsystem-rdks-tpms-audi-vw-bmw-mercedes-f10-f11-f32-f33-f36-f22-f23-f45-audi-mercedes-opel-reifendrucksensor-228519596/"
   },
   "willhaben.at:234968660": {
    "status": "reject:price under 500 EUR (parts)",
