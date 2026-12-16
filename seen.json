@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 51,
+   "empty": 52,
    "fails": 0
   },
   "bazos.cz": {
@@ -9310,6 +9310,12 @@
    "title": "Parachoques Toyota GT 86 coupé 2019",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/parachoques-toyota-gt-86-coup-2019-IDItTQn.html"
+  },
+  "olx.pt:657659099": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Série Anual BNC Escudo - Coleção de Moedas Não-Circuladas 86",
+   "ts": 1797382729,
+   "url": "https://www.olx.pt/d/anuncio/srie-anual-bnc-escudo-coleo-de-moedas-no-circuladas-86-IDIwtaP.html"
   },
   "olx.pt:658089536": {
    "status": "reject:price under 500 EUR (parts)",
