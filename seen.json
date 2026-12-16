@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 74,
+   "empty": 75,
    "fails": 0
   },
   "bazos.cz": {
@@ -194,7 +194,7 @@
   },
   "olx.pl": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "olx.pt": {
    "alerted": false,
@@ -1310,6 +1310,12 @@
    "title": "Te koop, 3 extra grote 13 inch ATS velgen.",
    "ts": 1797441279,
    "url": "https://www.2dehands.be/v/auto-onderdelen/banden-en-velgen/m2477739438-te-koop-3-extra-grote-13-inch-ats-velgen"
+  },
+  "2dehands:m2477820290": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TOYOTA AE86 TRUENO Racing V1 kaido house Mini GT",
+   "ts": 1797460094,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477820290-toyota-ae86-trueno-racing-v1-kaido-house-mini-gt"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -3945,6 +3951,12 @@
    "ts": 1797456653,
    "url": "https://www.kleinanzeigen.de/s-anzeige/schicke-anzug-weste-pr-maman-nadelstreifen-grau-weiss-2-a-86/3601229660-22-20279"
   },
+  "kleinanzeigen:3601255483": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno OVP",
+   "ts": 1797460063,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-ovp/3601255483-23-5323"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -6063,6 +6075,12 @@
    "ts": 1797456669,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2477780716-autovisie-test-toyota-corolla-september-1987"
   },
+  "marktplaats:m2477818504": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla 1200 ( E20 ) test in Autokampioen 1971",
+   "ts": 1797460080,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2477818504-toyota-corolla-1200-e20-test-in-autokampioen-1971"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -6837,6 +6855,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/nowa-maska-kazdy-kolor-i-dowolna-marka-i-model-wysylka-jakosc-serwisowa-CID5-ID16lKAF.html"
   },
+  "olx.pl:1010235244": {
+   "status": "reject:no AE86 keyword",
+   "title": "Gt Grade Full Carbon Sram Red Axs Zipp Rock Shox Expl Rudy",
+   "ts": 1797460102,
+   "url": "https://www.olx.pl/d/oferta/gt-grade-full-carbon-sram-red-axs-zipp-rock-shox-expl-rudy-CID767-ID16mQkQ.html"
+  },
   "olx.pl:1011669781": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Zestaw hot wheels",
@@ -7478,6 +7502,12 @@
    "title": "Hot wheels premium team transport toyota ae86 sprinter trueno fleet street #84",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-team-transport-toyota-ae86-sprinter-trueno-fleet-street-84-CID88-ID1bdc22.html"
+  },
+  "olx.pl:1081861088": {
+   "status": "reject:no AE86 keyword",
+   "title": "Gravel GT Grade Alloy 105 | Rower gravelowy szosowy | 56 cm",
+   "ts": 1797460102,
+   "url": "https://www.olx.pl/d/oferta/gravel-gt-grade-alloy-105-rower-gravelowy-szosowy-56-cm-CID767-ID1bdnuo.html"
   },
   "olx.pl:1082600790": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12302,6 +12332,12 @@
    "title": "Servidor NAS 26TB | Intel i5-12400 | 128GB RAM | 10GbE | Fractal Node 804",
    "ts": 1797438639,
    "url": "https://www.olx.pt/d/anuncio/servidor-nas-26tb-intel-i5-12400-128gb-ram-10gbe-fractal-node-804-IDJLusP.html"
+  },
+  "olx.pt:676258867": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trança , extensões",
+   "ts": 1797460126,
+   "url": "https://www.olx.pt/d/anuncio/trana-extenses-IDJLwP5.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
