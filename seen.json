@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 65,
+   "empty": 66,
    "fails": 0
   },
   "bazos.cz": {
@@ -161,7 +161,7 @@
   },
   "blocket.se": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "dba.dk": {
    "alerted": false,
@@ -3196,6 +3196,12 @@
    "title": "DVD Legend Hachiroku Trueno Levin AE86",
    "ts": 1796984642,
    "url": "https://www.kleinanzeigen.de/s-anzeige/dvd-legend-hachiroku-trueno-levin-ae86/3244158498-79-9342"
+  },
+  "kleinanzeigen:3252159762": {
+   "status": "reject:no AE86 keyword",
+   "title": "Automatikgetriebe 1.6 BENZIN A86QD3 HYUNDAI I20 I30 KIA CEED 37TK",
+   "ts": 1797432236,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/automatikgetriebe-1-6-benzin-a86qd3-hyundai-i20-i30-kia-ceed-37tk/3252159762-223-3340"
   },
   "kleinanzeigen:3294905413": {
    "status": "reject:model car / merchandise",
@@ -10288,6 +10294,12 @@
    "title": "Kit distribuição Toyota Corolla Celica MR 2 1.6 NOVO",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/kit-distribuio-toyota-corolla-celica-mr-2-1-6-novo-IDJm0el.html"
+  },
+  "olx.pt:670181590": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tampa reboque Bmw e87",
+   "ts": 1797432301,
+   "url": "https://www.olx.pt/d/anuncio/tampa-reboque-bmw-e87-IDJm0Qu.html"
   },
   "olx.pt:670181606": {
    "status": "reject:price under 500 EUR (parts)",
