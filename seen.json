@@ -148,7 +148,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 61,
+   "empty": 62,
    "fails": 0
   },
   "bazos.cz": {
@@ -173,8 +173,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 6,
-   "retry_at": 1797417544.8116598
+   "fails": 7,
+   "retry_at": 1797504210.6383548
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -5951,6 +5951,12 @@
    "ts": 1797414279,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477592284-hot-wheels-premium-mountain-drifters-container-set"
   },
+  "marktplaats:m2477611718": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 2.0 Hybrid Business Intro | Vo",
+   "ts": 1797417754,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477611718-toyota-corolla-touring-sports-2-0-hybrid-business-intro-vo"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -7792,6 +7798,12 @@
    "title": "Renault Espace Laguna Megane Cabrio Modus Vel Satis Podnośnik Mechanizm Opuszczania Podnoszenia Szyby Szyby Naprawa Prof",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/renault-espace-laguna-megane-cabrio-modus-vel-satis-podnosnik-mechanizm-opuszczania-podnoszenia-szyby-szyby-naprawa-profesjonalna-regeneracja-CID5-ID1cSdRt.html"
+  },
+  "olx.pl:1107858376": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Katalogi motoryzacyjne Toyota GT86, Corolla, Kia ProCeed GT",
+   "ts": 1797417776,
+   "url": "https://www.olx.pl/d/oferta/katalogi-motoryzacyjne-toyota-gt86-corolla-kia-proceed-gt-CID751-ID1cYszu.html"
   },
   "olx.pl:1108230044": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9809,6 +9821,12 @@
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/mquina-fotogrfica-compacta-fujifilm-finepix-s9400w-IDJ9jcZ.html"
   },
+  "olx.pt:667219345": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete trotinete",
+   "ts": 1797417795,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-trotinete-IDJ9Ael.html"
+  },
   "olx.pt:667228618": {
    "status": "reject:price over 12000 EUR",
    "title": "Peugeot 5008 1.5 BlueHDi Allure EAT8",
@@ -11698,6 +11716,12 @@
    "title": "PISCAS FRONTAIS AUDI 80 86-96",
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/piscas-frontais-audi-80-86-96-IDJKPzq.html"
+  },
+  "olx.pt:676096451": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PISCAS FRONTAIS AUDI 80 86-96",
+   "ts": 1797417795,
+   "url": "https://www.olx.pt/d/anuncio/piscas-frontais-audi-80-86-96-IDJKPzt.html"
   },
   "olx.pt:676096452": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14357,6 +14381,12 @@
    "ts": 1797335839,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/strumpfhosen-80-86-92-1662114069/"
   },
+  "willhaben.at:1707934415": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Gatschhose, Kleinkind",
+   "ts": 1797417822,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gatschhose-kleinkind-1707934415/"
+  },
   "willhaben.at:1712922574": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kleid für Hochzeiten/ Taufe o.ä. Gr. 86",
@@ -14404,6 +14434,12 @@
    "title": "kleid c&a gr 86",
    "ts": 1797323877,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kleid-c-a-gr-86-1761021690/"
+  },
+  "willhaben.at:1762265596": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Winterjacke von C&A Gr. 86",
+   "ts": 1797417822,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-von-c-a-gr-86-1762265596/"
   },
   "willhaben.at:1796946187": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14752,6 +14788,12 @@
    "title": "BLACK FRIDAY RABATT -10% auf ALLES!! Car Bags / Kjust Reisetaschen Set - Passgenaue Reisetaschen ab 199,99 €",
    "ts": 1797235447,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/black-friday-rabatt-10-auf-alles-car-bags-kjust-reisetaschen-set-passgenaue-reisetaschen-ab-199-99-683794136/"
+  },
+  "willhaben.at:784065615": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Thermohose Cordhose von C&A Gr. 86",
+   "ts": 1797417822,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/thermohose-cordhose-von-c-a-gr-86-784065615/"
   },
   "willhaben.at:801111613": {
    "status": "reject:price under 500 EUR (parts)",
