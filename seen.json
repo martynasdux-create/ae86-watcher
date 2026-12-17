@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 89,
+   "empty": 90,
    "fails": 0
   },
   "bazos.cz": {
@@ -177,7 +177,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -10351,6 +10351,12 @@
    "title": "Motor de arranque AUDI 80 (89, 89Q, 8A, B3)",
    "ts": 1797435347,
    "url": "https://www.olx.pt/d/anuncio/motor-de-arranque-audi-80-89-89q-8a-b3-IDJaZKZ.html"
+  },
+  "olx.pt:667557030": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Elevador vidros frente direito AUDI 80 (89, 89Q, 8A, B3)",
+   "ts": 1797509402,
+   "url": "https://www.olx.pt/d/anuncio/elevador-vidros-frente-direito-audi-80-89-89q-8a-b3-IDJb04S.html"
   },
   "olx.pt:667582000": {
    "status": "reject:price under 500 EUR (parts)",
