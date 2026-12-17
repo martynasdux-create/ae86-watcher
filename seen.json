@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 78,
+   "empty": 79,
    "fails": 0
   },
   "bazos.cz": {
@@ -6117,6 +6117,12 @@
    "ts": 1797468790,
    "url": "https://www.marktplaats.nl/v/witgoed-en-apparatuur/vaatwasmachines/m2477830546-siemens-vaatwaser"
   },
+  "marktplaats:m2477841280": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 140 Team D Dealeronderh",
+   "ts": 1797472024,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477841280-toyota-corolla-touring-sports-hybrid-140-team-d-dealeronderh"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -9848,6 +9854,12 @@
    "title": "Zordon 15 (BD erótica)",
    "ts": 1797446667,
    "url": "https://www.olx.pt/d/anuncio/zordon-15-bd-ertica-IDIFa3K.html"
+  },
+  "olx.pt:660106668": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vestido H&M, preto",
+   "ts": 1797472073,
+   "url": "https://www.olx.pt/d/anuncio/vestido-h-m-preto-IDIFJTK.html"
   },
   "olx.pt:660585010": {
    "status": "reject:price under 500 EUR (parts)",
