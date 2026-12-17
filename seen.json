@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 94,
+   "empty": 95,
    "fails": 0
   },
   "bazos.cz": {
@@ -182,7 +182,7 @@
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "marktplaats": {
    "alerted": false,
@@ -4029,6 +4029,12 @@
    "ts": 1797521594,
    "url": "https://www.kleinanzeigen.de/s-anzeige/pullover-und-t-shirts-loud-and-proud-u-a-86-92/3601687208-22-16798"
   },
+  "kleinanzeigen:3601780449": {
+   "status": "reject:no AE86 keyword",
+   "title": "Leoshi AE86X Herren Motorradjacke Gr. 52Textiljacke",
+   "ts": 1797528481,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/leoshi-ae86x-herren-motorradjacke-gr-52textiljacke/3601780449-306-1857"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -6279,6 +6285,12 @@
    "ts": 1797518470,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/banden-en-velgen/m2478017663-15-inch-5x114-3-hyundai-kia-mazda-toyota-winterset-zie-adv"
   },
+  "marktplaats:m2478075497": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid GR-Sport | Stoelverwarming | Cruis",
+   "ts": 1797528494,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478075497-toyota-corolla-1-8-hybrid-gr-sport-stoelverwarming-cruis"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -7988,6 +8000,12 @@
    "title": "Hot Wheels Premium Team Transport Toyota AE86 Sprinter Trueno & Fleet Street",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-team-transport-toyota-ae86-sprinter-trueno-fleet-street-CID4042-ID1cjwl4.html"
+  },
+  "olx.pl:1098362507": {
+   "status": "reject:parts listing",
+   "title": "Lekkie felgi Flow Form Japan Racing SL01 18\" 8J 8,5J 5x114,3 Toyota Yaris Corolla GR GT86 GR86",
+   "ts": 1797528516,
+   "url": "https://www.olx.pl/d/oferta/lekkie-felgi-flow-form-japan-racing-sl01-18-8j-8-5j-5x114-3-toyota-yaris-corolla-gr-gt86-gr86-CID5-ID1ckCgj.html"
   },
   "olx.pl:1098465401": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12603,6 +12621,12 @@
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/piscas-frontais-audi-80-86-91-IDJL4ow.html"
   },
+  "olx.pt:676154386": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PISCAS FRONTAL FORD ESCORT MK3 80-86 ORION I 83-86",
+   "ts": 1797528537,
+   "url": "https://www.olx.pt/d/anuncio/piscas-frontal-ford-escort-mk3-80-86-orion-i-83-86-IDJL4DU.html"
+  },
   "olx.pt:676154387": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "PISCAS FRONTAL FORD ESCORT MK3 80-86 ORION I 83-86",
@@ -12614,6 +12638,18 @@
    "title": "PISCAS FRONTAL FORD ESCORT MK3 80-86 ORION I 83-86",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/piscas-frontal-ford-escort-mk3-80-86-orion-i-83-86-IDJL4DV.html"
+  },
+  "olx.pt:676154389": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PISCAS FRONTAL FORD ESCORT MK3 80-86 ORION I 83-86",
+   "ts": 1797528537,
+   "url": "https://www.olx.pt/d/anuncio/piscas-frontal-ford-escort-mk3-80-86-orion-i-83-86-IDJL4DX.html"
+  },
+  "olx.pt:676154390": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PISCAS FRONTAL FORD ESCORT MK3 80-86 ORION I 83-86",
+   "ts": 1797528537,
+   "url": "https://www.olx.pt/d/anuncio/piscas-frontal-ford-escort-mk3-80-86-orion-i-83-86-IDJL4DY.html"
   },
   "olx.pt:676155154": {
    "status": "reject:price under 500 EUR (parts)",
