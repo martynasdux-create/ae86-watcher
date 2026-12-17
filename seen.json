@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 96,
+   "empty": 97,
    "fails": 0
   },
   "bazos.cz": {
@@ -1346,6 +1346,12 @@
    "title": "Toyota AE86 Sprinter Trueno Widebody 1/18ème",
    "ts": 1797514358,
    "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2477975124-toyota-ae86-sprinter-trueno-widebody-1-18eme"
+  },
+  "2dehands:m2478097152": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Te koop, 4 INTRA 14 inch ae86 lichtmetalen velgen. 4 x114.3",
+   "ts": 1797534968,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/banden-en-velgen/m2478097152-te-koop-4-intra-14-inch-ae86-lichtmetalen-velgen-4-x114-3"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -6285,6 +6291,12 @@
    "ts": 1797518470,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/banden-en-velgen/m2478017663-15-inch-5x114-3-hyundai-kia-mazda-toyota-winterset-zie-adv"
   },
+  "marktplaats:m2478026507": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 140 Dynamic | NL dealer",
+   "ts": 1797534954,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478026507-toyota-corolla-touring-sports-hybrid-140-dynamic-nl-dealer"
+  },
   "marktplaats:m2478075497": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla 1.8 Hybrid GR-Sport | Stoelverwarming | Cruis",
@@ -6296,6 +6308,18 @@
    "title": "Toyota Corolla Touring Sports 2.0 Hybrid Premium | Panoramad",
    "ts": 1797530561,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478088637-toyota-corolla-touring-sports-2-0-hybrid-premium-panoramad"
+  },
+  "marktplaats:m2478098553": {
+   "status": "reject:no AE86 keyword",
+   "title": "vrieskist Prijs 95 euro",
+   "ts": 1797534954,
+   "url": "https://www.marktplaats.nl/v/witgoed-en-apparatuur/vriezers-en-diepvrieskisten/m2478098553-vrieskist-prijs-95-euro"
+  },
+  "marktplaats:m2478098583": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vraagbaak Toyota Corolla 1200 serie 20 en 30 1971-1977",
+   "ts": 1797534954,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2478098583-vraagbaak-toyota-corolla-1200-serie-20-en-30-1971-1977"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8991,6 +9015,12 @@
    "ts": 1797525242,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-corolla-1-6-z-lpg-CID5-ID1dLErZ.html"
   },
+  "olx.pl:1119608681": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels premium toyota ae86 sprinter trueno boulevard 78",
+   "ts": 1797534975,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-toyota-ae86-sprinter-trueno-boulevard-78-CID88-ID1dLLmx.html"
+  },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "LAMPA PRZEDNIA PRZÓD PRAWA FORD B-MAX 2012-",
@@ -10143,6 +10173,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-com-travo-e-suspenso-IDICSmQ.html"
   },
+  "olx.pt:659617527": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Rᴇʟóɢɪᴏ Fᴇʀʀᴀʀɪ ᴏʀɪɢɪɴᴀʟ",
+   "ts": 1797534998,
+   "url": "https://www.olx.pt/d/anuncio/r-f-IDIDGEn.html"
+  },
   "olx.pt:659968904": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Zordon 15 (BD erótica)",
@@ -10875,6 +10911,12 @@
    "ts": 1797507036,
    "url": "https://www.olx.pt/d/anuncio/elevador-vidros-trs-direito-ford-escort-86-iv-express-avf-IDJlbVA.html"
   },
+  "olx.pt:669985925": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Elevador vidros trás direito FORD Escort 86 (IV) Express (AVF)",
+   "ts": 1797534998,
+   "url": "https://www.olx.pt/d/anuncio/elevador-vidros-trs-direito-ford-escort-86-iv-express-avf-IDJlbVB.html"
+  },
   "olx.pt:669987714": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Guarda-lamas esquerdo TOYOTA Corolla Sedan (_E15_)",
@@ -11175,6 +11217,12 @@
    "ts": 1797421153,
    "url": "https://www.olx.pt/d/anuncio/caixa-servidor-1-5u-miniitx-microatx-2x-pcie-flex-psu-IDJsKFm.html"
   },
+  "olx.pt:671830835": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Apartamento T1 em construção - Montijo",
+   "ts": 1797534998,
+   "url": "https://www.olx.pt/d/anuncio/apartamento-t1-em-construo-montijo-IDJsWTd.html"
+  },
   "olx.pt:671851019": {
    "status": "reject:price over 12000 EUR",
    "title": "Terreno bem situado",
@@ -11444,6 +11492,12 @@
    "title": "Peugeot 308 1.5 BlueHDi Allure EAT8",
    "ts": 1797235408,
    "url": "https://www.olx.pt/d/anuncio/peugeot-308-1-5-bluehdi-allure-eat8-IDJzH9c.html"
+  },
+  "olx.pt:673450171": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Active",
+   "ts": 1797534998,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-active-IDJzJ9x.html"
   },
   "olx.pt:673467419": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11811,6 +11865,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/centralina-de-direo-toyota-corolla-hatchback-e12-IDJEpcW.html"
   },
+  "olx.pt:674570310": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 2008 1.5 BlueHDi Allure EAT8",
+   "ts": 1797534998,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-2008-1-5-bluehdi-allure-eat8-IDJEqyi.html"
+  },
   "olx.pt:674572962": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Farolim esquerdo TOYOTA Corolla Hatchback (_E12_)",
@@ -12032,6 +12092,12 @@
    "title": "Ótica / Farol Esquerdo 81150-02T31-00 - TOYOTA COROLLA Hatchback E21/EA1/EH1",
    "ts": 1797503844,
    "url": "https://www.olx.pt/d/anuncio/tica-farol-esquerdo-81150-02t31-00-toyota-corolla-hatchback-e21-ea1-eh1-IDJGey9.html"
+  },
+  "olx.pt:675010593": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Jaguar E-Type",
+   "ts": 1797534998,
+   "url": "https://www.olx.pt/d/anuncio/jaguar-e-type-IDJGh5D.html"
   },
   "olx.pt:675013529": {
    "status": "reject:price under 500 EUR (parts)",
