@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 99,
+   "empty": 100,
    "fails": 0
   },
   "bazos.cz": {
@@ -11085,6 +11085,12 @@
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/audi-a6-sportback-e-tron-83-kwh-IDJmqex.html"
   },
+  "olx.pt:670279185": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Audi A6 Avant e-tron 83 kWh SE Business Plus",
+   "ts": 1797543065,
+   "url": "https://www.olx.pt/d/anuncio/audi-a6-avant-e-tron-83-kwh-se-business-plus-IDJmqeB.html"
+  },
   "olx.pt:670328644": {
    "status": "reject:price over 12000 EUR",
    "title": "Mazda CX-6e 78 kWh Takumi",
@@ -11156,6 +11162,12 @@
    "title": "Bicicleta de treino",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/bicicleta-de-treino-IDJo13D.html"
+  },
+  "olx.pt:670745352": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Estribos BMW X3 E83 (2003 a 2009)",
+   "ts": 1797543065,
+   "url": "https://www.olx.pt/d/anuncio/estribos-bmw-x3-e83-2003-a-2009-IDJonwq.html"
   },
   "olx.pt:671001222": {
    "status": "notified",
