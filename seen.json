@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 97,
+   "empty": 98,
    "fails": 0
   },
   "bazos.cz": {
@@ -4275,6 +4275,12 @@
    "ts": 1796893988,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2431404767-mini-gt-1983-toyota-ae86-sprinter-trueno-kaido-racing-v1"
   },
+  "marktplaats:m2435934628": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla AE82 GT wielen met splinter nieuwe banden.",
+   "ts": 1797537556,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/banden-en-velgen/m2435934628-toyota-corolla-ae82-gt-wielen-met-splinter-nieuwe-banden"
+  },
   "marktplaats:m2437313832": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Corolla Trueno stuur.",
@@ -4328,6 +4334,12 @@
    "title": "Toyota Corolla AE86 Levin Hot Wheels",
    "ts": 1796901058,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2448619200-toyota-corolla-ae86-levin-hot-wheels"
+  },
+  "marktplaats:m2448955410": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kyosho Mini-Z AWD Sprinter Trueno AE86 Initial-D MA020N-L",
+   "ts": 1797537556,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2448955410-kyosho-mini-z-awd-sprinter-trueno-ae86-initial-d-ma020n-l"
   },
   "marktplaats:m2449487226": {
    "status": "reject:model car / merchandise",
@@ -6303,6 +6315,12 @@
    "ts": 1797528494,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478075497-toyota-corolla-1-8-hybrid-gr-sport-stoelverwarming-cruis"
   },
+  "marktplaats:m2478081703": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Business Plus",
+   "ts": 1797537556,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478081703-toyota-corolla-touring-sports-1-8-hybrid-business-plus"
+  },
   "marktplaats:m2478088637": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla Touring Sports 2.0 Hybrid Premium | Panoramad",
@@ -6320,6 +6338,12 @@
    "title": "Vraagbaak Toyota Corolla 1200 serie 20 en 30 1971-1977",
    "ts": 1797534954,
    "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2478098583-vraagbaak-toyota-corolla-1200-serie-20-en-30-1971-1977"
+  },
+  "marktplaats:m2478114319": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mini GT 1/64 - Toyota AE86 Sprinter Trueno Street V2 Mgt533",
+   "ts": 1797537556,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2478114319-mini-gt-1-64-toyota-ae86-sprinter-trueno-street-v2-mgt533"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8594,6 +8618,12 @@
    "title": "Magazyn gt tuning 62 (honda s2000, accord, audi s4, calibra, xsara, corolla)",
    "ts": 1797438615,
    "url": "https://www.olx.pl/d/oferta/magazyn-gt-tuning-62-honda-s2000-accord-audi-s4-calibra-xsara-corolla-CID751-ID1di1jO.html"
+  },
+  "olx.pl:1112553204": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Samochód Majorette Japan Racer 5 sztuk",
+   "ts": 1797537579,
+   "url": "https://www.olx.pl/d/oferta/samochod-majorette-japan-racer-5-sztuk-CID88-ID1di9Uv.html"
   },
   "olx.pl:1112693515": {
    "status": "reject:price under 500 EUR (parts)",
