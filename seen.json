@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 101,
+   "empty": 102,
    "fails": 0
   },
   "bazos.cz": {
@@ -1598,6 +1598,12 @@
    "title": "225/40 R18 92W Falken ZIEX ZE914B – NOVÉ LETNÍ PNEU",
    "ts": 1797428979,
    "url": "https://auto.bazos.cz/inzerat/227832933/22540-r18-92w-falken-ziex-ze914b-nove-letni-pneu.php"
+  },
+  "bazos.cz:227890178": {
+   "status": "reject:parts listing",
+   "title": "Toyota corolla E9 spoiler",
+   "ts": 1797548414,
+   "url": "https://auto.bazos.cz/inzerat/227890178/toyota-corolla-e9-spoiler.php"
   },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
@@ -6237,6 +6243,12 @@
    "ts": 1797478418,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477839558-achterklep-van-een-toyota-corolla-209"
   },
+  "marktplaats:m2477840748": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Business Plus | Stoelverw. | Half",
+   "ts": 1797548346,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477840748-toyota-corolla-1-8-hybrid-business-plus-stoelverw-half"
+  },
   "marktplaats:m2477841280": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla Touring Sports Hybrid 140 Team D Dealeronderh",
@@ -9068,6 +9080,12 @@
    "title": "Hot wheels premium toyota ae86 sprinter trueno boulevard 78",
    "ts": 1797534975,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-toyota-ae86-sprinter-trueno-boulevard-78-CID88-ID1dLLmx.html"
+  },
+  "olx.pl:1119644863": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno JDM Purple 2026 198/250",
+   "ts": 1797548368,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-jdm-purple-2026-198-250-CID88-ID1dLUM7.html"
   },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
