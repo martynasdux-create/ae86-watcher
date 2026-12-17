@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 92,
+   "empty": 93,
    "fails": 0
   },
   "bazos.cz": {
@@ -4022,6 +4022,12 @@
    "title": "Spüle mit Wasserhahn",
    "ts": 1797485843,
    "url": "https://www.kleinanzeigen.de/s-anzeige/spuele-mit-wasserhahn/3601301467-86-4111"
+  },
+  "kleinanzeigen:3601687208": {
+   "status": "reject:model car / merchandise",
+   "title": "Pullover und T-Shirts loud and proud u.a. 86/92",
+   "ts": 1797521594,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/pullover-und-t-shirts-loud-and-proud-u-a-86-92/3601687208-22-16798"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -10317,6 +10323,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/discos-de-travao-para-trotinete-IDJ1XWQ.html"
   },
+  "olx.pt:665569395": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Amortecedores Mala BMW E81 E87",
+   "ts": 1797521656,
+   "url": "https://www.olx.pt/d/anuncio/amortecedores-mala-bmw-e81-e87-IDJ2F0f.html"
+  },
   "olx.pt:665569555": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Modulo Bluetooth Bmw E81 E82 E87",
@@ -10803,6 +10815,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/amplificador-de-colunas-toyota-corolla-sedan-e10-IDJlbcR.html"
   },
+  "olx.pt:669985744": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Elevador vidros frente direito FORD Escort 86 (IV) Express (AVF)",
+   "ts": 1797521656,
+   "url": "https://www.olx.pt/d/anuncio/elevador-vidros-frente-direito-ford-escort-86-iv-express-avf-IDJlbTG.html"
+  },
   "olx.pt:669985924": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Elevador vidros trás direito FORD Escort 86 (IV) Express (AVF)",
@@ -10820,6 +10838,12 @@
    "title": "Botão / interruptor desembaciador vidro trás FORD Escort 86 (IV) Expre",
    "ts": 1797500456,
    "url": "https://www.olx.pt/d/anuncio/boto-interruptor-desembaciador-vidro-trs-ford-escort-86-iv-expre-IDJlcAt.html"
+  },
+  "olx.pt:669988398": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Botão / interruptor desembaciador vidro trás FORD Escort 86 (IV) Expre",
+   "ts": 1797521656,
+   "url": "https://www.olx.pt/d/anuncio/boto-interruptor-desembaciador-vidro-trs-ford-escort-86-iv-expre-IDJlcAu.html"
   },
   "olx.pt:669989948": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10934,6 +10958,12 @@
    "title": "Mazda CX-6e 78 kWh Takumi",
    "ts": 1797116619,
    "url": "https://www.olx.pt/d/anuncio/mazda-cx-6e-78-kwh-takumi-IDJmD6k.html"
+  },
+  "olx.pt:670338807": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "LEITOR CD / NAVEGAÇÃO MULTIMEDIA AUDI A4 A5 REF. 8T1035666F",
+   "ts": 1797521656,
+   "url": "https://www.olx.pt/d/anuncio/leitor-cd-navegao-multimedia-audi-a4-a5-ref-8t1035666f-IDJmFKf.html"
   },
   "olx.pt:670340094": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11234,6 +11264,12 @@
    "title": "Porta chaves Cristiano Ronaldo",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/porta-chaves-cristiano-ronaldo-IDJvAgz.html"
+  },
+  "olx.pt:672715681": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot e-208 50 kWh Allure",
+   "ts": 1797521656,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-e-208-50-kwh-allure-IDJvE4W.html"
   },
   "olx.pt:672724876": {
    "status": "reject:price under 500 EUR (parts)",
@@ -15128,6 +15164,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae86-sprinter-trueno-1482156301/"
+  },
+  "willhaben.at:1486228368": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kleinkind Winterjacke Gr.86 & Gr.92",
+   "ts": 1797521683,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kleinkind-winterjacke-gr-86-gr-92-1486228368/"
   },
   "willhaben.at:1494962792": {
    "status": "reject:price under 500 EUR (parts)",
