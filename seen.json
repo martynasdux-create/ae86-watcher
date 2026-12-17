@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 88,
+   "empty": 89,
    "fails": 0
   },
   "bazos.cz": {
@@ -176,9 +176,8 @@
    "fails": 0
   },
   "jofogas.hu": {
-   "alerted": true,
-   "fails": 7,
-   "retry_at": 1797504210.6383548
+   "alerted": false,
+   "fails": 0
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -1334,6 +1333,12 @@
    "title": "Toyota AE86 sprinter trueno Touge V1 Kaido house Mini GT",
    "ts": 1797462069,
    "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2477824123-toyota-ae86-sprinter-trueno-touge-v1-kaido-house-mini-gt"
+  },
+  "2dehands:m2477943786": {
+   "status": "reject:no AE86 keyword",
+   "title": "Citroen C1 1.0 VTI met slechts 59 000km",
+   "ts": 1797507008,
+   "url": "https://www.2dehands.be/v/auto-s/citroen/m2477943786-citroen-c1-1-0-vti-met-slechts-59-000km"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -5673,6 +5678,12 @@
    "ts": 1797075322,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2476243349-toyota-corolla-ae86-levin-red-inno64-1-64"
   },
+  "marktplaats:m2476302090": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 140 Dynamic | BTW voert",
+   "ts": 1797506988,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2476302090-toyota-corolla-touring-sports-hybrid-140-dynamic-btw-voert"
+  },
   "marktplaats:m2476310894": {
    "status": "reject:no AE86 keyword",
    "title": "KOPLAMP LINKS - NIEUW - TOYOTA COROLLA IV - E12 - E120",
@@ -6212,6 +6223,12 @@
    "title": "Autovisie 26 1984: Nissan 300ZX - Porsche 944 - Lancia Delta",
    "ts": 1797489907,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2477874789-autovisie-26-1984-nissan-300zx-porsche-944-lancia-delta"
+  },
+  "marktplaats:m2477952927": {
+   "status": "reject:no AE86 keyword",
+   "title": "Fiat 500 0.9 TwinAir Blackjack leder interieur",
+   "ts": 1797506988,
+   "url": "https://www.marktplaats.nl/v/auto-s/fiat/m2477952927-fiat-500-0-9-twinair-blackjack-leder-interieur"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7106,6 +7123,12 @@
    "title": "Elite 64 Toyota Corolla Levin AE86 Custon",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/elite-64-toyota-corolla-levin-ae86-custon-CID88-ID17OGhT.html"
+  },
+  "olx.pl:1032719299": {
+   "status": "reject:no AE86 keyword",
+   "title": "GT Gravel Grade Carbon Elite GRX 2x10 szary rozmiar L",
+   "ts": 1797507015,
+   "url": "https://www.olx.pl/d/oferta/gt-gravel-grade-carbon-elite-grx-2x10-szary-rozmiar-l-CID767-ID17TbsT.html"
   },
   "olx.pl:1033587094": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10653,6 +10676,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/amplificador-de-colunas-toyota-corolla-sedan-e10-IDJlbcR.html"
   },
+  "olx.pt:669985924": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Elevador vidros trás direito FORD Escort 86 (IV) Express (AVF)",
+   "ts": 1797507036,
+   "url": "https://www.olx.pt/d/anuncio/elevador-vidros-trs-direito-ford-escort-86-iv-express-avf-IDJlbVA.html"
+  },
   "olx.pt:669987714": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Guarda-lamas esquerdo TOYOTA Corolla Sedan (_E15_)",
@@ -12140,6 +12169,12 @@
    "title": "Audi A3",
    "ts": 1797425004,
    "url": "https://www.olx.pt/d/anuncio/audi-a3-IDJKrci.html"
+  },
+  "olx.pt:676006794": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 208 1.2 PureTech GT",
+   "ts": 1797507036,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-208-1-2-puretech-gt-IDJKsfo.html"
   },
   "olx.pt:676008605": {
    "status": "reject:price under 500 EUR (parts)",
