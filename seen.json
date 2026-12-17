@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 81,
+   "empty": 82,
    "fails": 0
   },
   "bazos.cz": {
@@ -5522,6 +5522,12 @@
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid GR-Sport",
    "ts": 1797244606,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2475620488-toyota-corolla-touring-sports-1-8-hybrid-gr-sport"
+  },
+  "marktplaats:m2475635900": {
+   "status": "reject:no AE86 keyword",
+   "title": "Klassieker handleiding Toyota Corolla 1982 , 1985",
+   "ts": 1797482331,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2475635900-klassieker-handleiding-toyota-corolla-1982-1985"
   },
   "marktplaats:m2475679633": {
    "status": "reject:parts listing",
