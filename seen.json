@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 95,
+   "empty": 96,
    "fails": 0
   },
   "bazos.cz": {
@@ -177,8 +177,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 3,
-   "retry_at": 1797529333.214343
+   "fails": 4,
+   "retry_at": 1797552228.2544363
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -6291,6 +6291,12 @@
    "ts": 1797528494,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478075497-toyota-corolla-1-8-hybrid-gr-sport-stoelverwarming-cruis"
   },
+  "marktplaats:m2478088637": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 2.0 Hybrid Premium | Panoramad",
+   "ts": 1797530561,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478088637-toyota-corolla-touring-sports-2-0-hybrid-premium-panoramad"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -10011,6 +10017,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/pfsense-firewall-truenas-nuvem-proprietria-e-servidores-linux-IDIekce.html"
   },
+  "olx.pt:653868268": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Espelho em talha de madeira dourada",
+   "ts": 1797530610,
+   "url": "https://www.olx.pt/d/anuncio/espelho-em-talha-de-madeira-dourada-IDIfz0o.html"
+  },
   "olx.pt:653904656": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Anticoagulação - Profilaxia e tratamento do tromboembolismo",
@@ -12915,6 +12927,12 @@
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/roata-rezerva-slim-mazda-suzuki-nissan-honda-kia-135-80-r16-5x114-3-IDio3iD.html"
   },
+  "olx.ro:279227153": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sistem denon 720",
+   "ts": 1797530593,
+   "url": "https://www.olx.ro/d/oferta/sistem-denon-720-IDiTBJL.html"
+  },
   "olx.ro:283603898": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Harti navigatie Toyota Touch & GO Auris Corolla CH-R RAV4 Hilux Prius+",
@@ -15663,6 +15681,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/retter-pneumatisches-bremskolben-rueckstellwerkzeug-16-teilig-mit-adaptern-2074310508/"
   },
+  "willhaben.at:2076450291": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder T Shirt langarm weiß rotes+ grünes Bambie Gr.86",
+   "ts": 1797530641,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-t-shirt-langarm-weiss-rotes-gruenes-bambie-gr-86-2076450291/"
+  },
   "willhaben.at:2085933027": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Thermojeans Hello Kitty",
@@ -15674,6 +15698,12 @@
    "title": "Winterjacke C&A Gr 86",
    "ts": 1797177553,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-c-a-gr-86-2092189489/"
+  },
+  "willhaben.at:2095345870": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Lichtmaschinenregler Toyota, Honda, ...",
+   "ts": 1797530641,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/lichtmaschinenregler-toyota-honda-2095345870/"
   },
   "willhaben.at:2095880987": {
    "status": "reject:price under 500 EUR (parts)",
