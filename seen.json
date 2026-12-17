@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 90,
+   "empty": 91,
    "fails": 0
   },
   "bazos.cz": {
@@ -177,7 +177,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 1
+   "fails": 2
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -1340,6 +1340,12 @@
    "ts": 1797507008,
    "url": "https://www.2dehands.be/v/auto-s/citroen/m2477943786-citroen-c1-1-0-vti-met-slechts-59-000km"
   },
+  "2dehands:m2477975124": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Sprinter Trueno Widebody 1/18ème",
+   "ts": 1797514358,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2477975124-toyota-ae86-sprinter-trueno-widebody-1-18eme"
+  },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla GTi",
@@ -1729,6 +1735,12 @@
    "title": "Toyota Corolla 2020 golvmattor",
    "ts": 1797331136,
    "url": "https://www.blocket.se/recommerce/forsale/item/26012989"
+  },
+  "blocket.se:26541531": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Carina reparationshandbok 1968–1981",
+   "ts": 1797514396,
+   "url": "https://www.blocket.se/recommerce/forsale/item/26541531"
   },
   "blocket.se:26541788": {
    "status": "reject:price under 500 EUR (parts)",
@@ -3355,6 +3367,12 @@
    "title": "Rasentraktor solo by AL-KO Easy pro T 14-86.6 HD-A 86 cm NEU",
    "ts": 1797186092,
    "url": "https://www.kleinanzeigen.de/s-anzeige/rasentraktor-solo-by-al-ko-easy-pro-t-14-86-6-hd-a-86-cm-neu/3460335877-89-1236"
+  },
+  "kleinanzeigen:3463640563": {
+   "status": "reject:no AE86 keyword",
+   "title": "Automatikgetriebe HYUNDAI i30 1.6 A4CF1 A86QU",
+   "ts": 1797514325,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/automatikgetriebe-hyundai-i30-1-6-a4cf1-a86qu/3463640563-223-7955"
   },
   "kleinanzeigen:3468868282": {
    "status": "reject:model car / merchandise",
@@ -6224,11 +6242,23 @@
    "ts": 1797489907,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2477874789-autovisie-26-1984-nissan-300zx-porsche-944-lancia-delta"
   },
+  "marktplaats:m2477946410": {
+   "status": "reject:no AE86 keyword",
+   "title": "TOYOTA COROLLA E21 KOMBI ACHTERBUMPER ALLES LEVERBAAR!!!",
+   "ts": 1797514343,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477946410-toyota-corolla-e21-kombi-achterbumper-alles-leverbaar"
+  },
   "marktplaats:m2477952927": {
    "status": "reject:no AE86 keyword",
    "title": "Fiat 500 0.9 TwinAir Blackjack leder interieur",
    "ts": 1797506988,
    "url": "https://www.marktplaats.nl/v/auto-s/fiat/m2477952927-fiat-500-0-9-twinair-blackjack-leder-interieur"
+  },
+  "marktplaats:m2477999226": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "REMBLOKKEN TOYOTA OLDTIMER SEMI OLDTIMER",
+   "ts": 1797514340,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/remmen-en-aandrijving/m2477999226-remblokken-toyota-oldtimer-semi-oldtimer"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7274,6 +7304,18 @@
    "ts": 1797344422,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-elite-toyota-corolla-levin-ae86-custom-box-24-CID88-ID18L5ZL.html"
   },
+  "olx.pl:1045812607": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TARMAC 1:64 TOYOTA Sprinter Trueno AE86 Widebody + karty",
+   "ts": 1797514365,
+   "url": "https://www.olx.pl/d/oferta/tarmac-164-toyota-sprinter-trueno-ae86-widebody-karty-CID4042-ID18M7Dh.html"
+  },
+  "olx.pl:1045813979": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TARMAC 1:64 TOYOTA Sprinter Trueno AE86 Widebody TRD - CHASE",
+   "ts": 1797514365,
+   "url": "https://www.olx.pl/d/oferta/tarmac-164-toyota-sprinter-trueno-ae86-widebody-trd-chase-CID4042-ID18M7Zp.html"
+  },
   "olx.pl:1047825258": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kratka zderzaka lewa  przód Hyundai i30 86.553G.4AE0",
@@ -7742,6 +7784,12 @@
    "ts": 1797428939,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-CID88-ID1bwIc5.html"
   },
+  "olx.pl:1086415793": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zestaw 36 autek Hot Wheels  na sztuki (JDM, Treasure Hunt, movie)",
+   "ts": 1797514365,
+   "url": "https://www.olx.pl/d/oferta/zestaw-36-autek-hot-wheels-na-sztuki-jdm-treasure-hunt-movie-CID88-ID1bvunn.html"
+  },
   "olx.pl:1087171050": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kurtyna powietrzna Volteno Life Energy VO0443",
@@ -7898,6 +7946,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-team-transport-toyota-ae86-sprinter-trueno-fleet-street-CID4042-ID1cjwl4.html"
   },
+  "olx.pl:1098465401": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Thin Lizzy 1977, 1st press Netherlands NM. Hard rock, blues",
+   "ts": 1797514365,
+   "url": "https://www.olx.pl/d/oferta/thin-lizzy-1977-1st-press-netherlands-nm-hard-rock-blues-CID751-ID1cl31T.html"
+  },
   "olx.pl:1098958133": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot wheels zestaw toyota ae86 sprinter trueno",
@@ -7909,6 +7963,12 @@
    "title": "Hot wheels Toyota ae86 sprinter trueno",
    "ts": 1797503821,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID1cnAip.html"
+  },
+  "olx.pl:1099102231": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels Toyota ae86 sprinter trueno u",
+   "ts": 1797514365,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-u-CID88-ID1cnIHl.html"
   },
   "olx.pl:1099600799": {
    "status": "reject:parts listing",
@@ -8846,6 +8906,12 @@
    "ts": 1797449557,
    "url": "https://www.olx.pl/d/oferta/nowe-kola-zimowe-toyota-gr86-gt86-corolla-yaris-215-40-r18-michelin-pilot-alpin-5-5x100-7-5jx18-et48-subaru-impreza-brz-CID5-ID1dL1D4.html"
   },
+  "olx.pl:1119534409": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota GR Corolla Toyota Corolla 1 8 Hybrid 140KM Gr Sport dynamic E Cvt",
+   "ts": 1797514365,
+   "url": "https://www.olx.pl/d/oferta/toyota-gr-corolla-toyota-corolla-1-8-hybrid-140km-gr-sport-dynamic-e-cvt-CID5-ID1dLs2B.html"
+  },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "LAMPA PRZEDNIA PRZÓD PRAWA FORD B-MAX 2012-",
@@ -9260,6 +9326,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/oslona-slupka-pasa-prawy-przod-land-rover-discovery-sport-r2017-nr-fk72243a86ae-CID5-IDXzfdR.html"
   },
+  "olx.pl:881910390": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno Falken",
+   "ts": 1797514365,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-falken-CID88-IDXGpb8.html"
+  },
   "olx.pl:884528696": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Samochód zdalnie sterowany Do Driftu, Drift 2,4 GHz 4WD CZARNY",
@@ -9319,6 +9391,12 @@
    "title": "Rower GT 29 cali",
    "ts": 1797098510,
    "url": "https://www.olx.pl/d/oferta/rower-gt-29-cali-CID767-ID10kEOT.html"
+  },
+  "olx.pl:928273122": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Uchwyt wspornik ścienny Samsung WMN5090AE do telewizorów LCD i Plasma.",
+   "ts": 1797514365,
+   "url": "https://www.olx.pl/d/oferta/uchwyt-wspornik-scienny-samsung-wmn5090ae-do-telewizorow-lcd-i-plasma-CID99-ID10OVf8.html"
   },
   "olx.pl:931955218": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10369,6 +10447,12 @@
    "title": "Plástico genérico TOYOTA Corolla Hatchback (_E12_)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/plstico-genrico-toyota-corolla-hatchback-e12-IDJb6BM.html"
+  },
+  "olx.pt:667666922": {
+   "status": "reject:no AE86 keyword",
+   "title": "Fiat 500c Hybrid 64000km (ler anúncio)",
+   "ts": 1797514386,
+   "url": "https://www.olx.pt/d/anuncio/fiat-500c-hybrid-64000km-ler-anncio-IDJbsFk.html"
   },
   "olx.pt:667730268": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11977,6 +12061,12 @@
    "title": "Peugeot 3008 1.6 Hybrid GT e-EAT8",
    "ts": 1797157619,
    "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-6-hybrid-gt-e-eat8-IDJIj5d.html"
+  },
+  "olx.pt:675495343": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Comfort",
+   "ts": 1797514386,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-IDJIjcb.html"
   },
   "olx.pt:675495590": {
    "status": "reject:price over 12000 EUR",
