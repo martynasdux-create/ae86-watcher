@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 102,
+   "empty": 103,
    "fails": 0
   },
   "bazos.cz": {
@@ -10149,6 +10149,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/nas-4-bays-nova-qualquer-sistema-operativo-IDImNQu.html"
   },
+  "olx.pt:655895648": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels toyota Ae86 sprinter trueno",
+   "ts": 1797550236,
+   "url": "https://www.olx.pt/d/anuncio/hot-wheels-toyota-ae86-sprinter-trueno-IDIo4q4.html"
+  },
   "olx.pt:656316712": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels - 1/64 Varios - Toyota Nissan - Gtr Trueno S14",
@@ -11186,6 +11192,12 @@
    "title": "Bicicleta de treino",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/bicicleta-de-treino-IDJo13D.html"
+  },
+  "olx.pt:670744852": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Angel Eyes BMW E81 E87 E39 E60 E61 E63 E64 E65 E66 X3 X4",
+   "ts": 1797550236,
+   "url": "https://www.olx.pt/d/anuncio/angel-eyes-bmw-e81-e87-e39-e60-e61-e63-e64-e65-e66-x3-x4-IDJonnm.html"
   },
   "olx.pt:670745352": {
    "status": "reject:price under 500 EUR (parts)",
