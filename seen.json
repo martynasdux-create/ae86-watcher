@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 80,
+   "empty": 81,
    "fails": 0
   },
   "bazos.cz": {
@@ -6117,6 +6117,18 @@
    "ts": 1797468790,
    "url": "https://www.marktplaats.nl/v/witgoed-en-apparatuur/vaatwasmachines/m2477830546-siemens-vaatwaser"
   },
+  "marktplaats:m2477838033": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Accu ventilator van een Toyota Corolla",
+   "ts": 1797478418,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/accu-s-en-toebehoren/m2477838033-accu-ventilator-van-een-toyota-corolla"
+  },
+  "marktplaats:m2477839558": {
+   "status": "reject:generic Corolla without a 1983-1987 year",
+   "title": "Achterklep van een Toyota Corolla (209)",
+   "ts": 1797478418,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2477839558-achterklep-van-een-toyota-corolla-209"
+  },
   "marktplaats:m2477841280": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla Touring Sports Hybrid 140 Team D Dealeronderh",
@@ -6128,6 +6140,12 @@
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Dynamic | NL dealer",
    "ts": 1797475160,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477848728-toyota-corolla-touring-sports-1-8-hybrid-dynamic-nl-dealer"
+  },
+  "marktplaats:m2477850683": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Touring Sports 1.2 TURBO COMFORT NAVIGATIE AC",
+   "ts": 1797478418,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477850683-toyota-corolla-touring-sports-1-2-turbo-comfort-navigatie-ac"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
