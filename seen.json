@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 79,
+   "empty": 80,
    "fails": 0
   },
   "bazos.cz": {
@@ -6122,6 +6122,12 @@
    "title": "Toyota Corolla Touring Sports Hybrid 140 Team D Dealeronderh",
    "ts": 1797472024,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477841280-toyota-corolla-touring-sports-hybrid-140-team-d-dealeronderh"
+  },
+  "marktplaats:m2477848728": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Dynamic | NL dealer",
+   "ts": 1797475160,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477848728-toyota-corolla-touring-sports-1-8-hybrid-dynamic-nl-dealer"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
