@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 82,
+   "empty": 83,
    "fails": 0
   },
   "bazos.cz": {
@@ -3968,6 +3968,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno OVP",
    "ts": 1797460063,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-ovp/3601255483-23-5323"
+  },
+  "kleinanzeigen:3601301467": {
+   "status": "reject:no AE86 keyword",
+   "title": "Spüle mit Wasserhahn",
+   "ts": 1797485843,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/spuele-mit-wasserhahn/3601301467-86-4111"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -12560,6 +12566,12 @@
    "title": "Jante aliaj 17 5x100 ET 48 Subaru",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/jante-aliaj-17-5x100-et-48-subaru-IDk15to.html"
+  },
+  "olx.ro:296339905": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Masina telecomanda Kyosho Mini-Z",
+   "ts": 1797485892,
+   "url": "https://www.olx.ro/d/oferta/masina-telecomanda-kyosho-mini-z-IDk3pxT.html"
   },
   "olx.ro:297600481": {
    "status": "reject:price under 500 EUR (parts)",
