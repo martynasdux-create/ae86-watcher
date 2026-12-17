@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 84,
+   "empty": 85,
    "fails": 0
   },
   "bazos.cz": {
@@ -3140,6 +3140,12 @@
    "title": "Vermietung Makita Stemmhammer Abbruchhammer",
    "ts": 1797173023,
    "url": "https://www.kleinanzeigen.de/s-anzeige/vermietung-makita-stemmhammer-abbruchhammer/2458029477-239-16909"
+  },
+  "kleinanzeigen:2641704832": {
+   "status": "reject:no AE86 keyword",
+   "title": "Makita Akku-Laubbläser mieten | mit 2 Akkus",
+   "ts": 1797493895,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/makita-akku-laubblaeser-mieten-mit-2-akkus/2641704832-89-3037"
   },
   "kleinanzeigen:2686869943": {
    "status": "reject:no AE86 keyword",
@@ -8073,6 +8079,12 @@
    "ts": 1797453120,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-case-q-2026-CID88-ID1cOZD0.html"
   },
+  "olx.pl:1105629730": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno – 2026 – Case K",
+   "ts": 1797493931,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-2026-case-k-CID88-ID1cP6NA.html"
+  },
   "olx.pl:1105842612": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Podnośnik do szyby mechanizm naprawa regeneracja sprzedaż montaż VW Audi BMW Opel Ford Skoda Seat Renault Peugeot Citroe",
@@ -8384,6 +8396,12 @@
    "title": "Magazyn gt tuning 62 (honda s2000, accord, audi s4, calibra, xsara, corolla)",
    "ts": 1797438615,
    "url": "https://www.olx.pl/d/oferta/magazyn-gt-tuning-62-honda-s2000-accord-audi-s4-calibra-xsara-corolla-CID751-ID1di1jO.html"
+  },
+  "olx.pl:1112693515": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Elite64 Toyota Corolla Levin (AE86) Custom",
+   "ts": 1797493931,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-elite64-toyota-corolla-levin-ae86-custom-CID88-ID1diKpB.html"
   },
   "olx.pl:1113151321": {
    "status": "reject:price over 12000 EUR",
@@ -14091,6 +14109,12 @@
    "ts": 1797095400,
    "url": "https://www.tori.fi/recommerce/forsale/item/30435596"
   },
+  "tori.fi:30758740": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla takaluukun heijastinpaneeli.",
+   "ts": 1797493969,
+   "url": "https://www.tori.fi/recommerce/forsale/item/30758740"
+  },
   "tori.fi:31738653": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Initial D avaimenperä",
@@ -15165,6 +15189,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/briefmarken-oesterreich-postfrisch-markenbuecher-personalisierte-marken-1949811082/"
   },
+  "willhaben.at:1955266479": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Matschhose",
+   "ts": 1797493988,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/matschhose-1955266479/"
+  },
   "willhaben.at:1962762448": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Weihnachtsbody C&A Gr86",
@@ -15218,6 +15248,12 @@
    "title": "QWP Autobaterien Starterbatterien auf Lager! Ab 74€ in unseren 7 Filialen erhältlich!",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/qwp-autobaterien-starterbatterien-auf-lager-ab-74-in-unseren-7-filialen-erhaeltlich-2016994810/"
+  },
+  "willhaben.at:2019626127": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PHILIPS (2023) Teil 6 Schaltpläne Mechanik Elektronik Nostalgie Fundgrube",
+   "ts": 1797493988,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/philips-2023-teil-6-schaltplaene-mechanik-elektronik-nostalgie-fundgrube-2019626127/"
   },
   "willhaben.at:2020778617": {
    "status": "reject:price under 500 EUR (parts)",
