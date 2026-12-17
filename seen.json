@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 100,
+   "empty": 101,
    "fails": 0
   },
   "bazos.cz": {
@@ -8534,6 +8534,12 @@
    "title": "Toyota GR Corolla",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-gr-corolla-CID5-ID1ddOjL.html"
+  },
+  "olx.pl:1111712517": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Samochód Sportowy AE86 RC Drift 4WD Wymienne Koła Efekt Dymu Biały 1:1",
+   "ts": 1797545315,
+   "url": "https://www.olx.pl/d/oferta/samochod-sportowy-ae86-rc-drift-4wd-wymienne-kola-efekt-dymu-bialy-11-CID88-ID1deDd3.html"
   },
   "olx.pl:1111888822": {
    "status": "reject:parts listing",
