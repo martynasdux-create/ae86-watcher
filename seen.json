@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 77,
+   "empty": 78,
    "fails": 0
   },
   "bazos.cz": {
@@ -6098,6 +6098,24 @@
    "title": "16 inch 5x114,3 velgen Hyundai Kia Mazda Toyota zie adv.",
    "ts": 1797462056,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/banden-en-velgen/m2477823835-16-inch-5x114-3-velgen-hyundai-kia-mazda-toyota-zie-adv"
+  },
+  "marktplaats:m2477829477": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Axio Super GT 300 2010 1:43 (Ebbro)",
+   "ts": 1797468790,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2477829477-toyota-corolla-axio-super-gt-300-2010-1-43-ebbro"
+  },
+  "marktplaats:m2477829625": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Axio Super GT 300 2010 1:43 (Ebbro)",
+   "ts": 1797468790,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2477829625-toyota-corolla-axio-super-gt-300-2010-1-43-ebbro"
+  },
+  "marktplaats:m2477830546": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Siemens Vaatwaser",
+   "ts": 1797468790,
+   "url": "https://www.marktplaats.nl/v/witgoed-en-apparatuur/vaatwasmachines/m2477830546-siemens-vaatwaser"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
