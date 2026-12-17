@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 98,
+   "empty": 99,
    "fails": 0
   },
   "bazos.cz": {
@@ -6345,6 +6345,12 @@
    "ts": 1797537556,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2478114319-mini-gt-1-64-toyota-ae86-sprinter-trueno-street-v2-mgt533"
   },
+  "marktplaats:m2478126261": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ebbro Toyota Trueno AE86 JGTC 1999 BP APEX KRAFT 1:43",
+   "ts": 1797539830,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2478126261-ebbro-toyota-trueno-ae86-jgtc-1999-bp-apex-kraft-1-43"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -7976,6 +7982,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno Czerwona Długa Karta",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-czerwona-dluga-karta-CID88-ID1bP6KV.html"
+  },
+  "olx.pl:1091229501": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Felgi Aluminiowe 5x100 16” Toyota Avensis Toyota Prius III Prius II Toyota Corolla Toyota GR GT  Toyota Celica",
+   "ts": 1797539854,
+   "url": "https://www.olx.pl/d/oferta/felgi-aluminiowe-5x100-16-toyota-avensis-toyota-prius-iii-prius-ii-toyota-corolla-toyota-gr-gt-toyota-celica-CID5-ID1bQGDP.html"
   },
   "olx.pl:1092167096": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11942,6 +11954,30 @@
    "title": "Toyota Corolla",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-IDJEHUR.html"
+  },
+  "olx.pt:674659140": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Bridgestone Turanza T005 - 225/45/18 - Como NOVOS",
+   "ts": 1797539875,
+   "url": "https://www.olx.pt/d/anuncio/pneus-bridgestone-turanza-t005-225-45-18-como-novos-IDJENF2.html"
+  },
+  "olx.pt:674659143": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Uniroyal RainSport 5 - 225/45/17 - Como NOVOS",
+   "ts": 1797539875,
+   "url": "https://www.olx.pt/d/anuncio/pneus-uniroyal-rainsport-5-225-45-17-como-novos-IDJENF5.html"
+  },
+  "olx.pt:674659187": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Hankook Ventus S1 Evo2 - 225/45/18 - Como NOVOS",
+   "ts": 1797539875,
+   "url": "https://www.olx.pt/d/anuncio/pneus-hankook-ventus-s1-evo2-225-45-18-como-novos-IDJENFN.html"
+  },
+  "olx.pt:674659191": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Bridgestone Turanza T005 - 225/45/18 - Como NOVOS",
+   "ts": 1797539875,
+   "url": "https://www.olx.pt/d/anuncio/pneus-bridgestone-turanza-t005-225-45-18-como-novos-IDJENFR.html"
   },
   "olx.pt:674666369": {
    "status": "reject:price under 500 EUR (parts)",
