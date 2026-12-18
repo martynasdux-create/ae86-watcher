@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 125,
+   "empty": 126,
    "fails": 0
   },
   "bazos.cz": {
@@ -190,7 +190,7 @@
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "marktplaats": {
    "alerted": false,
@@ -3280,6 +3280,12 @@
    "title": "Makita Akku-Laubbläser mieten | mit 2 Akkus",
    "ts": 1797493895,
    "url": "https://www.kleinanzeigen.de/s-anzeige/makita-akku-laubblaeser-mieten-mit-2-akkus/2641704832-89-3037"
+  },
+  "kleinanzeigen:2668628416": {
+   "status": "reject:no AE86 keyword",
+   "title": "Stihl GTA 26 Gehölzschneider mi AS Akku und Ladegerät",
+   "ts": 1797625680,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/stihl-gta-26-gehoelzschneider-mi-as-akku-und-ladegeraet/2668628416-89-16698"
   },
   "kleinanzeigen:2686869943": {
    "status": "reject:no AE86 keyword",
@@ -15988,6 +15994,12 @@
    "title": "Ersatzteile Alle Marken",
    "ts": 1797444102,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ersatzteile-alle-marken-1436817272/"
+  },
+  "willhaben.at:1441060057": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Übergangsjacke Gr.86 C&A",
+   "ts": 1797625769,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacke-gr-86-c-a-1441060057/"
   },
   "willhaben.at:1459646591": {
    "status": "reject:price under 500 EUR (parts)",
