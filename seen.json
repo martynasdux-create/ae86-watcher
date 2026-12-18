@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 123,
+   "empty": 124,
    "fails": 0
   },
   "bazos.cz": {
@@ -10882,6 +10882,12 @@
    "title": "Toyota Corolla para peças",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-para-peas-IDJ42ua.html"
+  },
+  "olx.pt:665938118": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota GR86 Cup",
+   "ts": 1797619383,
+   "url": "https://www.olx.pt/d/anuncio/hot-wheels-toyota-gr86-cup-IDJ4cWo.html"
   },
   "olx.pt:666153821": {
    "status": "reject:price under 500 EUR (parts)",
