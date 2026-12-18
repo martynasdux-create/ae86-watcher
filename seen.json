@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 124,
+   "empty": 125,
    "fails": 0
   },
   "bazos.cz": {
@@ -190,7 +190,7 @@
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "marktplaats": {
    "alerted": false,
@@ -8279,6 +8279,12 @@
    "ts": 1797449557,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-team-transport-84-toyota-ae86-sprinter-trueno-fleet-street-CID88-ID1bUCyk.html"
   },
+  "olx.pl:1092756679": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels autko \"Resorak\" TOYOTA AE86 SPRINTER TRUENO edycja 2026r.",
+   "ts": 1797622718,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-autko-resorak-toyota-ae86-sprinter-trueno-edycja-2026r-CID88-ID1bX5WJ.html"
+  },
   "olx.pl:1094062677": {
    "status": "reject:price over 12000 EUR",
    "title": "Ford Mustang 5.0 V8 420 KM ! BDB STAN ! 2013r ! Warszawa",
@@ -8950,6 +8956,12 @@
    "title": "Hot Wheels Elite64 Toyota Corolla Levin (AE86) Custom",
    "ts": 1797493931,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-elite64-toyota-corolla-levin-ae86-custom-CID88-ID1diKpB.html"
+  },
+  "olx.pl:1113150737": {
+   "status": "reject:no AE86 keyword",
+   "title": "Rower Gravelowy GT Grade",
+   "ts": 1797622718,
+   "url": "https://www.olx.pl/d/oferta/rower-gravelowy-gt-grade-CID767-ID1dkFm9.html"
   },
   "olx.pl:1113151321": {
    "status": "reject:price over 12000 EUR",
@@ -16055,6 +16067,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hw-hot-wheels-2024-japan-historics-4-car-culture-jdm-set-inkl-datsun-toyota-nissan-honda-mazda-jdm-premium-cars-real-riders-5-stk-ovp-zusammen-um-1526181176/"
   },
+  "willhaben.at:1530249351": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Weihnachtspulli",
+   "ts": 1797622768,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachtspulli-1530249351/"
+  },
   "willhaben.at:1539108951": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Jeans Gr. 86/92",
@@ -16114,6 +16132,12 @@
    "title": "Strampler Gr. ca. 50/56",
    "ts": 1797173115,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/strampler-gr-ca-50-56-1635105250/"
+  },
+  "willhaben.at:1639646029": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Gewandpaket Größe 80",
+   "ts": 1797622768,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gewandpaket-groesse-80-1639646029/"
   },
   "willhaben.at:1649728789": {
    "status": "reject:price under 500 EUR (parts)",
