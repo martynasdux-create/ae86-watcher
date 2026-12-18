@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 127,
+   "empty": 128,
    "fails": 0
   },
   "bazos.cz": {
@@ -11051,6 +11051,12 @@
    "ts": 1797278065,
    "url": "https://www.olx.pt/d/anuncio/medalha-clube-militar-naval-1966-66mm-IDJc90J.html"
   },
+  "olx.pt:667877218": {
+   "status": "reject:no AE86 keyword",
+   "title": "Peugeot 3008 1.2 PureTech Allure",
+   "ts": 1797631270,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-2-puretech-allure-IDJclnc.html"
+  },
   "olx.pt:667910242": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Volantes Toyota (2005–2025)",
@@ -11758,6 +11764,12 @@
    "title": "Terreno bem situado",
    "ts": 1797157619,
    "url": "https://www.olx.pt/d/anuncio/terreno-bem-situado-IDJt18L.html"
+  },
+  "olx.pt:671935018": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Jeep Compass 1.2 e-Hybrid Altitude DCT6",
+   "ts": 1797631270,
+   "url": "https://www.olx.pt/d/anuncio/jeep-compass-1-2-e-hybrid-altitude-dct6-IDJtmZA.html"
   },
   "olx.pt:671986866": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16138,6 +16150,12 @@
    "title": "Kurze Hosen, gestreift, Größe 86",
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kurze-hosen-gestreift-groesse-86-1612881958/"
+  },
+  "willhaben.at:1632715520": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Festliches 4-teiliges Set / Anzug für Jungen (Gr. 86 / 92)",
+   "ts": 1797631299,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/festliches-4-teiliges-set-anzug-fuer-jungen-gr-86-92-1632715520/"
   },
   "willhaben.at:1635105250": {
    "status": "reject:price under 500 EUR (parts)",
