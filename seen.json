@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 130,
+   "empty": 131,
    "fails": 0
   },
   "bazos.cz": {
@@ -4186,6 +4186,12 @@
    "title": "Toyota AE86 Trueno Initial D JDM Auto Lampe Deko LED USB",
    "ts": 1797616696,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-trueno-initial-d-jdm-auto-lampe-deko-led-usb/3602607204-82-4296"
+  },
+  "kleinanzeigen:3602783518": {
+   "status": "reject:no AE86 keyword",
+   "title": "Edelstahl Küchenspüle mit Abtropffläche",
+   "ts": 1797638225,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/edelstahl-kuechenspuele-mit-abtropfflaeche/3602783518-86-7984"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -9412,6 +9418,12 @@
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
    "ts": 1797606761,
    "url": "https://www.olx.pl/d/oferta/tlumik-custom-toyota-celica-supra-2jz-1jz-corolla-mr2-gt86-ae86-CID5-ID1dMiK3.html"
+  },
+  "olx.pl:1119819787": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Ford Mustang Ford Mustang GT",
+   "ts": 1797638263,
+   "url": "https://www.olx.pl/d/oferta/ford-mustang-ford-mustang-gt-CID5-ID1dMEht.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
