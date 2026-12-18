@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 105,
+   "empty": 106,
    "fails": 0
   },
   "bazos.cz": {
@@ -4130,6 +4130,18 @@
    "title": "Seat Leon 5F Achterbumper 4 x PDC 5F9807421AD",
    "ts": 1796894068,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2115797199-seat-leon-5f-achterbumper-4-x-pdc-5f9807421ad"
+  },
+  "marktplaats:m2121771171": {
+   "status": "reject:parts listing",
+   "title": "Seat Altea VW Audi ('04-'15) Elec.Stuurhuis Bekrachtigd",
+   "ts": 1797558473,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/besturing/m2121771171-seat-altea-vw-audi-04-15-elec-stuurhuis-bekrachtigd"
+  },
+  "marktplaats:m2121771820": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Brandstofpomp Seat Leon 1P 2.0 FSI VDO 1K0919051AE 2005-2013",
+   "ts": 1797558473,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/brandstofsystemen/m2121771820-brandstofpomp-seat-leon-1p-2-0-fsi-vdo-1k0919051ae-2005-2013"
   },
   "marktplaats:m2138291731": {
    "status": "reject:no AE86 keyword",
@@ -12242,6 +12254,12 @@
    "title": "Farolim Esquerdo - TOYOTA COROLLA Compact E9",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/farolim-esquerdo-toyota-corolla-compact-e9-IDJGoDF.html"
+  },
+  "olx.pt:675047018": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Módulo Eletrónico 8K0959663 - AUDI A1 8X",
+   "ts": 1797558512,
+   "url": "https://www.olx.pt/d/anuncio/mdulo-eletrnico-8k0959663-audi-a1-8x-IDJGqz8.html"
   },
   "olx.pt:675070501": {
    "status": "reject:price over 12000 EUR",
