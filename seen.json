@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 108,
+   "empty": 109,
    "fails": 0
   },
   "bazos.cz": {
@@ -15093,6 +15093,12 @@
    "ts": 1797411000,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-jogginghose-1006360624/"
   },
+  "willhaben.at:1008420225": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "3 Kurze Hosen Kinder",
+   "ts": 1797568901,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/3-kurze-hosen-kinder-1008420225/"
+  },
   "willhaben.at:1008510767": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Anzug Junge Größe 86",
@@ -15722,6 +15728,12 @@
    "title": "Hot Wheels Premium Toyota AE86 Sprinter Tureno Japan Historics",
    "ts": 1797335839,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-premium-toyota-ae86-sprinter-tureno-japan-historics-1894987546/"
+  },
+  "willhaben.at:1903048375": {
+   "status": "reject:no AE86 keyword",
+   "title": "Alfred Kubin",
+   "ts": 1797568903,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/alfred-kubin-1903048375/"
   },
   "willhaben.at:1907212575": {
    "status": "reject:price under 500 EUR (parts)",
