@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 113,
+   "empty": 114,
    "fails": 0
   },
   "bazos.cz": {
@@ -8265,6 +8265,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/sprezarka-klimatyzacji-kia-rio-iii-doowon-dve9-CID5-ID1cJnr3.html"
   },
+  "olx.pl:1104418121": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Model 1:18 Toyota AE86 Sprinter Trueno Widebody Ferrari Rosso Corsa 1986 - Otto OT1278 , limit 1500",
+   "ts": 1797586810,
+   "url": "https://www.olx.pl/d/oferta/model-118-toyota-ae86-sprinter-trueno-widebody-ferrari-rosso-corsa-1986-otto-ot1278-limit-1500-CID4042-ID1cK1Bw.html"
+  },
   "olx.pl:1104603128": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "opel mokka x zw z led lampa prawy przód",
@@ -9903,6 +9909,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/revista-turbo-n-248-de-maio-02-IDCtqy5.html"
   },
+  "olx.pt:574744018": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Espelho Otagonal",
+   "ts": 1797586833,
+   "url": "https://www.olx.pt/d/anuncio/espelho-otagonal-IDCTzaO.html"
+  },
   "olx.pt:575118695": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Radiador Aluminio Toyota AE86",
@@ -10785,6 +10797,12 @@
    "ts": 1797350531,
    "url": "https://www.olx.pt/d/anuncio/pc-servidor-nas-16gb-ram-ideal-truenas-plex-home-assistant-IDJgnir.html"
   },
+  "olx.pt:668878669": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "UNYKAch Caixa Rack HSW4208 Hot Swap",
+   "ts": 1797586833,
+   "url": "https://www.olx.pt/d/anuncio/unykach-caixa-rack-hsw4208-hot-swap-IDJgxTD.html"
+  },
   "olx.pt:668885686": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Coluna de direção TOYOTA Corolla Hatchback (_E12_)",
@@ -10910,6 +10928,12 @@
    "title": "Guarda-lamas esquerdo TOYOTA Corolla Compact (_E10_)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/guarda-lamas-esquerdo-toyota-corolla-compact-e10-IDJj797.html"
+  },
+  "olx.pt:669504949": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "ecrã LTN154BT08 - R03 para Apple a1286 (entre outros)",
+   "ts": 1797586833,
+   "url": "https://www.olx.pt/d/anuncio/ecr-ltn154bt08-r03-para-apple-a1286-entre-outros-IDJjaOW.html"
   },
   "olx.pt:669531443": {
    "status": "reject:price under 500 EUR (parts)",
