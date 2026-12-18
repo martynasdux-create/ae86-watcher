@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 109,
+   "empty": 110,
    "fails": 0
   },
   "bazos.cz": {
@@ -15146,6 +15146,12 @@
    "title": "Hot Wheels Autos Japan",
    "ts": 1797173115,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-autos-japan-1027609621/"
+  },
+  "willhaben.at:1030746404": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Winterjacke Größe 86",
+   "ts": 1797572166,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-groesse-86-1030746404/"
   },
   "willhaben.at:1039431269": {
    "status": "reject:price under 500 EUR (parts)",
