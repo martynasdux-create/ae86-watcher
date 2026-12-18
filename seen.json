@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 114,
+   "empty": 115,
    "fails": 0
   },
   "bazos.cz": {
@@ -4287,6 +4287,42 @@
    "ts": 1797251614,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2419050389-richtingaanwijzer-rechts-van-een-toyota-corolla"
   },
+  "marktplaats:m2420813380": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Drijfstang van een Ford Fiesta",
+   "ts": 1797590237,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2420813380-drijfstang-van-een-ford-fiesta"
+  },
+  "marktplaats:m2420815156": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zuiger van een Ford Fiesta",
+   "ts": 1797590237,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2420815156-zuiger-van-een-ford-fiesta"
+  },
+  "marktplaats:m2420815266": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zuiger van een Ford Fiesta",
+   "ts": 1797590237,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2420815266-zuiger-van-een-ford-fiesta"
+  },
+  "marktplaats:m2420820005": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Drijfstang van een Ford Fiesta",
+   "ts": 1797590237,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2420820005-drijfstang-van-een-ford-fiesta"
+  },
+  "marktplaats:m2420820008": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Drijfstang van een Ford Fiesta",
+   "ts": 1797590237,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2420820008-drijfstang-van-een-ford-fiesta"
+  },
+  "marktplaats:m2420820122": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zuiger van een Ford Fiesta",
+   "ts": 1797590237,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2420820122-zuiger-van-een-ford-fiesta"
+  },
   "marktplaats:m2427414900": {
    "status": "reject:no AE86 keyword",
    "title": "Navigatie Display van een Ford KA",
@@ -7599,6 +7635,12 @@
    "ts": 1797259843,
    "url": "https://www.olx.pl/d/oferta/sniper-ghost-warrior-xbox-360-wersja-pudelkowa-CID99-ID19SxUr.html"
   },
+  "olx.pl:1062589082": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "GT - Męski zegarek z paskiem",
+   "ts": 1797590260,
+   "url": "https://www.olx.pl/d/oferta/gt-meski-zegarek-z-paskiem-CID87-ID19UwXA.html"
+  },
   "olx.pl:1063831338": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Premium Toyota AE86 Sprinter Trueno",
@@ -9146,6 +9188,12 @@
    "title": "Częśći ae86 corolla drift tuning levin",
    "ts": 1797580485,
    "url": "https://www.olx.pl/d/oferta/czesci-ae86-corolla-drift-tuning-levin-CID5-ID1dLYz7.html"
+  },
+  "olx.pl:1119682916": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Komplet 4x czujniki ciśnienia opon TPMS Toyota / Lexus PMV-C210 433MHz oryginał",
+   "ts": 1797590260,
+   "url": "https://www.olx.pl/d/oferta/komplet-4x-czujniki-cisnienia-opon-tpms-toyota-lexus-pmv-c210-433mhz-oryginal-CID5-ID1dM4FS.html"
   },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
@@ -15146,6 +15194,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno JDM",
    "ts": 1797453157,
    "url": "https://www.tori.fi/recommerce/forsale/item/51336891"
+  },
+  "tori.fi:51380772": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota ae 86 sprinteissä trueno.",
+   "ts": 1797590292,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51380772"
   },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
