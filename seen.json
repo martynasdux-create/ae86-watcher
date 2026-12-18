@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 117,
+   "empty": 118,
    "fails": 0
   },
   "bazos.cz": {
@@ -177,8 +177,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 5,
-   "retry_at": 1797598456.2676184
+   "fails": 6,
+   "retry_at": 1797686980.1600807
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -6507,6 +6507,12 @@
    "ts": 1797580464,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2478192678-autovisie-4-1987-honda-civic-crx-16v-toyota-corolla-gt"
   },
+  "marktplaats:m2478297580": {
+   "status": "reject:parts listing",
+   "title": "TOYOTA COROLLA CROSS VOORBUMPER BUMPER COMPLEET ORIGINEEL!!!",
+   "ts": 1797600518,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2478297580-toyota-corolla-cross-voorbumper-bumper-compleet-origineel"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -8487,11 +8493,23 @@
    "ts": 1797493931,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-2026-case-k-CID88-ID1cP6NA.html"
   },
+  "olx.pl:1105765848": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Adriano Celentano wyd. rosyjskie stan NM ideał",
+   "ts": 1797600538,
+   "url": "https://www.olx.pl/d/oferta/adriano-celentano-wyd-rosyjskie-stan-nm-ideal-CID751-ID1cPGd2.html"
+  },
   "olx.pl:1105842612": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Podnośnik do szyby mechanizm naprawa regeneracja sprzedaż montaż VW Audi BMW Opel Ford Skoda Seat Renault Peugeot Citroe",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/podnosnik-do-szyby-mechanizm-naprawa-regeneracja-sprzedaz-montaz-vw-audi-bmw-opel-ford-skoda-seat-renault-peugeot-citroen-toyota-mercedes-mitsubishi-CID5-ID1cQ0ba.html"
+  },
+  "olx.pl:1105890855": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota ae86",
+   "ts": 1797600538,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-CID88-ID1cQcJh.html"
   },
   "olx.pl:1106034519": {
    "status": "reject:parts listing",
@@ -9945,6 +9963,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/5296-felgi-14-4x100-renault-megane-clio-gt-twingo-CID5-ID15xTo0.html"
   },
+  "olx.pl:998536222": {
+   "status": "reject:no AE86 keyword",
+   "title": "Gwint gwintowane BC Racing Toyota Supra MR2 Celica Corolla Yaris GR86",
+   "ts": 1797600538,
+   "url": "https://www.olx.pl/d/oferta/gwint-gwintowane-bc-racing-toyota-supra-mr2-celica-corolla-yaris-gr86-CID5-ID15zKSV.html"
+  },
   "olx.pt:443805865": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Tecla de portátil",
@@ -10424,6 +10448,12 @@
    "title": "Rᴇʟóɢɪᴏ Fᴇʀʀᴀʀɪ ᴏʀɪɢɪɴᴀʟ",
    "ts": 1797534998,
    "url": "https://www.olx.pt/d/anuncio/r-f-IDIDGEn.html"
+  },
+  "olx.pt:659633941": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Autógrafo Carlos Paião",
+   "ts": 1797600561,
+   "url": "https://www.olx.pt/d/anuncio/autgrafo-carlos-paio-IDIDKW7.html"
   },
   "olx.pt:659968904": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11108,6 +11138,12 @@
    "title": "Elevador Trás Esquerdo Audi A4 ano 2009  8K0959811  8K0839461",
    "ts": 1797595998,
    "url": "https://www.olx.pt/d/anuncio/elevador-trs-esquerdo-audi-a4-ano-2009-8k0959811-8k0839461-IDJjQs0.html"
+  },
+  "olx.pt:669666908": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Alternador Audi A4",
+   "ts": 1797600561,
+   "url": "https://www.olx.pt/d/anuncio/alternador-audi-a4-IDJjQXa.html"
   },
   "olx.pt:669667198": {
    "status": "reject:price under 500 EUR (parts)",
@@ -15771,6 +15807,12 @@
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-weihnachtsset-gr-86-4-teilig-1500180432/"
   },
+  "willhaben.at:1500459625": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "3 Bodys Kurzarm, Gr. 86/92",
+   "ts": 1797600591,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/3-bodys-kurzarm-gr-86-92-1500459625/"
+  },
   "willhaben.at:1502111571": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Mini GT Kaido House Toyota AE86",
@@ -15794,6 +15836,12 @@
    "title": "HW Hot Wheels 2024 - JAPAN HISTORICS 4 - Car Culture JDM Set - inkl. Datsun/ Toyota/ Nissan/ Honda/ Mazda - JDM Premium ",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hw-hot-wheels-2024-japan-historics-4-car-culture-jdm-set-inkl-datsun-toyota-nissan-honda-mazda-jdm-premium-cars-real-riders-5-stk-ovp-zusammen-um-1526181176/"
+  },
+  "willhaben.at:1539108951": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jeans Gr. 86/92",
+   "ts": 1797600591,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jeans-gr-86-92-1539108951/"
   },
   "willhaben.at:1546994075": {
    "status": "reject:price under 500 EUR (parts)",
