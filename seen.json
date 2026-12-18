@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 112,
+   "empty": 113,
    "fails": 0
   },
   "bazos.cz": {
@@ -4058,6 +4058,12 @@
    "title": "Leoshi AE86X Herren Motorradjacke Gr. 52Textiljacke",
    "ts": 1797528481,
    "url": "https://www.kleinanzeigen.de/s-anzeige/leoshi-ae86x-herren-motorradjacke-gr-52textiljacke/3601780449-306-1857"
+  },
+  "kleinanzeigen:3602107803": {
+   "status": "reject:model car / merchandise",
+   "title": "1:18 AUTOart Toyota Sprinter Trueno AE86, OVP, 78791, DIE-CAST",
+   "ts": 1797583388,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/1-18-autoart-toyota-sprinter-trueno-ae86-ovp-78791-die-cast/3602107803-249-8475"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -10719,6 +10725,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/volantes-toyota-20052025-IDJctXQ.html"
   },
+  "olx.pt:667964526": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Conjunto de Portas Audi A6",
+   "ts": 1797583446,
+   "url": "https://www.olx.pt/d/anuncio/conjunto-de-portas-audi-a6-IDJcI5o.html"
+  },
   "olx.pt:668266360": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trotinete como nova",
@@ -15207,6 +15219,12 @@
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-shirt-gr-92-1039431269/"
   },
+  "willhaben.at:1043106612": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sweatshirt Weihnachten C&A 92",
+   "ts": 1797583476,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sweatshirt-weihnachten-c-a-92-1043106612/"
+  },
   "willhaben.at:1044794715": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
@@ -15627,6 +15645,12 @@
    "ts": 1797411000,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/guede-fuelldraht-schweissgeraet-sg-121-a-syn-20075-1598406691/"
   },
+  "willhaben.at:1600313941": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Loud + Proud Langarmshirt Gr. 86/92 - Bio-Baumwolle - Känguru",
+   "ts": 1797583476,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/loud-proud-langarmshirt-gr-86-92-bio-baumwolle-kaenguru-1600313941/"
+  },
   "willhaben.at:1612881958": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kurze Hosen, gestreift, Größe 86",
@@ -15734,6 +15758,12 @@
    "title": "Winterjacke von C&A Gr. 86",
    "ts": 1797417822,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-von-c-a-gr-86-1762265596/"
+  },
+  "willhaben.at:1781018746": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Winterjacke",
+   "ts": 1797583476,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-1781018746/"
   },
   "willhaben.at:1796946187": {
    "status": "reject:price under 500 EUR (parts)",
