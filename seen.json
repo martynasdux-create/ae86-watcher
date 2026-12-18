@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 104,
+   "empty": 105,
    "fails": 0
   },
   "bazos.cz": {
@@ -177,8 +177,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 4,
-   "retry_at": 1797552228.2544363
+   "fails": 5,
+   "retry_at": 1797598456.2676184
   },
   "kleinanzeigen": {
    "alerted": false,
