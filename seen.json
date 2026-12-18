@@ -156,7 +156,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 120,
+   "empty": 121,
    "fails": 0
   },
   "bazos.cz": {
@@ -4153,6 +4153,12 @@
    "ts": 1797606725,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hotwheels-toyota-ae86-drift/3602456683-23-7973"
   },
+  "kleinanzeigen:3602486119": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ae86 parts",
+   "ts": 1797609913,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ae86-parts/3602486119-223-5995"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -6564,6 +6570,12 @@
    "title": "Initial D Toyota AE86 Hoodie Maat M (usa M) Hot Topic",
    "ts": 1797606739,
    "url": "https://www.marktplaats.nl/v/kleding-heren/truien-en-vesten/m2478334003-initial-d-toyota-ae86-hoodie-maat-m-usa-m-hot-topic"
+  },
+  "marktplaats:m2478336194": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid GR-Sport | Dealer o",
+   "ts": 1797609928,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478336194-toyota-corolla-touring-sports-1-8-hybrid-gr-sport-dealer-o"
   },
   "marktplaats:m2478339319": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9811,6 +9823,12 @@
    "ts": 1797244630,
    "url": "https://www.olx.pl/d/oferta/initial-d-toyota-ae86-klocki-72-elementy-CID88-IDYXF4l.html"
   },
+  "olx.pl:901865183": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trino: The Definitive Guide",
+   "ts": 1797609947,
+   "url": "https://www.olx.pl/d/oferta/trino-the-definitive-guide-CID751-IDZ28kD.html"
+  },
   "olx.pl:908291745": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Unikat stary Track Stars Hot Wheels Toyota AE-86 Corolla resorak model",
@@ -9978,6 +9996,12 @@
    "title": "Poszerzenia, flary, nadkola BMW e28, e30, e34, e36,e38, e46, e92, f22,  Mercedes w140, r230 Toyota ae86",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/poszerzenia-flary-nadkola-bmw-e28-e30-e34-e36-e38-e46-e92-f22-mercedes-w140-r230-toyota-ae86-CID5-ID14dU1A.html"
+  },
+  "olx.pl:979020855": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sprzedam rower MTB 26",
+   "ts": 1797609947,
+   "url": "https://www.olx.pl/d/oferta/sprzedam-rower-mtb-26-CID767-ID14fS2X.html"
   },
   "olx.pl:980550454": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11226,6 +11250,12 @@
    "title": "Bomba de combustível Audi A4 B8 1.8T",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/bomba-de-combustvel-audi-a4-b8-1-8t-IDJjQm6.html"
+  },
+  "olx.pt:669664773": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Centralina de airbag Mercedes A180 W169 Ref. A169820662",
+   "ts": 1797609971,
+   "url": "https://www.olx.pt/d/anuncio/centralina-de-airbag-mercedes-a180-w169-ref-a169820662-IDJjQoJ.html"
   },
   "olx.pt:669664976": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13398,6 +13428,12 @@
    "title": "Audi A4 1.8 TFSI Ambition",
    "ts": 1797576282,
    "url": "https://www.olx.pt/d/anuncio/audi-a4-1-8-tfsi-ambition-IDJLzwY.html"
+  },
+  "olx.pt:676278160": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vendo miniatura Hot Wheels Toyota AE86 Sprinter Trueno\n\nFalken\nHW Drift \nEscala 1:64\n\nEntrego em mãos em Lisboa\nTambém f",
+   "ts": 1797609971,
+   "url": "https://www.olx.pt/d/anuncio/vendo-miniatura-hot-wheels-toyota-ae86-sprinter-truenofalkenhw-drift-escala-164entrego-em-mos-em-lisboatambm-fao-envio-por-ctt-IDJLAQg.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16579,6 +16615,12 @@
    "ts": 1797186191,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachtlicher-pyjama-c-a-groesse-86-801111613/"
   },
+  "willhaben.at:816897629": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Bluse langarm rot Gummizug am Ausschnitt, Ärmel und Abschluss Gr.86",
+   "ts": 1797610000,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-bluse-langarm-rot-gummizug-am-ausschnitt-aermel-und-abschluss-gr-86-816897629/"
+  },
   "willhaben.at:823682166": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "KENZO KIDS Bedruckte Ski-/ Schneejacke und Hose (Skianzug, Schneeanzug)",
@@ -16668,6 +16710,12 @@
    "title": "Toller Prospekthalter Schienensystem in DIN Norm",
    "ts": 1797580538,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/toller-prospekthalter-schienensystem-in-din-norm-900375445/"
+  },
+  "willhaben.at:923609546": {
+   "status": "reject:no AE86 keyword",
+   "title": "E-MTB CENTURION Backfire-Fit-R850i",
+   "ts": 1797610004,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/e-mtb-centurion-backfire-fit-r850i-923609546/"
   },
   "willhaben.at:92553421": {
    "status": "reject:price under 500 EUR (parts)",
