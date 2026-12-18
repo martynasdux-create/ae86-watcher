@@ -40,6 +40,10 @@
    "h": "fac8c454ccb4670d",
    "url": "https://www.2dehands.be/v/auto-onderdelen/ophanging-en-onderstel/m2473669495-toyota-corolla-ae86-voortrein-subframe"
   },
+  "2dehands:m2478373316": {
+   "h": "61692b1bcb746060",
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2478373316-mazda-rx7-phase-1-echange-contre-toyota-corrola"
+  },
   "bazos.cz:226074640": {
    "h": "048b85a5a48ccc64",
    "url": "https://foto.bazos.cz/inzerat/226074640/prodam-2-drony-ae86-pro-max-gps-a-potensic-atom-se-4k.php"
@@ -156,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 121,
+   "empty": 122,
    "fails": 0
   },
   "bazos.cz": {
@@ -1404,6 +1408,12 @@
    "title": "AutoGids 237",
    "ts": 1797595965,
    "url": "https://www.2dehands.be/v/boeken/auto-s-folders-en-tijdschriften/m2478268333-autogids-237"
+  },
+  "2dehands:m2478373316": {
+   "status": "notified",
+   "title": "Mazda rx7 phase 1 echange contre toyota corrola",
+   "ts": 1797613533,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2478373316-mazda-rx7-phase-1-echange-contre-toyota-corrola"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -3486,6 +3496,12 @@
    "title": "Werkstatthandbuch Toyota Corolla 1,6 Sedan Liftback Coupe GTi",
    "ts": 1796984646,
    "url": "https://www.kleinanzeigen.de/s-anzeige/werkstatthandbuch-toyota-corolla-1-6-sedan-liftback-coupe-gti/3484167276-223-347"
+  },
+  "kleinanzeigen:3488344920": {
+   "status": "reject:model car / merchandise",
+   "title": "Kaido House X DGK Toyota AE86 Trueno",
+   "ts": 1797613500,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kaido-house-x-dgk-toyota-ae86-trueno/3488344920-234-7607"
   },
   "kleinanzeigen:3489544855": {
    "status": "reject:model car / merchandise",
@@ -12211,6 +12227,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/motores-usados-testados-com-garantia-IDJD1kk.html"
   },
+  "olx.pt:674243409": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot e-2008 54 kWh Allure",
+   "ts": 1797613562,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-e-2008-54-kwh-allure-IDJD3wH.html"
+  },
   "olx.pt:674244607": {
    "status": "reject:no AE86 keyword",
    "title": "Servidor/Homelab/NAS AMD EPYC - 12 Baias",
@@ -12330,6 +12352,12 @@
    "title": "Centralina de ignição (imobilizador) TOYOTA Corolla Hatchback (_E12_)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/centralina-de-ignio-imobilizador-toyota-corolla-hatchback-e12-IDJEnFo.html"
+  },
+  "olx.pt:674564207": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Rádio / auto-rádio AUDI A3 (8P1)",
+   "ts": 1797613562,
+   "url": "https://www.olx.pt/d/anuncio/rdio-auto-rdio-audi-a3-8p1-IDJEoXR.html"
   },
   "olx.pt:674565141": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13416,6 +13444,12 @@
    "title": "Trança , extensões",
    "ts": 1797460126,
    "url": "https://www.olx.pt/d/anuncio/trana-extenses-IDJLwP5.html"
+  },
+  "olx.pt:676264275": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "ABS BMW 2 Active Tourer (F45)",
+   "ts": 1797613562,
+   "url": "https://www.olx.pt/d/anuncio/abs-bmw-2-active-tourer-f45-IDJLxej.html"
   },
   "olx.pt:676273045": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16831,6 +16865,13 @@
    "t": "toyota corolla ae86 voortrein subframe",
    "url": "https://www.2dehands.be/v/auto-onderdelen/ophanging-en-onderstel/m2473669495-toyota-corolla-ae86-voortrein-subframe"
   },
+  "2dehands:m2478373316": {
+   "F": "c9f2e9f75489db04",
+   "h": "61692b1bcb746060",
+   "p": null,
+   "t": "mazda rx7 phase 1 echange contre toyota corrola",
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2478373316-mazda-rx7-phase-1-echange-contre-toyota-corrola"
+  },
   "bazos.cz:226074640": {
    "F": "9b4a72e798dcb0f6",
    "h": "048b85a5a48ccc64",
@@ -17056,6 +17097,10 @@
   "2dehands:m2473669495": {
    "f": "b29727b6cf30e459",
    "url": "https://www.2dehands.be/v/auto-onderdelen/ophanging-en-onderstel/m2473669495-toyota-corolla-ae86-voortrein-subframe"
+  },
+  "2dehands:m2478373316": {
+   "f": "c9f2e9f75489db04",
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2478373316-mazda-rx7-phase-1-echange-contre-toyota-corrola"
   },
   "bazos.cz:226074640": {
    "f": "9b4a72e798dcb0f6",
