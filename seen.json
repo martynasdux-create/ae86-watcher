@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 122,
+   "empty": 123,
    "fails": 0
   },
   "bazos.cz": {
@@ -4175,6 +4175,12 @@
    "ts": 1797609913,
    "url": "https://www.kleinanzeigen.de/s-anzeige/ae86-parts/3602486119-223-5995"
   },
+  "kleinanzeigen:3602607204": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Trueno Initial D JDM Auto Lampe Deko LED USB",
+   "ts": 1797616696,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-trueno-initial-d-jdm-auto-lampe-deko-led-usb/3602607204-82-4296"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -7403,6 +7409,12 @@
    "ts": 1797157599,
    "url": "https://www.olx.pl/d/oferta/kolo-dojazdowe-zapasowe-16-toyota-mg-5x100-135-70r16-100m-56-1mm-org-CID5-ID16HFDC.html"
   },
+  "olx.pl:1015534608": {
+   "status": "reject:no AE86 keyword",
+   "title": "Rower gravel szosa GT GRADE",
+   "ts": 1797616733,
+   "url": "https://www.olx.pl/d/oferta/rower-gravel-szosa-gt-grade-CID767-ID16J4Vs.html"
+  },
   "olx.pl:1018495248": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "termowenrylator volteno VO0283",
@@ -7702,6 +7714,12 @@
    "title": "Elegancki Smartwatch Fitonyo Rose Gold",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/elegancki-smartwatch-fitonyo-rose-gold-CID99-ID190OIO.html"
+  },
+  "olx.pl:1051001000": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels Toyota AE-86 Corolla",
+   "ts": 1797616733,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae-86-corolla-CID88-ID197Tn2.html"
   },
   "olx.pl:1051890143": {
    "status": "reject:generic Corolla without a 1983-1987 year",
@@ -12281,6 +12299,12 @@
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/suporte-de-montagem-guarda-lamas-ford-transit-caixa-fa-00-06-IDJDMc6.html"
   },
+  "olx.pt:674422396": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Encosto de cabeça - Renault megane",
+   "ts": 1797616756,
+   "url": "https://www.olx.pt/d/anuncio/encosto-de-cabea-renault-megane-IDJDO4A.html"
+  },
   "olx.pt:674425012": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Motores usados tesdos c/garantia",
@@ -12520,6 +12544,12 @@
    "title": "Caixa de Velocidades Manual 5 Velocidades 20CQ86 Citroën C3 1.1i 60 cv",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/caixa-de-velocidades-manual-5-velocidades-20cq86-citron-c3-1-1i-60-cv-IDJFzu8.html"
+  },
+  "olx.pt:674844798": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Módulo genérico TOYOTA Corolla Hatchback (_E12_)",
+   "ts": 1797616756,
+   "url": "https://www.olx.pt/d/anuncio/mdulo-genrico-toyota-corolla-hatchback-e12-IDJFzXv.html"
   },
   "olx.pt:674845460": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13690,6 +13720,12 @@
    "title": "Trusa cu presa si adaptoare pentru etrier frana,12 piese,nouă",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/trusa-cu-presa-si-adaptoare-pentru-etrier-frana-12-piese-noua-IDktveN.html"
+  },
+  "olx.ro:303008794": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Macheta Toyota AE-86 scara 1:32",
+   "ts": 1797616742,
+   "url": "https://www.olx.ro/d/oferta/macheta-toyota-ae-86-scara-132-IDkwoqC.html"
   },
   "olx.ro:304103666": {
    "status": "reject:price under 500 EUR (parts)",
