@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 110,
+   "empty": 111,
    "fails": 0
   },
   "bazos.cz": {
@@ -3932,6 +3932,12 @@
    "title": "Majorette Tune up's Serie 1 auch ultra rare Hachi-Roku *Neu*",
    "ts": 1797191130,
    "url": "https://www.kleinanzeigen.de/s-anzeige/majorette-tune-up-s-serie-1-auch-ultra-rare-hachi-roku-neu-/3598735210-234-4223"
+  },
+  "kleinanzeigen:3598991552": {
+   "status": "reject:no AE86 keyword",
+   "title": "Küchenzeile mit Arbeitsinsel inkl. Elektrogeräte",
+   "ts": 1797576218,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kuechenzeile-mit-arbeitsinsel-inkl-elektrogeraete/3598991552-86-1340"
   },
   "kleinanzeigen:3599047451": {
    "status": "reject:no AE86 keyword",
@@ -12195,6 +12201,12 @@
    "ts": 1797251653,
    "url": "https://www.olx.pt/d/anuncio/display-ecr-de-informaes-audi-a4-b8-8k-8t0919603a-oem-IDJFVgm.html"
   },
+  "olx.pt:674931497": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot e-208 50 kWh Allure",
+   "ts": 1797576282,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-e-208-50-kwh-allure-IDJFVwT.html"
+  },
   "olx.pt:674941180": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "ABS RENAULT CAPTUR II HF TODAS AS REFERÊNCIAS.",
@@ -13040,6 +13052,18 @@
    "title": "Trança , extensões",
    "ts": 1797460126,
    "url": "https://www.olx.pt/d/anuncio/trana-extenses-IDJLwP5.html"
+  },
+  "olx.pt:676273045": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Pirelli Cinturato P7 - 225/45/18 - Como NOVOS",
+   "ts": 1797576282,
+   "url": "https://www.olx.pt/d/anuncio/pneus-pirelli-cinturato-p7-225-45-18-como-novos-IDJLzwL.html"
+  },
+  "olx.pt:676273058": {
+   "status": "reject:no AE86 keyword",
+   "title": "Audi A4 1.8 TFSI Ambition",
+   "ts": 1797576282,
+   "url": "https://www.olx.pt/d/anuncio/audi-a4-1-8-tfsi-ambition-IDJLzwY.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
@@ -15411,6 +15435,12 @@
    "ts": 1797411000,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/vordere-bremskloetze-fuer-toyota-1370213550/"
   },
+  "willhaben.at:1379479681": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Fleece Sweater Gr.86-92",
+   "ts": 1797576309,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-fleece-sweater-gr-86-92-1379479681/"
+  },
   "willhaben.at:1380756602": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels 1:64 - JDM, Toyota, Nissan, Mitsubishi, Formel 1 - NEU",
@@ -15524,6 +15554,12 @@
    "title": "MacBook Pro 14\" M4 Pro | 24 GB | 1 TB | Nanotextur | Silber | OVP + Rechnung",
    "ts": 1797357407,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/macbook-pro-14-m4-pro-24-gb-1-tb-nanotextur-silber-ovp-rechnung-1516877597/"
+  },
+  "willhaben.at:1520967407": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Body",
+   "ts": 1797576309,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/body-1520967407/"
   },
   "willhaben.at:1526181176": {
    "status": "reject:price under 500 EUR (parts)",
@@ -15686,6 +15722,12 @@
    "title": "Tacho Toyota AE86",
    "ts": 1797335839,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/tacho-toyota-ae86-1798382403/"
+  },
+  "willhaben.at:1813383681": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Badehoserl",
+   "ts": 1797576309,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/badehoserl-1813383681/"
   },
   "willhaben.at:1817010436": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16124,6 +16166,12 @@
    "title": "Tshirt Set 18-24M, 86-92Gr, 3St",
    "ts": 1797518546,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/tshirt-set-18-24m-86-92gr-3st-786378816/"
+  },
+  "willhaben.at:795563619": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Apexi Halter Zusatzinstrumente Holder",
+   "ts": 1797576309,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/apexi-halter-zusatzinstrumente-holder-795563619/"
   },
   "willhaben.at:801111613": {
    "status": "reject:price under 500 EUR (parts)",
