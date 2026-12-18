@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 111,
+   "empty": 112,
    "fails": 0
   },
   "bazos.cz": {
@@ -6393,6 +6393,18 @@
    "ts": 1797539830,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2478126261-ebbro-toyota-trueno-ae86-jgtc-1999-bp-apex-kraft-1-43"
   },
+  "marktplaats:m2478187278": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Wiellager voorzijde Toyota Celica A2 A4 Corolla E7 AE86 QH",
+   "ts": 1797580464,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ophanging-en-onderstel/m2478187278-wiellager-voorzijde-toyota-celica-a2-a4-corolla-e7-ae86-qh"
+  },
+  "marktplaats:m2478192678": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Autovisie 4 1987 : Honda Civic CRX 16V - Toyota Corolla GT",
+   "ts": 1797580464,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2478192678-autovisie-4-1987-honda-civic-crx-16v-toyota-corolla-gt"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -9116,6 +9128,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno JDM Purple 2026 198/250",
    "ts": 1797548368,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-jdm-purple-2026-198-250-CID88-ID1dLUM7.html"
+  },
+  "olx.pl:1119659433": {
+   "status": "reject:part listing",
+   "title": "Częśći ae86 corolla drift tuning levin",
+   "ts": 1797580485,
+   "url": "https://www.olx.pl/d/oferta/czesci-ae86-corolla-drift-tuning-levin-CID5-ID1dLYz7.html"
   },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13191,6 +13209,12 @@
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/topcase-tastatura-touchpad-laptop-hp-i7-15-envy-15-ae166nz-IDjkanF.html"
   },
+  "olx.ro:285556882": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sistem audio / boxe Laptop HP i7 15 ENVY - 15-ae166nz Bang & Olufsen",
+   "ts": 1797580492,
+   "url": "https://www.olx.ro/d/oferta/sistem-audio-boxe-laptop-hp-i7-15-envy-15-ae166nz-bang-olufsen-IDjkaoa.html"
+  },
   "olx.ro:287628021": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Balamale Laptop HP i7 15 ENVY - 15-ae166nz Bang & Olufsen",
@@ -15585,6 +15609,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bmw-orginal-oel-twin-power-turbo-longlife04-sae-5w-30-motoroel-5w30-ll04-acea-c3-156889074/"
   },
+  "willhaben.at:1583321379": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trägerbody c&a neuwertig 86",
+   "ts": 1797580538,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/traegerbody-c-a-neuwertig-86-1583321379/"
+  },
   "willhaben.at:1592664764": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hosen 86 92 Mädchen, Nr 196",
@@ -16256,6 +16286,12 @@
    "title": "Übergangsjacken div., leicht gefüttert, Gr. 86/92",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacken-div-leicht-gefuettert-gr-86-92-876517741/"
+  },
+  "willhaben.at:900375445": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toller Prospekthalter Schienensystem in DIN Norm",
+   "ts": 1797580538,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/toller-prospekthalter-schienensystem-in-din-norm-900375445/"
   },
   "willhaben.at:92553421": {
    "status": "reject:price under 500 EUR (parts)",
