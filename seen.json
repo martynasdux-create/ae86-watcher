@@ -152,7 +152,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 103,
+   "empty": 104,
    "fails": 0
   },
   "bazos.cz": {
@@ -6356,6 +6356,12 @@
    "title": "Mini GT 1/64 - Toyota AE86 Sprinter Trueno Street V2 Mgt533",
    "ts": 1797537556,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2478114319-mini-gt-1-64-toyota-ae86-sprinter-trueno-street-v2-mgt533"
+  },
+  "marktplaats:m2478125549": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.2 Turbo Active",
+   "ts": 1797551932,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478125549-toyota-corolla-1-2-turbo-active"
   },
   "marktplaats:m2478126261": {
    "status": "reject:price under 500 EUR (parts)",
