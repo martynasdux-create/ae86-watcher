@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 135,
+   "empty": 136,
    "fails": 0
   },
   "bazos.cz": {
@@ -13559,6 +13559,18 @@
    "ts": 1797609971,
    "url": "https://www.olx.pt/d/anuncio/vendo-miniatura-hot-wheels-toyota-ae86-sprinter-truenofalkenhw-drift-escala-164entrego-em-mos-em-lisboatambm-fao-envio-por-ctt-IDJLAQg.html"
   },
+  "olx.pt:676285550": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Powertrac CityMarch - 195/60/15 - Como NOVOS",
+   "ts": 1797654713,
+   "url": "https://www.olx.pt/d/anuncio/pneus-powertrac-citymarch-195-60-15-como-novos-IDJLCLs.html"
+  },
+  "olx.pt:676285581": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Toyo Proxes CF2 - 205/55/16 - Como NOVOS",
+   "ts": 1797654713,
+   "url": "https://www.olx.pt/d/anuncio/pneus-toyo-proxes-cf2-205-55-16-como-novos-IDJLCLX.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -16067,6 +16079,12 @@
    "ts": 1797235447,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/3-pullover-und-1-hose-im-set-c-a-groesse-86-1494962792/"
   },
+  "willhaben.at:1496642705": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pullover Weihnachten, Weihnachtspulli, Größe 86, C&A",
+   "ts": 1797654740,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pullover-weihnachten-weihnachtspulli-groesse-86-c-a-1496642705/"
+  },
   "willhaben.at:1497308976": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Süßer C&A Baby Jumpsuit / Romper mit Palmenmuster - Gr. 86",
@@ -16264,6 +16282,12 @@
    "title": "Kompletträder",
    "ts": 1797628085,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/komplettraeder-1749075888/"
+  },
+  "willhaben.at:1753336663": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "1994 Renault R19 Toyota Corolla Compact Kia Sportage Audi Cabriolet Chevrolet Corvette Sting Ray Ferrari 456GT Honda CBR",
+   "ts": 1797654740,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/1994-renault-r19-toyota-corolla-compact-kia-sportage-audi-cabriolet-chevrolet-corvette-sting-ray-ferrari-456gt-honda-cbr-600-f-bmw-m3-renault-espace-family-2-2-vw-golf-cl-1-9-d-citroen-zx-1-9d-aura-nissan-sunny-lx-2-0d-opel-astra-gl-1-7d-peugeot-306-xrd-1753336663/"
   },
   "willhaben.at:1753626991": {
    "status": "reject:price under 500 EUR (parts)",
