@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 138,
+   "empty": 139,
    "fails": 0
   },
   "bazos.cz": {
@@ -8651,6 +8651,12 @@
    "ts": 1797600538,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-CID88-ID1cQcJh.html"
   },
+  "olx.pl:1106021779": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Japan Historics 5 Set 5 modeli",
+   "ts": 1797665103,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-japan-historics-5-set-5-modeli-CID88-ID1cQKMX.html"
+  },
   "olx.pl:1106034519": {
    "status": "reject:parts listing",
    "title": "Felgi ROTA Grid FF Flow Forged 18x9.5 5x114.3 GR Yaris Corolla Mitsubishi Lancer EVO V-X 3000GT WRX-STi Mazda RX-7 RX-8 ",
@@ -13559,6 +13565,12 @@
    "ts": 1797576282,
    "url": "https://www.olx.pt/d/anuncio/audi-a4-1-8-tfsi-ambition-IDJLzwY.html"
   },
+  "olx.pt:676273141": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot e-208 50 kWh Allure",
+   "ts": 1797665124,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-e-208-50-kwh-allure-IDJLzxj.html"
+  },
   "olx.pt:676278160": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Vendo miniatura Hot Wheels Toyota AE86 Sprinter Trueno\n\nFalken\nHW Drift \nEscala 1:64\n\nEntrego em mãos em Lisboa\nTambém f",
@@ -13576,6 +13588,12 @@
    "title": "Pneus Toyo Proxes CF2 - 205/55/16 - Como NOVOS",
    "ts": 1797654713,
    "url": "https://www.olx.pt/d/anuncio/pneus-toyo-proxes-cf2-205-55-16-como-novos-IDJLCLX.html"
+  },
+  "olx.pt:676285708": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot e-208 50 kWh Allure",
+   "ts": 1797665124,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-e-208-50-kwh-allure-IDJLCO0.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
@@ -15737,6 +15755,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae86-sprinter-trueno-1044794715/"
   },
+  "willhaben.at:1045644035": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "25x Pullover 13x Jacke 2x Gilet Gr. 86 92 ab € 3,00",
+   "ts": 1797665154,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/25x-pullover-13x-jacke-2x-gilet-gr-86-92-ab-3-00-1045644035/"
+  },
   "willhaben.at:1049600204": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Steyr Ersatzteile",
@@ -15929,6 +15953,12 @@
    "ts": 1797500486,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/burschen-hose-1271545009/"
   },
+  "willhaben.at:1274933878": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "W5W/ T10 Led blau, 5-smd, Neu!",
+   "ts": 1797665154,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/w5w-t10-led-blau-5-smd-neu-1274933878/"
+  },
   "willhaben.at:1315490201": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Pyjama Gr. 86",
@@ -16067,11 +16097,23 @@
    "ts": 1797625769,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacke-gr-86-c-a-1441060057/"
   },
+  "willhaben.at:1458897104": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "NBA Basketballkarten - Pippen, Kukoc, Caffrey, Blount, Longley, Kerr, Harper,....",
+   "ts": 1797665154,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/nba-basketballkarten-pippen-kukoc-caffrey-blount-longley-kerr-harper-1458897104/"
+  },
   "willhaben.at:1459646591": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Bilder",
    "ts": 1797244680,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bilder-1459646591/"
+  },
+  "willhaben.at:1464226696": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "35x T-Shirt 30x Langarmshirt 9x Schlafoverall Gr. 86 92 ab € 1,00",
+   "ts": 1797665154,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/35x-t-shirt-30x-langarmshirt-9x-schlafoverall-gr-86-92-ab-1-00-1464226696/"
   },
   "willhaben.at:1480300590": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16493,6 +16535,12 @@
    "ts": 1797112920,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/4-pullover-jungs-80-1940938764/"
   },
+  "willhaben.at:1946022984": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Typenscheine Toyota Suzuki",
+   "ts": 1797665154,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/typenscheine-toyota-suzuki-1946022984/"
+  },
   "willhaben.at:1949811082": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Briefmarken österreich postfrisch MarkenBücher personalisierte Marken",
@@ -16510,6 +16558,12 @@
    "title": "Weihnachtsbody C&A Gr86",
    "ts": 1797331157,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachtsbody-c-a-gr86-1962762448/"
+  },
+  "willhaben.at:1968435508": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "CADA 86 (Toyota AE86 Modell)",
+   "ts": 1797665154,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cada-86-toyota-ae86-modell-1968435508/"
   },
   "willhaben.at:1991235589": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16630,6 +16684,12 @@
    "title": "audi",
    "ts": 1797265974,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/audi-2095880987/"
+  },
+  "willhaben.at:2102824194": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "SHORT + SHIRT Mickey Mouse",
+   "ts": 1797665154,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/short-shirt-mickey-mouse-2102824194/"
   },
   "willhaben.at:2106166331": {
    "status": "reject:model car / merchandise",
@@ -16912,6 +16972,12 @@
    "title": "Übergangsjacken div., leicht gefüttert, Gr. 86/92",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacken-div-leicht-gefuettert-gr-86-92-876517741/"
+  },
+  "willhaben.at:897543253": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Kleider 2 Guess, H&M , C&A Gr 86/92",
+   "ts": 1797665154,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-kleider-2-guess-h-m-c-a-gr-86-92-897543253/"
   },
   "willhaben.at:900375445": {
    "status": "reject:price under 500 EUR (parts)",
