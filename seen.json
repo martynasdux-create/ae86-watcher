@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 146,
+   "empty": 147,
    "fails": 0
   },
   "bazos.cz": {
@@ -185,8 +185,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 6,
-   "retry_at": 1797686980.1600807
+   "fails": 7,
+   "retry_at": 1797773708.8359997
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -4223,6 +4223,12 @@
    "ts": 1797684230,
    "url": "https://www.kleinanzeigen.de/s-anzeige/86-teiliges-besteckset-im-koffer-mit-goldener-verzierung/3603137689-86-7606"
   },
+  "kleinanzeigen:3603187019": {
+   "status": "reject:no AE86 keyword",
+   "title": "LG T-Con Board NEU 6871L-5532A 6870C-0748A 86UHD 120Hz",
+   "ts": 1797687225,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lg-t-con-board-neu-6871l-5532a-6870c-0748a-86uhd-120hz/3603187019-175-1379"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -4415,6 +4421,12 @@
    "ts": 1797244606,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2396942460-motor-toyota-corolla-touring-sport-e21-eh1-2021-190000t810"
   },
+  "marktplaats:m2400396555": {
+   "status": "reject:different Corolla model",
+   "title": "Versnellingsbak Automaat ABS Corolla Touring Sport (E21/EH1)",
+   "ts": 1797687240,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/transmissie-en-toebehoren/m2400396555-versnellingsbak-automaat-abs-corolla-touring-sport-e21-eh1"
+  },
   "marktplaats:m2403653621": {
    "status": "reject:no AE86 keyword",
    "title": "Koplamp rechts Ford Fiesta VIII('18-'22) H1BB-13W029-AE",
@@ -4528,6 +4540,12 @@
    "title": "Toyota Corolla AE82 GT wielen met splinter nieuwe banden.",
    "ts": 1797537556,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/banden-en-velgen/m2435934628-toyota-corolla-ae82-gt-wielen-met-splinter-nieuwe-banden"
+  },
+  "marktplaats:m2436575193": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla 2008 Grijs",
+   "ts": 1797687242,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2436575193-toyota-corolla-2008-grijs"
   },
   "marktplaats:m2437313832": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10757,6 +10775,12 @@
    "ts": 1797472073,
    "url": "https://www.olx.pt/d/anuncio/vestido-h-m-preto-IDIFJTK.html"
   },
+  "olx.pt:660156891": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "16086\n\nColeção Empresária em Casa\n\nCirculo de Leitores",
+   "ts": 1797687289,
+   "url": "https://www.olx.pt/d/anuncio/16086coleo-empresria-em-casacirculo-de-leitores-IDIFVXN.html"
+  },
   "olx.pt:660585010": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Fifa 08 wii embalado",
@@ -15304,6 +15328,12 @@
    "title": "Toyota Camry Hybrid Sport Edition 2018 Prim Proprietar (Corolla, Prius, GT86, Yaris, Comfort, Executive, Luxury)",
    "ts": 1797462082,
    "url": "https://www.olx.ro/d/oferta/toyota-camry-hybrid-sport-edition-2018-prim-proprietar-corolla-prius-gt86-yaris-comfort-executive-luxury-IDlbnFI.html"
+  },
+  "olx.ro:313110844": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Set 2 huse silicon cheie Toyota Prius RAV4 Camry Corolla GT86 Avalon Highlander Venza 4Runner Sequoia Subaru BRZ Foreste",
+   "ts": 1797687274,
+   "url": "https://www.olx.ro/d/oferta/set-2-huse-silicon-cheie-toyota-prius-rav4-camry-corolla-gt86-avalon-highlander-venza-4runner-sequoia-subaru-brz-forester-wrx-sti-xv-crosstrek-IDlbMqU.html"
   },
   "otomoto.pl:6E9fO8": {
    "status": "reject:no AE86 keyword",
