@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 136,
+   "empty": 137,
    "fails": 0
   },
   "bazos.cz": {
@@ -15610,6 +15610,12 @@
    "title": "Toyota ae 86 sprinteissä trueno.",
    "ts": 1797590292,
    "url": "https://www.tori.fi/recommerce/forsale/item/51380772"
+  },
+  "tori.fi:51406086": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Autoart 1:18 - Pienoismalliauto - Initial D, Toyota AE86, project D version",
+   "ts": 1797658194,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51406086"
   },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
