@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 142,
+   "empty": 143,
    "fails": 0
   },
   "bazos.cz": {
@@ -4210,6 +4210,12 @@
    "title": "Audi A1 1.2 TFSI – 86 PS – Steuerkette, Reifen & Bremsen erneuert",
    "ts": 1797671023,
    "url": "https://www.kleinanzeigen.de/s-anzeige/audi-a1-1-2-tfsi-86-ps-steuerkette-reifen-bremsen-erneuert/3602864568-216-2748"
+  },
+  "kleinanzeigen:3602999776": {
+   "status": "reject:no AE86 keyword",
+   "title": "Ausziehbarer Esstisch, 86x75cm, erweiterbar auf 126cm",
+   "ts": 1797677901,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ausziehbarer-esstisch-86x75cm-erweiterbar-auf-126cm/3602999776-86-598"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -9467,6 +9473,12 @@
    "ts": 1797671065,
    "url": "https://www.olx.pl/d/oferta/asa-bbs-18-5x114-3-ford-toyota-mazda-honda-kia-hyundai-nissan-CID5-ID1dMMjn.html"
   },
+  "olx.pl:1119861118": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Stopnica górna Kompletna stelaż stopień Lewy Ford f-max Euro 6",
+   "ts": 1797677944,
+   "url": "https://www.olx.pl/d/oferta/stopnica-gorna-kompletna-stelaz-stopien-lewy-ford-f-max-euro-6-CID5-ID1dMP26.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -10096,6 +10108,12 @@
    "title": "Alfa Romeo Tonale Tonale Tributo Italiano  + Pakiet Techno",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/alfa-romeo-tonale-tonale-tributo-italiano-pakiet-techno-CID5-ID13DQQe.html"
+  },
+  "olx.pl:970521936": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Premium Toyota AE86 Sprinter",
+   "ts": 1797677944,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-toyota-ae86-sprinter-CID88-ID13Gd5C.html"
   },
   "olx.pl:974774734": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10786,6 +10804,12 @@
    "title": "Tranca para porta",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/tranca-para-porta-IDINbsT.html"
+  },
+  "olx.pt:661928698": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mesa apoio maciça",
+   "ts": 1797677965,
+   "url": "https://www.olx.pt/d/anuncio/mesa-apoio-macia-IDINnTk.html"
   },
   "olx.pt:662004116": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13384,6 +13408,12 @@
    "title": "RADIO GPS TOYOTA COROLLA  E12 ORIGINAL ANO 2002",
    "ts": 1797444069,
    "url": "https://www.olx.pt/d/anuncio/radio-gps-toyota-corolla-e12-original-ano-2002-IDJKVk0.html"
+  },
+  "olx.pt:676143002": {
+   "status": "reject:no AE86 keyword",
+   "title": "SMART Passion Elétrico",
+   "ts": 1797677965,
+   "url": "https://www.olx.pt/d/anuncio/smart-passion-eltrico-IDJL1Gi.html"
   },
   "olx.pt:676143093": {
    "status": "reject:price over 12000 EUR",
@@ -16756,6 +16786,12 @@
    "title": "Übergangsjacke Gr. 86",
    "ts": 1797206419,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacke-gr-86-2056267622/"
+  },
+  "willhaben.at:2070432188": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Shirt C&A Gr 86",
+   "ts": 1797677998,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/shirt-c-a-gr-86-2070432188/"
   },
   "willhaben.at:2074310508": {
    "status": "reject:price under 500 EUR (parts)",
