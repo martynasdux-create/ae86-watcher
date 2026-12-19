@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 141,
+   "empty": 142,
    "fails": 0
   },
   "bazos.cz": {
@@ -2248,6 +2248,12 @@
    "title": "Hot Wheels 1:64 - Modelbil (20)",
    "ts": 1797603744,
    "url": "https://www.dba.dk/recommerce/forsale/item/27735254"
+  },
+  "dba.dk:27751929": {
+   "status": "reject:parts listing",
+   "title": "5x114,3 17\" ET45 Ford Mustang GT vinterhjul, vinterdæk, vinterfælge, fælge",
+   "ts": 1797674532,
+   "url": "https://www.dba.dk/recommerce/forsale/item/27751929"
   },
   "dba.dk:3124571": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8627,6 +8633,12 @@
    "ts": 1797300756,
    "url": "https://www.olx.pl/d/oferta/sentino-krol-bluza-z-kapturem-koncertowa-merch-nowa-unisex-xl-CID87-ID1cNbLJ.html"
   },
+  "olx.pl:1105273171": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "5x114.3 17 Alufelgi + czujniki Renault Talisman Megane IV GT Nissan Qashqai",
+   "ts": 1797674490,
+   "url": "https://www.olx.pl/d/oferta/5x114-3-17-alufelgi-czujniki-renault-talisman-megane-iv-gt-nissan-qashqai-CID5-ID1cNC2D.html"
+  },
   "olx.pl:1105460454": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Toyota AE86 Sprinter Truneo",
@@ -9461,6 +9473,12 @@
    "ts": 1797636243,
    "url": "https://www.olx.pl/d/oferta/tlumik-custom-toyota-celica-supra-2jz-1jz-corolla-mr2-gt86-ae86-CID5-IDxULVq.html"
   },
+  "olx.pl:516073145": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mapy 2025/2026 Toyota Touch & Go Touch 2 with Go Android CarPlay",
+   "ts": 1797674490,
+   "url": "https://www.olx.pl/d/oferta/mapy-2025-2026-toyota-touch-go-touch-2-with-go-android-carplay-CID5-IDyWocp.html"
+  },
   "olx.pl:534840882": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "LAMPA PRZEDNIA PRZÓD PRAWA FORD B-MAX 2012-",
@@ -9857,11 +9875,23 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/zestaw-falken-toyota-mazda-ford-honda-camaro-hot-wheels-drift-speed-CID88-IDV3OpP.html"
   },
+  "olx.pl:865273612": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aktualny moduł GPS Toyota Touch 2 with Go (2014–2019) Android CarPlay",
+   "ts": 1797674490,
+   "url": "https://www.olx.pl/d/oferta/aktualny-modul-gps-toyota-touch-2-with-go-20142019-android-carplay-CID5-IDVyBc0.html"
+  },
   "olx.pl:866926637": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "HOT WHEELS 4x jdm honda, nissan, toyota",
    "ts": 1797449557,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-4x-jdm-honda-nissan-toyota-CID88-IDVFxdH.html"
+  },
+  "olx.pl:870685818": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zaktualizowany moduł nawigacji GPS Toyota Touch & Go (od 2011 do 2014)",
+   "ts": 1797674490,
+   "url": "https://www.olx.pl/d/oferta/zaktualizowany-modul-nawigacji-gps-toyota-touch-go-od-2011-do-2014-CID5-IDVWj9E.html"
   },
   "olx.pl:876548597": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10228,6 +10258,12 @@
    "title": "Mundial 86",
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/mundial-86-IDBaZE6.html"
+  },
+  "olx.pt:550896616": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tronco para decoração",
+   "ts": 1797674513,
+   "url": "https://www.olx.pt/d/anuncio/tronco-para-decorao-IDBhwni.html"
   },
   "olx.pt:552636590": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11459,6 +11495,12 @@
    "ts": 1797500456,
    "url": "https://www.olx.pt/d/anuncio/elevador-vidros-trs-direito-audi-80-89-89q-8a-b3-IDJl8u4.html"
   },
+  "olx.pt:669972903": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Elevador vidros trás esquerdo AUDI 80 (89, 89Q, 8A, B3)",
+   "ts": 1797674513,
+   "url": "https://www.olx.pt/d/anuncio/elevador-vidros-trs-esquerdo-audi-80-89-89q-8a-b3-IDJl8yz.html"
+  },
   "olx.pt:669978185": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Motor vidro trás direito TOYOTA Corolla Sedan (_E15_)",
@@ -12538,6 +12580,12 @@
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Exclusive",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-exclusive-IDJEEtw.html"
+  },
+  "olx.pt:674631013": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1797674513,
+   "url": "https://www.olx.pt/d/anuncio/hot-wheels-toyota-ae86-sprinter-trueno-IDJEGln.html"
   },
   "olx.pt:674637057": {
    "status": "reject:price over 12000 EUR",
