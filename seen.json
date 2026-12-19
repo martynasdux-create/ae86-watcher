@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 152,
+   "empty": 153,
    "fails": 0
   },
   "bazos.cz": {
@@ -4239,6 +4239,18 @@
    "ts": 1797694188,
    "url": "https://www.kleinanzeigen.de/s-anzeige/kuechenspuelbecken-edelstahl-86-x-43-5-cm/3603353924-86-1060"
   },
+  "kleinanzeigen:3603465641": {
+   "status": "reject:model car / merchandise",
+   "title": "Forza JDM Drift Auto Lampe Toyota AE86 Lampe Deko Licht",
+   "ts": 1797702884,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/forza-jdm-drift-auto-lampe-toyota-ae86-lampe-deko-licht/3603465641-246-4503"
+  },
+  "kleinanzeigen:3603466501": {
+   "status": "reject:model car / merchandise",
+   "title": "Forza JDM Drift Auto Lampe Toyota AE86 Lampe Deko Licht",
+   "ts": 1797702884,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/forza-jdm-drift-auto-lampe-toyota-ae86-lampe-deko-licht/3603466501-82-4503"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -6722,6 +6734,12 @@
    "title": "Toyota Corolla coupe SR ,Rally look, 5 versnel. dubb. carbur",
    "ts": 1797690313,
    "url": "https://www.marktplaats.nl/v/auto-s/oldtimers/m2478659433-toyota-corolla-coupe-sr-rally-look-5-versnel-dubb-carbur"
+  },
+  "marktplaats:m2478731915": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Style // NAVI // ADAPTIVE CRUISE /",
+   "ts": 1797702899,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478731915-toyota-corolla-1-8-hybrid-style-navi-adaptive-cruise"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9584,6 +9602,18 @@
    "title": "Toyota Corolla 1.6 automat",
    "ts": 1797696124,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-1-6-automat-CID5-ID1dN6CQ.html"
+  },
+  "olx.pl:1119937149": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trueno AE86 Sprinter 1/24 Aoshima",
+   "ts": 1797702921,
+   "url": "https://www.olx.pl/d/oferta/trueno-ae86-sprinter-1-24-aoshima-CID4042-ID1dN8Op.html"
+  },
+  "olx.pl:1119942706": {
+   "status": "reject:no AE86 keyword",
+   "title": "ASA -BBS 20\" 5X114,3 Toyota Mazda ,Honda ,Kia ,Hyundai ,Nissan, Ford",
+   "ts": 1797702921,
+   "url": "https://www.olx.pl/d/oferta/asa-bbs-20-5x114-3-toyota-mazda-honda-kia-hyundai-nissan-ford-CID5-ID1dNag2.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
