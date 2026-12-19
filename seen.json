@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 154,
+   "empty": 155,
    "fails": 0
   },
   "bazos.cz": {
@@ -4251,6 +4251,12 @@
    "ts": 1797702884,
    "url": "https://www.kleinanzeigen.de/s-anzeige/forza-jdm-drift-auto-lampe-toyota-ae86-lampe-deko-licht/3603466501-82-4503"
   },
+  "kleinanzeigen:3603519966": {
+   "status": "reject:model car / merchandise",
+   "title": "Original CORGI Toyota Corolla G.T. Race Modellauto",
+   "ts": 1797707669,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/original-corgi-toyota-corolla-g-t-race-modellauto/3603519966-23-6428"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -6747,6 +6753,12 @@
    "ts": 1797702899,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478731915-toyota-corolla-1-8-hybrid-style-navi-adaptive-cruise"
   },
+  "marktplaats:m2478761496": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hotwheels toyota sprinter trueno",
+   "ts": 1797707687,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2478761496-hotwheels-toyota-sprinter-trueno"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -7965,6 +7977,12 @@
    "ts": 1797590260,
    "url": "https://www.olx.pl/d/oferta/gt-meski-zegarek-z-paskiem-CID87-ID19UwXA.html"
   },
+  "olx.pl:1062911698": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels premium diorama fast&furious tokyo drift monalisa ae86 350z",
+   "ts": 1797707712,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-diorama-fast-furious-tokyo-drift-monalisa-ae86-350z-CID88-ID19WRT4.html"
+  },
   "olx.pl:1063831338": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Premium Toyota AE86 Sprinter Trueno",
@@ -9146,6 +9164,12 @@
    "title": "Toyota AE86 sprinter trueno Hot Wheels Mainline",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-mainline-CID88-ID1dlkyZ.html"
+  },
+  "olx.pl:1113524481": {
+   "status": "reject:no AE86 keyword",
+   "title": "FLAMINIO - delikatny puchatek",
+   "ts": 1797707712,
+   "url": "https://www.olx.pl/d/oferta/flaminio-delikatny-puchatek-CID103-ID1dmeAh.html"
   },
   "olx.pl:1113670306": {
    "status": "reject:price over 12000 EUR",
