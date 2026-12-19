@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 161,
+   "empty": 162,
    "fails": 0
   },
   "bazos.cz": {
@@ -6770,6 +6770,12 @@
    "title": "TOYOTA COROLLA E21 VOORBUMPER ORIGINEEL",
    "ts": 1797712108,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2478762686-toyota-corolla-e21-voorbumper-origineel"
+  },
+  "marktplaats:m2478805937": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Knipperlicht rechts Corolla VII Compact (E100) 212-1665R",
+   "ts": 1797721124,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478805937-knipperlicht-rechts-corolla-vii-compact-e100-212-1665r"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14120,6 +14126,12 @@
    "title": "Balamale Laptop HP i7 15 ENVY - 15-ae166nz Bang & Olufsen",
    "ts": 1797186141,
    "url": "https://www.olx.ro/d/oferta/balamale-laptop-hp-i7-15-envy-15-ae166nz-bang-olufsen-IDjsRbD.html"
+  },
+  "olx.ro:290387633": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bare Thule WingBar Edge Octavia 3, Superb, Passat B8, Mondeo, Insignia",
+   "ts": 1797721152,
+   "url": "https://www.olx.ro/d/oferta/bare-thule-wingbar-edge-octavia-3-superb-passat-b8-mondeo-insignia-IDjEr5w.html"
   },
   "olx.ro:294665470": {
    "status": "reject:price under 500 EUR (parts)",
