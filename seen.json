@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 144,
+   "empty": 145,
    "fails": 0
   },
   "bazos.cz": {
@@ -6665,6 +6665,12 @@
    "ts": 1797606739,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/overige-auto-onderdelen/m2478342163-waterpomp-nieuw-toyota-corolla-e80-en-celica-a60-nos"
   },
+  "marktplaats:m2478576933": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla 1.3 Remvoering voor een kant FSB241 Nieuw",
+   "ts": 1797681632,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/remmen-en-aandrijving/m2478576933-toyota-corolla-1-3-remvoering-voor-een-kant-fsb241-nieuw"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -10408,6 +10414,12 @@
    "title": "11886\n\nA Guerra na História da Europa\nde Michael Howard",
    "ts": 1797421153,
    "url": "https://www.olx.pt/d/anuncio/11886a-guerra-na-histria-da-europade-michael-howard-IDGAKAS.html"
+  },
+  "olx.pt:632767013": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Calculadora Gráfica Texas Instruments TI-86",
+   "ts": 1797681681,
+   "url": "https://www.olx.pt/d/anuncio/calculadora-grfica-texas-instruments-ti-86-IDGP1Bz.html"
   },
   "olx.pt:633176508": {
    "status": "reject:price under 500 EUR (parts)",
