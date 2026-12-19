@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 158,
+   "empty": 159,
    "fails": 0
   },
   "bazos.cz": {
@@ -11451,6 +11451,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-de-criana-IDJfYRG.html"
   },
+  "olx.pt:668772335": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Airbag passageiro AUDI A3 (8V1, 8VK)",
+   "ts": 1797715787,
+   "url": "https://www.olx.pt/d/anuncio/airbag-passageiro-audi-a3-8v1-8vk-IDJg6ez.html"
+  },
   "olx.pt:668837923": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "PC Servidor / NAS 16GB RAM – Ideal TrueNAS, Plex, Home Assistant",
@@ -16736,6 +16742,12 @@
    "title": "Strumpfhosen 80/86/92",
    "ts": 1797335839,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/strumpfhosen-80-86-92-1662114069/"
+  },
+  "willhaben.at:1674311940": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "RETTER Werkzeugkasten 86-teilig aus Stahl mit 5 FÃ¤chern",
+   "ts": 1797715818,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/retter-werkzeugkasten-86-teilig-aus-stahl-mit-5-fa-chern-1674311940/"
   },
   "willhaben.at:1698556192": {
    "status": "reject:price under 500 EUR (parts)",
