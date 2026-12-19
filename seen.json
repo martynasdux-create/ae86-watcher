@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 151,
+   "empty": 152,
    "fails": 0
   },
   "bazos.cz": {
@@ -8307,6 +8307,18 @@
    "ts": 1797525242,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-hw-drift-jak-nowe-CID88-ID1bvFhh.html"
   },
+  "olx.pl:1086871451": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sprzedam  Rower GT",
+   "ts": 1797699684,
+   "url": "https://www.olx.pl/d/oferta/sprzedam-rower-gt-CID767-ID1byoUH.html"
+  },
+  "olx.pl:1086881929": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno HW Hatchbacks 2022 [17/250]",
+   "ts": 1797699684,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-hw-hatchbacks-2022-17-250-CID88-ID1byrDH.html"
+  },
   "olx.pl:1087171050": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kurtyna powietrzna Volteno Life Energy VO0443",
@@ -12873,6 +12885,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-ae86-peas-novas-originais-IDJFBZQ.html"
   },
+  "olx.pt:674852730": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Coluna de direção TOYOTA Corolla Liftback (_E10_)",
+   "ts": 1797699707,
+   "url": "https://www.olx.pt/d/anuncio/coluna-de-direo-toyota-corolla-liftback-e10-IDJFC1s.html"
+  },
   "olx.pt:674856135": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Módulo genérico TOYOTA Corolla Hatchback (_E12_)",
@@ -12938,6 +12956,12 @@
    "title": "Volante Nardi Original em Madeira",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/volante-nardi-original-em-madeira-IDJG4iz.html"
+  },
+  "olx.pt:674961837": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bateria G9280-47150 - TOYOTA COROLLA Hatchback E21/EA1/EH1",
+   "ts": 1797699707,
+   "url": "https://www.olx.pt/d/anuncio/bateria-g9280-47150-toyota-corolla-hatchback-e21-ea1-eh1-IDJG4pf.html"
   },
   "olx.pt:674961846": {
    "status": "reject:price under 500 EUR (parts)",
