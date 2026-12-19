@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 147,
+   "empty": 148,
    "fails": 0
   },
   "bazos.cz": {
@@ -6617,6 +6617,12 @@
    "ts": 1797534954,
    "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2478098583-vraagbaak-toyota-corolla-1200-serie-20-en-30-1971-1977"
   },
+  "marktplaats:m2478108300": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Business Plus |Carp",
+   "ts": 1797690313,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2478108300-toyota-corolla-touring-sports-1-8-hybrid-business-plus-carp"
+  },
   "marktplaats:m2478114319": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Mini GT 1/64 - Toyota AE86 Sprinter Trueno Street V2 Mgt533",
@@ -6694,6 +6700,12 @@
    "title": "Toyota Corolla 1.3 Remvoering voor een kant FSB241 Nieuw",
    "ts": 1797681632,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/remmen-en-aandrijving/m2478576933-toyota-corolla-1-3-remvoering-voor-een-kant-fsb241-nieuw"
+  },
+  "marktplaats:m2478659433": {
+   "status": "reject:year 1971 is outside 1983-1987",
+   "title": "Toyota Corolla coupe SR ,Rally look, 5 versnel. dubb. carbur",
+   "ts": 1797690313,
+   "url": "https://www.marktplaats.nl/v/auto-s/oldtimers/m2478659433-toyota-corolla-coupe-sr-rally-look-5-versnel-dubb-carbur"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7492,6 +7504,12 @@
    "title": "Rower gravel szosa GT GRADE",
    "ts": 1797616733,
    "url": "https://www.olx.pl/d/oferta/rower-gravel-szosa-gt-grade-CID767-ID16J4Vs.html"
+  },
+  "olx.pl:1016374282": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Termowentylator Volteno VO0800",
+   "ts": 1797690336,
+   "url": "https://www.olx.pl/d/oferta/termowentylator-volteno-vo0800-CID99-ID16MBnA.html"
   },
   "olx.pl:1018495248": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9515,6 +9533,12 @@
    "ts": 1797677944,
    "url": "https://www.olx.pl/d/oferta/stopnica-gorna-kompletna-stelaz-stopien-lewy-ford-f-max-euro-6-CID5-ID1dMP26.html"
   },
+  "olx.pl:1119912009": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Sprinter trueno hot wheels",
+   "ts": 1797690336,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-CID88-ID1dN2gW.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -11434,6 +11458,12 @@
    "title": "Farolim direito TOYOTA Corolla Hatchback (_E12_)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/farolim-direito-toyota-corolla-hatchback-e12-IDJjhIf.html"
+  },
+  "olx.pt:669615521": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Ae-86 sprinter trueno hot wheels",
+   "ts": 1797690360,
+   "url": "https://www.olx.pt/d/anuncio/toyota-ae-86-sprinter-trueno-hot-wheels-IDJjDAl.html"
   },
   "olx.pt:669615562": {
    "status": "reject:price under 500 EUR (parts)",
