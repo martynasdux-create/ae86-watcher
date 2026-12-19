@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 149,
+   "empty": 150,
    "fails": 0
   },
   "bazos.cz": {
@@ -4229,6 +4229,12 @@
    "ts": 1797687225,
    "url": "https://www.kleinanzeigen.de/s-anzeige/lg-t-con-board-neu-6871l-5532a-6870c-0748a-86uhd-120hz/3603187019-175-1379"
   },
+  "kleinanzeigen:3603353924": {
+   "status": "reject:no AE86 keyword",
+   "title": "Küchenspülbecken Edelstahl 86 x 43,5 cm",
+   "ts": 1797694188,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kuechenspuelbecken-edelstahl-86-x-43-5-cm/3603353924-86-1060"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -7246,6 +7252,12 @@
    "title": "Hot Wheels Mercedes, Ferrari, Audi, BMW лот колички 1:64 Treasure Hunt TH",
    "ts": 1797095196,
    "url": "https://www.olx.bg/d/ad/hot-wheels-mercedes-ferrari-audi-bmw-lot-kolichki-164-treasure-hunt-th-CID139-IDa5gNZ.html"
+  },
+  "olx.bg:149120331": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Термочаша с карабинер на вашата любима марка/модел автомобили",
+   "ts": 1797694240,
+   "url": "https://www.olx.bg/d/ad/termochasha-s-karabiner-na-vashata-lyubima-marka-model-avtomobili-CID262-IDa5H0D.html"
   },
   "olx.bg:149158424": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12910,6 +12922,12 @@
    "title": "Volante Nardi Original em Madeira",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/volante-nardi-original-em-madeira-IDJG4iz.html"
+  },
+  "olx.pt:674961846": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bateria G9280-47150 - TOYOTA COROLLA Hatchback E21/EA1/EH1",
+   "ts": 1797694246,
+   "url": "https://www.olx.pt/d/anuncio/bateria-g9280-47150-toyota-corolla-hatchback-e21-ea1-eh1-IDJG4po.html"
   },
   "olx.pt:674970366": {
    "status": "reject:price under 500 EUR (parts)",
