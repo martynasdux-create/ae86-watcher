@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 162,
+   "empty": 163,
    "fails": 0
   },
   "bazos.cz": {
@@ -16293,6 +16293,12 @@
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winteroverall-1180935338/"
   },
+  "willhaben.at:1182300341": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Jagpouts hellblauen Schnürlsamthose Dehnbund Rippbündchen Beinenden 2Taschen vorne und rückwärts Gr.86",
+   "ts": 1797722858,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-jagpouts-hellblauen-schnuerlsamthose-dehnbund-rippbuendchen-beinenden-2taschen-vorne-und-rueckwaerts-gr-86-1182300341/"
+  },
   "willhaben.at:1198528092": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "K&N Konischer Sportluftfilter (Pilzluftfilter",
@@ -17108,6 +17114,12 @@
    "title": "Bodies C&A Gr86",
    "ts": 1797331157,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bodies-c-a-gr86-2021647696/"
+  },
+  "willhaben.at:2029383549": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder T-Shirt rot Aufdruck Mama Gr 86",
+   "ts": 1797722858,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-t-shirt-rot-aufdruck-mama-gr-86-2029383549/"
   },
   "willhaben.at:2040707775": {
    "status": "reject:price under 500 EUR (parts)",
