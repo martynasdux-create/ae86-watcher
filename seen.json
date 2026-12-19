@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 156,
+   "empty": 157,
    "fails": 0
   },
   "bazos.cz": {
@@ -6765,6 +6765,12 @@
    "ts": 1797707687,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2478761496-hotwheels-toyota-sprinter-trueno"
   },
+  "marktplaats:m2478762686": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TOYOTA COROLLA E21 VOORBUMPER ORIGINEEL",
+   "ts": 1797712108,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2478762686-toyota-corolla-e21-voorbumper-origineel"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -9368,6 +9374,12 @@
    "title": "Inferno, Winyl. Nowy Produkt",
    "ts": 1797372222,
    "url": "https://www.olx.pl/d/oferta/inferno-winyl-nowy-produkt-CID751-ID1dzOmt.html"
+  },
+  "olx.pl:1116845621": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla Toyota Corolla Benzyna Gaz",
+   "ts": 1797712129,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-toyota-corolla-benzyna-gaz-CID5-ID1dAaz3.html"
   },
   "olx.pl:1116892024": {
    "status": "reject:parts listing",
