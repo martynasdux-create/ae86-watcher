@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 153,
+   "empty": 154,
    "fails": 0
   },
   "bazos.cz": {
@@ -4718,6 +4718,12 @@
    "title": "Toyota Celica 1.8 16V Vvti 2001 Zwart",
    "ts": 1796901068,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2459913276-toyota-celica-1-8-16v-vvti-2001-zwart"
+  },
+  "marktplaats:m2460357039": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trueno sleutelhanger",
+   "ts": 1797704936,
+   "url": "https://www.marktplaats.nl/v/verzamelen/sleutelhangers/m2460357039-trueno-sleutelhanger"
   },
   "marktplaats:m2460362610": {
    "status": "reject:model car / merchandise",
