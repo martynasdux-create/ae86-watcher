@@ -160,7 +160,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 137,
+   "empty": 138,
    "fails": 0
   },
   "bazos.cz": {
@@ -4360,6 +4360,12 @@
    "title": "Siemens inbouw vaatwasser SX63HX60AE",
    "ts": 1796894088,
    "url": "https://www.marktplaats.nl/v/witgoed-en-apparatuur/vaatwasmachines/m2327547929-siemens-inbouw-vaatwasser-sx63hx60ae"
+  },
+  "marktplaats:m2332894323": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Cockpit Toyota Corolla",
+   "ts": 1797660242,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/dashboard-en-schakelaars/m2332894323-cockpit-toyota-corolla"
   },
   "marktplaats:m2396096536": {
    "status": "reject:no AE86 keyword",
@@ -16024,6 +16030,12 @@
    "title": "Pyjama",
    "ts": 1797230686,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pyjama-1407731245/"
+  },
+  "willhaben.at:1408474019": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Schigewand Junge",
+   "ts": 1797660311,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/schigewand-junge-1408474019/"
   },
   "willhaben.at:1409066737": {
    "status": "reject:price under 500 EUR (parts)",
