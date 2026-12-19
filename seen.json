@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 160,
+   "empty": 161,
    "fails": 0
   },
   "bazos.cz": {
@@ -11583,6 +11583,12 @@
    "ts": 1797116619,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-plus-IDJirYS.html"
   },
+  "olx.pt:669384114": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "\"México -86\" (Sobre a caminhada de Portugal)",
+   "ts": 1797719374,
+   "url": "https://www.olx.pt/d/anuncio/mxico-86-sobre-a-caminhada-de-portugal-IDJiFnY.html"
+  },
   "olx.pt:669478783": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
@@ -13130,6 +13136,12 @@
    "title": "Farolim Esquerdo - TOYOTA COROLLA Compact E9",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/farolim-esquerdo-toyota-corolla-compact-e9-IDJGoDF.html"
+  },
+  "olx.pt:675041879": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Módulo Porta Frente Esquerdo H1BT-14B533-AE - FORD FIESTA VII HJ/HF",
+   "ts": 1797719374,
+   "url": "https://www.olx.pt/d/anuncio/mdulo-porta-frente-esquerdo-h1bt-14b533-ae-ford-fiesta-vii-hj-hf-IDJGpef.html"
   },
   "olx.pt:675047018": {
    "status": "reject:price under 500 EUR (parts)",
