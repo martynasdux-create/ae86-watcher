@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 159,
+   "empty": 160,
    "fails": 0
   },
   "bazos.cz": {
@@ -7964,6 +7964,12 @@
    "title": "Toyota Corolla Levin GT-Apex AE86 RWB purple - skala 1:64 DieCast Team",
    "ts": 1797438615,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-levin-gt-apex-ae86-rwb-purple-skala-164-diecast-team-CID4042-ID19t7tv.html"
+  },
+  "olx.pl:1056662268": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "(NOWA) DJ Tuniziano - The Notorious B.I.G. – 15 Years After Death",
+   "ts": 1797717584,
+   "url": "https://www.olx.pl/d/oferta/nowa-dj-tuniziano-the-notorious-b-i-g-15-years-after-death-CID751-ID19wE7O.html"
   },
   "olx.pl:1059164596": {
    "status": "reject:price under 500 EUR (parts)",
