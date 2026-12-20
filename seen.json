@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 175,
+   "empty": 176,
    "fails": 0
   },
   "bazos.cz": {
@@ -4238,6 +4238,12 @@
    "title": "Ausziehbarer Esstisch, 86x75cm, erweiterbar auf 126cm",
    "ts": 1797677901,
    "url": "https://www.kleinanzeigen.de/s-anzeige/ausziehbarer-esstisch-86x75cm-erweiterbar-auf-126cm/3602999776-86-598"
+  },
+  "kleinanzeigen:3603080331": {
+   "status": "reject:no AE86 keyword",
+   "title": "Diverse Elektrogeräte für Küche",
+   "ts": 1797762725,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/diverse-elektrogeraete-fuer-kueche/3603080331-86-20847"
   },
   "kleinanzeigen:3603137689": {
    "status": "reject:no AE86 keyword",
@@ -10995,6 +11001,12 @@
    "ts": 1797251653,
    "url": "https://www.olx.pt/d/anuncio/anticoagulao-profilaxia-e-tratamento-do-tromboembolismo-IDIfIti.html"
   },
+  "olx.pt:654068881": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vestido cerimónia",
+   "ts": 1797762783,
+   "url": "https://www.olx.pt/d/anuncio/vestido-cerimnia-IDIgpc5.html"
+  },
   "olx.pt:654110505": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota - Hot Wheels - Matchbox - Majorette - Carros de Coleção 1/64",
@@ -13100,6 +13112,12 @@
    "title": "Pneus Bridgestone Turanza T005 - 225/45/18 - Como NOVOS",
    "ts": 1797539875,
    "url": "https://www.olx.pt/d/anuncio/pneus-bridgestone-turanza-t005-225-45-18-como-novos-IDJENFR.html"
+  },
+  "olx.pt:674663601": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotineta criança",
+   "ts": 1797762783,
+   "url": "https://www.olx.pt/d/anuncio/trotineta-criana-IDJEOOZ.html"
   },
   "olx.pt:674666369": {
    "status": "reject:price under 500 EUR (parts)",
@@ -15818,6 +15836,12 @@
    "title": "Set 2 huse silicon cheie Toyota Prius RAV4 Camry Corolla GT86 Avalon Highlander Venza 4Runner Sequoia Subaru BRZ Foreste",
    "ts": 1797687274,
    "url": "https://www.olx.ro/d/oferta/set-2-huse-silicon-cheie-toyota-prius-rav4-camry-corolla-gt86-avalon-highlander-venza-4runner-sequoia-subaru-brz-forester-wrx-sti-xv-crosstrek-IDlbMqU.html"
+  },
+  "olx.ro:313130972": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vand set jurnalul National 1-114",
+   "ts": 1797762768,
+   "url": "https://www.olx.ro/d/oferta/vand-set-jurnalul-national-1-114-IDlbRFy.html"
   },
   "otomoto.pl:6E9fO8": {
    "status": "reject:no AE86 keyword",
