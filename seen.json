@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 167,
+   "empty": 168,
    "fails": 0
   },
   "bazos.cz": {
@@ -6561,6 +6561,12 @@
    "ts": 1797472024,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2477841280-toyota-corolla-touring-sports-hybrid-140-team-d-dealeronderh"
   },
+  "marktplaats:m2477844364": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ruitenwisser Module van een Toyota Corolla",
+   "ts": 1797737531,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/elektronica-en-kabels/m2477844364-ruitenwisser-module-van-een-toyota-corolla"
+  },
   "marktplaats:m2477848728": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Dynamic | NL dealer",
@@ -6782,6 +6788,42 @@
    "title": "AE86 Pro Max+ GPS Drone 3-Assige Gimbal & Scherm – Nieuw",
    "ts": 1797733861,
    "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/drones/m2478818523-ae86-pro-max-gps-drone-3-assige-gimbal-scherm-nieuw"
+  },
+  "marktplaats:m2478821230": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Wagon (E21) achterlicht Links binnen Originee",
+   "ts": 1797737531,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478821230-toyota-corolla-wagon-e21-achterlicht-links-binnen-originee"
+  },
+  "marktplaats:m2478821237": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Sedan (E21) achterlicht Links buiten Originee",
+   "ts": 1797737531,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478821237-toyota-corolla-sedan-e21-achterlicht-links-buiten-originee"
+  },
+  "marktplaats:m2478821240": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Sedan (E21) achterlicht Links binnen Originee",
+   "ts": 1797737531,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478821240-toyota-corolla-sedan-e21-achterlicht-links-binnen-originee"
+  },
+  "marktplaats:m2478821529": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla sedan (5/19-) Koplamp L (bi-LED) Origineel! 8",
+   "ts": 1797737529,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478821529-toyota-corolla-sedan-5-19-koplamp-l-bi-led-origineel-8"
+  },
+  "marktplaats:m2478821532": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla sedan (5/19-) Koplamp R (bi-LED) Origineel! 8",
+   "ts": 1797737531,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478821532-toyota-corolla-sedan-5-19-koplamp-r-bi-led-origineel-8"
+  },
+  "marktplaats:m2478822380": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Lancia Ypsilon (-10/00) achterlicht Rechts OES! 46408285",
+   "ts": 1797737526,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478822380-lancia-ypsilon-10-00-achterlicht-rechts-oes-46408285"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13382,6 +13424,12 @@
    "title": "Painel trás direito TOYOTA Corolla Hatchback (_E21_)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/painel-trs-direito-toyota-corolla-hatchback-e21-IDJIZtT.html"
+  },
+  "olx.pt:675682870": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Michelin Primacy 4 - 205/55/16 - Como NOVOS",
+   "ts": 1797737578,
+   "url": "https://www.olx.pt/d/anuncio/pneus-michelin-primacy-4-205-55-16-como-novos-IDJJ5YO.html"
   },
   "olx.pt:675749842": {
    "status": "reject:price under 500 EUR (parts)",
