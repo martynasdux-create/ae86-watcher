@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 168,
+   "empty": 169,
    "fails": 0
   },
   "bazos.cz": {
@@ -6789,6 +6789,12 @@
    "ts": 1797733861,
    "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/drones/m2478818523-ae86-pro-max-gps-drone-3-assige-gimbal-scherm-nieuw"
   },
+  "marktplaats:m2478820966": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Wagon derde remlicht Origineel! 8157013140",
+   "ts": 1797741084,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478820966-toyota-corolla-wagon-derde-remlicht-origineel-8157013140"
+  },
   "marktplaats:m2478821230": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Corolla Wagon (E21) achterlicht Links binnen Originee",
@@ -6806,6 +6812,12 @@
    "title": "Toyota Corolla Sedan (E21) achterlicht Links binnen Originee",
    "ts": 1797737531,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478821240-toyota-corolla-sedan-e21-achterlicht-links-binnen-originee"
+  },
+  "marktplaats:m2478821246": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Sedan (E21) achterlicht Rechts binnen (LED) O",
+   "ts": 1797741084,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478821246-toyota-corolla-sedan-e21-achterlicht-rechts-binnen-led-o"
   },
   "marktplaats:m2478821529": {
    "status": "reject:no AE86 keyword",
