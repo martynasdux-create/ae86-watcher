@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 189,
+   "empty": 190,
    "fails": 0
   },
   "bazos.cz": {
@@ -14517,6 +14517,12 @@
    "ts": 1797770473,
    "url": "https://www.olx.pt/d/anuncio/hp-proliant-microserver-gen8-xeon-e3-1265l-v2-16gb-ecc-ilo-advanced-IDJLGoE.html"
   },
+  "olx.pt:676302950": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete Oxelo",
+   "ts": 1797806154,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-oxelo-IDJLHi6.html"
+  },
   "olx.pt:676303129": {
    "status": "reject:price over 12000 EUR",
    "title": "Citroën C5 Aircross 1.5 BlueHDi C-Series EAT8",
@@ -17462,6 +17468,12 @@
    "title": "Regenhose / Matschhose mit Auto-Motiv & Reflektoren, Gr. 86, Blau - C&A",
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/regenhose-matschhose-mit-auto-motiv-reflektoren-gr-86-blau-c-a-1713933279/"
+  },
+  "willhaben.at:1716372860": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Fast & Furious Tokyo Drift - Han's Garage Diorama 1:64 LED + 6 Autos",
+   "ts": 1797806183,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/fast-furious-tokyo-drift-hans-garage-diorama-1-64-led-6-autos-1716372860/"
   },
   "willhaben.at:1717969610": {
    "status": "reject:price under 500 EUR (parts)",
