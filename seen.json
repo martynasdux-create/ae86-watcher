@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 164,
+   "empty": 165,
    "fails": 0
   },
   "bazos.cz": {
@@ -13101,6 +13101,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-ae86-peas-novas-originais-IDJGa5z.html"
   },
+  "olx.pt:674993245": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Módulo Porta Frente Esquerdo H1BT-14B531-AE - FORD FIESTA VII HJ/HF",
+   "ts": 1797726799,
+   "url": "https://www.olx.pt/d/anuncio/mdulo-porta-frente-esquerdo-h1bt-14b531-ae-ford-fiesta-vii-hj-hf-IDJGczP.html"
+  },
   "olx.pt:674995411": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Display / Ecrã de Informações 8V0857273M - AUDI A3 8V",
@@ -13988,6 +13994,12 @@
    "title": "Peugeot e-208 50 kWh Allure",
    "ts": 1797665124,
    "url": "https://www.olx.pt/d/anuncio/peugeot-e-208-50-kwh-allure-IDJLCO0.html"
+  },
+  "olx.pt:676288477": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot E-5008 73 kWh Allure",
+   "ts": 1797726799,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-e-5008-73-kwh-allure-IDJLDvF.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
