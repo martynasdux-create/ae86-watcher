@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 166,
+   "empty": 167,
    "fails": 0
   },
   "bazos.cz": {
@@ -194,7 +194,7 @@
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "marktplaats": {
    "alerted": false,
@@ -6777,6 +6777,12 @@
    "ts": 1797721124,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478805937-knipperlicht-rechts-corolla-vii-compact-e100-212-1665r"
   },
+  "marktplaats:m2478818523": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "AE86 Pro Max+ GPS Drone 3-Assige Gimbal & Scherm – Nieuw",
+   "ts": 1797733861,
+   "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/drones/m2478818523-ae86-pro-max-gps-drone-3-assige-gimbal-scherm-nieuw"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -13161,11 +13167,23 @@
    "ts": 1797558512,
    "url": "https://www.olx.pt/d/anuncio/mdulo-eletrnico-8k0959663-audi-a1-8x-IDJGqz8.html"
   },
+  "olx.pt:675047721": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Display / Ecrã de Informações 8V0857273M - AUDI A3 8V",
+   "ts": 1797733907,
+   "url": "https://www.olx.pt/d/anuncio/display-ecr-de-informaes-8v0857273m-audi-a3-8v-IDJGqKt.html"
+  },
   "olx.pt:675070501": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Comfort Plus",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-plus-IDJGvFT.html"
+  },
+  "olx.pt:675073578": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Display / Ecrã de Informações 8T0919603E - AUDI A4 B8 Avant 8K",
+   "ts": 1797733907,
+   "url": "https://www.olx.pt/d/anuncio/display-ecr-de-informaes-8t0919603e-audi-a4-b8-avant-8k-IDJGxtv.html"
   },
   "olx.pt:675086181": {
    "status": "reject:price under 500 EUR (parts)",
