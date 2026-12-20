@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 165,
+   "empty": 166,
    "fails": 0
   },
   "bazos.cz": {
@@ -194,7 +194,7 @@
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "marktplaats": {
    "alerted": false,
