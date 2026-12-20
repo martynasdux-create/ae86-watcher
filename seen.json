@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 177,
+   "empty": 178,
    "fails": 0
   },
   "bazos.cz": {
@@ -1814,6 +1814,12 @@
    "title": "Kolesa 1/24 fujimi",
    "ts": 1797489981,
    "url": "https://ostatne.bazos.sk/inzerat/198596657/kolesa-124-fujimi.php"
+  },
+  "bazos.sk:198687869": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vzduchový filter Japanparts FA-283S",
+   "ts": 1797767906,
+   "url": "https://auto.bazos.sk/inzerat/198687869/vzduchovy-filter-japanparts-fa-283s.php"
   },
   "blocket.se:20758036": {
    "status": "reject:price under 500 EUR (parts)",
