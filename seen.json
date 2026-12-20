@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 178,
+   "empty": 179,
    "fails": 0
   },
   "bazos.cz": {
@@ -4286,6 +4286,12 @@
    "title": "Original CORGI Toyota Corolla G.T. Race Modellauto",
    "ts": 1797707669,
    "url": "https://www.kleinanzeigen.de/s-anzeige/original-corgi-toyota-corolla-g-t-race-modellauto/3603519966-23-6428"
+  },
+  "kleinanzeigen:3604075485": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno 1:64",
+   "ts": 1797770418,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-1-64/3604075485-23-1287"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -14283,6 +14289,12 @@
    "ts": 1797726799,
    "url": "https://www.olx.pt/d/anuncio/peugeot-e-5008-73-kwh-allure-IDJLDvF.html"
   },
+  "olx.pt:676299512": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "HP ProLiant MicroServer Gen8 — Xeon E3-1265L v2 | 16GB ECC | iLO Advanced",
+   "ts": 1797770473,
+   "url": "https://www.olx.pt/d/anuncio/hp-proliant-microserver-gen8-xeon-e3-1265l-v2-16gb-ecc-ilo-advanced-IDJLGoE.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -17234,6 +17246,12 @@
    "title": "Winterjacke",
    "ts": 1797583476,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-1781018746/"
+  },
+  "willhaben.at:1796742319": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "12 teiliges Sweathirt / Langarmshirt Set 89/ 92 zusammen bei ABHOLUNG für",
+   "ts": 1797770499,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/12-teiliges-sweathirt-langarmshirt-set-89-92-zusammen-bei-abholung-fuer-1796742319/"
   },
   "willhaben.at:1796946187": {
    "status": "reject:price under 500 EUR (parts)",
