@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 179,
+   "empty": 180,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,8 +189,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 7,
-   "retry_at": 1797773708.8359997
+   "fails": 8,
+   "retry_at": 1797860829.311579
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -1436,6 +1436,12 @@
    "title": "Cache-bagages enrouleur Mercedes-Benz GLE W167 A16 [OV-1677]",
    "ts": 1797751686,
    "url": "https://www.2dehands.be/v/auto-onderdelen/interieur-en-bekleding/m2478834604-cache-bagages-enrouleur-mercedes-benz-gle-w167-a16-ov-1677"
+  },
+  "2dehands:m2478997829": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Thuiskomer SUZUKI Vitara S-Cross TOYOTA Yaris Cr CHR Corolla",
+   "ts": 1797774379,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/banden-en-velgen/m2478997829-thuiskomer-suzuki-vitara-s-cross-toyota-yaris-cr-chr-corolla"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -16653,6 +16659,12 @@
    "ts": 1797152402,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ae86-wheels-1200919312/"
   },
+  "willhaben.at:1201596588": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Shirt",
+   "ts": 1797774441,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/shirt-1201596588/"
+  },
   "willhaben.at:1205697941": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Shirt C&A Größe 86",
@@ -16982,6 +16994,12 @@
    "title": "Mini GT Kaido House Toyota AE86",
    "ts": 1797525297,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mini-gt-kaido-house-toyota-ae86-1502111571/"
+  },
+  "willhaben.at:1507463092": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "11 Stk. Langarmshirts",
+   "ts": 1797774441,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/11-stk-langarmshirts-1507463092/"
   },
   "willhaben.at:1516877597": {
    "status": "reject:no AE86 keyword",
