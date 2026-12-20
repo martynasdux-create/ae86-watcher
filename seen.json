@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 184,
+   "empty": 185,
    "fails": 0
   },
   "bazos.cz": {
@@ -3518,6 +3518,12 @@
    "title": "Prospekt Toyota Corolla Coupe GT 16V",
    "ts": 1796984618,
    "url": "https://www.kleinanzeigen.de/s-anzeige/prospekt-toyota-corolla-coupe-gt-16v/3390120386-234-1522"
+  },
+  "kleinanzeigen:3390502087": {
+   "status": "reject:no AE86 keyword",
+   "title": "Ofen, Kaminofen, Holzofen, Kamin, Landhausstil, Sonderpreis",
+   "ts": 1797790144,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ofen-kaminofen-holzofen-kamin-landhausstil-sonderpreis/3390502087-87-2700"
   },
   "kleinanzeigen:3438588994": {
    "status": "reject:no AE86 keyword",
@@ -10077,6 +10083,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-falken-CID4042-IDJSNr1.html"
   },
+  "olx.pl:694720660": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Fossil FLYNN BQ2382",
+   "ts": 1797790181,
+   "url": "https://www.olx.pl/d/oferta/fossil-flynn-bq2382-CID87-IDL0YzV.html"
+  },
   "olx.pl:717854617": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "FORD TRANSIT  MK7 MODUŁ PODUSZEK POWIETRZNYCH 6C1T14B056AE",
@@ -14403,11 +14415,23 @@
    "ts": 1797770473,
    "url": "https://www.olx.pt/d/anuncio/hp-proliant-microserver-gen8-xeon-e3-1265l-v2-16gb-ecc-ilo-advanced-IDJLGoE.html"
   },
+  "olx.pt:676303129": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Citroën C5 Aircross 1.5 BlueHDi C-Series EAT8",
+   "ts": 1797790205,
+   "url": "https://www.olx.pt/d/anuncio/citron-c5-aircross-1-5-bluehdi-c-series-eat8-IDJLHkZ.html"
+  },
   "olx.pt:676303751": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trotinete de criança dos 10 aos 15 anos",
    "ts": 1797787667,
    "url": "https://www.olx.pt/d/anuncio/trotinete-de-criana-dos-10-aos-15-anos-IDJLHw1.html"
+  },
+  "olx.pt:676303981": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete para criança",
+   "ts": 1797790205,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-para-criana-IDJLHyJ.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
