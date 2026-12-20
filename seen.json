@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 181,
+   "empty": 182,
    "fails": 0
   },
   "bazos.cz": {
@@ -1442,6 +1442,18 @@
    "title": "Thuiskomer SUZUKI Vitara S-Cross TOYOTA Yaris Cr CHR Corolla",
    "ts": 1797774379,
    "url": "https://www.2dehands.be/v/auto-onderdelen/banden-en-velgen/m2478997829-thuiskomer-suzuki-vitara-s-cross-toyota-yaris-cr-chr-corolla"
+  },
+  "2dehands:m2479048472": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Veer achterzijde Toyota Corolla e11 Nieuw QH,",
+   "ts": 1797780635,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/ophanging-en-onderstel/m2479048472-veer-achterzijde-toyota-corolla-e11-nieuw-qh"
+  },
+  "2dehands:m2479049053": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Handremkabel Links Lancia Y 96-2003 Ypsilon Nieuw Triscan",
+   "ts": 1797780635,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/remmen-en-aandrijving/m2479049053-handremkabel-links-lancia-y-96-2003-ypsilon-nieuw-triscan"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -12302,6 +12314,12 @@
    "title": "Conjunto jantes 16 Honda Civic VIII 6.5J ET55 5x114.3 SMG665A",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/conjunto-jantes-16-honda-civic-viii-6-5j-et55-5x114-3-smg665a-IDJpASG.html"
+  },
+  "olx.pt:671062478": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tratinete de crianca",
+   "ts": 1797780665,
+   "url": "https://www.olx.pt/d/anuncio/tratinete-de-crianca-IDJpI0m.html"
   },
   "olx.pt:671122432": {
    "status": "reject:price under 500 EUR (parts)",
