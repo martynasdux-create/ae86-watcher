@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 187,
+   "empty": 188,
    "fails": 0
   },
   "bazos.cz": {
@@ -7857,6 +7857,12 @@
    "ts": 1797754344,
    "url": "https://www.olx.pl/d/oferta/tunika-dluga-szara-unicorno-CID87-ID17agAD.html"
   },
+  "olx.pl:1022050066": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sentino – Stiller Westen",
+   "ts": 1797799919,
+   "url": "https://www.olx.pl/d/oferta/sentino-stiller-westen-CID751-ID17apUu.html"
+  },
   "olx.pl:1023762999": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "NOWY ZDERZAK przedni - KAŻDY kolor i auto - wysyłka - Jakość SERWISOWA",
@@ -8648,6 +8654,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno HW Hatchbacks 2022 [17/250]",
    "ts": 1797699684,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-hw-hatchbacks-2022-17-250-CID88-ID1byrDH.html"
+  },
+  "olx.pl:1087124432": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Sprinter Trueno - Hot Wheels od Chillmode  ツ",
+   "ts": 1797799919,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-od-chillmode-CID88-ID1bzsJ2.html"
   },
   "olx.pl:1087171050": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9476,6 +9488,12 @@
    "title": "Toyota GR Corolla Toyota GR COROLLA CIRCUIT EDITION, 1.6 Turbo, 305 KM, 2023",
    "ts": 1797259843,
    "url": "https://www.olx.pl/d/oferta/toyota-gr-corolla-toyota-gr-corolla-circuit-edition-1-6-turbo-305-km-2023-CID5-ID1dmQvi.html"
+  },
+  "olx.pl:1113750157": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Męska szaro czarna koszula na długi rękaw w paski ozdobny kołnierzyk",
+   "ts": 1797799919,
+   "url": "https://www.olx.pl/d/oferta/meska-szaro-czarna-koszula-na-dlugi-rekaw-w-paski-ozdobny-kolnierzyk-CID87-ID1dnbid.html"
   },
   "olx.pl:1113817442": {
    "status": "reject:price over 12000 EUR",
@@ -13316,6 +13334,12 @@
    "title": "Farolim esquerdo TOYOTA Corolla Hatchback (_E12_)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/farolim-esquerdo-toyota-corolla-hatchback-e12-IDJEStu.html"
+  },
+  "olx.pt:674683670": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Caixa de velocidades manual AUDI 80 (89, 89Q, 8A, B3)",
+   "ts": 1797799940,
+   "url": "https://www.olx.pt/d/anuncio/caixa-de-velocidades-manual-audi-80-89-89q-8a-b3-IDJEU2G.html"
   },
   "olx.pt:674684381": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17528,6 +17552,12 @@
    "title": "Kinder Hose Schnürlsamthose hellblau Gummizug bei Bund und Beinende warm gefüttert 2Taschen vorne und rückwärts Gr.86",
    "ts": 1797344475,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-hose-schnuerlsamthose-hellblau-gummizug-bei-bund-und-beinende-warm-gefuettert-2taschen-vorne-und-rueckwaerts-gr-86-1840995474/"
+  },
+  "willhaben.at:1843478650": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Petit Bateau Jacke",
+   "ts": 1797799971,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/petit-bateau-jacke-1843478650/"
   },
   "willhaben.at:1851031107": {
    "status": "reject:price under 500 EUR (parts)",
