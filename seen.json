@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 188,
+   "empty": 189,
    "fails": 0
   },
   "bazos.cz": {
@@ -4335,6 +4335,24 @@
    "ts": 1797794117,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-2026-toyota-ae86-sprinter-trueno-198-250-ovp/3604517761-23-26155"
   },
+  "kleinanzeigen:3604667904": {
+   "status": "reject:model car / merchandise",
+   "title": "Toyota AE Sprinter Trueno",
+   "ts": 1797802656,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae-sprinter-trueno/3604667904-23-30164"
+  },
+  "kleinanzeigen:3604668472": {
+   "status": "reject:model car / merchandise",
+   "title": "Toyota AE86 Sprinter Trueno",
+   "ts": 1797802652,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-sprinter-trueno/3604668472-23-30164"
+  },
+  "kleinanzeigen:3604669109": {
+   "status": "reject:model car / merchandise",
+   "title": "Toyota AE86 Sprinter Trueno",
+   "ts": 1797802648,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-sprinter-trueno/3604669109-23-30164"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -7010,6 +7028,12 @@
    "title": "Toyota Touch 2 / Go / Go Plus– 2026 Europa Navigatie Update",
    "ts": 1797794134,
    "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2479145350-toyota-touch-2-go-go-plus-2026-europa-navigatie-update"
+  },
+  "marktplaats:m2479179413": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Siemens wasmachine inbouw",
+   "ts": 1797802672,
+   "url": "https://www.marktplaats.nl/v/witgoed-en-apparatuur/vaatwasmachines/m2479179413-siemens-wasmachine-inbouw"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10041,6 +10065,12 @@
    "ts": 1797796792,
    "url": "https://www.olx.pl/d/oferta/kia-sorento-kia-sorento-polski-salon-2-0-crdi-diesel-185-km-najbogatsza-wersj-CID5-ID1dO0jB.html"
   },
+  "olx.pl:1120157995": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sprzedam rower górski",
+   "ts": 1797802695,
+   "url": "https://www.olx.pl/d/oferta/sprzedam-rower-gorski-CID767-ID1dO4gr.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -10508,6 +10538,12 @@
    "title": "Adriano Celentano un po’ artista un po’ no winyl",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/adriano-celentano-un-po-artista-un-po-no-winyl-CID751-IDYihMH.html"
+  },
+  "olx.pl:895460264": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Samochody 3 szt, Bentley, Toyota, Bolid",
+   "ts": 1797802695,
+   "url": "https://www.olx.pl/d/oferta/samochody-3-szt-bentley-toyota-bolid-CID88-IDYBg7u.html"
   },
   "olx.pl:896435214": {
    "status": "reject:generic Corolla without a 1983-1987 year",
@@ -11343,6 +11379,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/bicicleta-e-trotinete-IDII9uU.html"
   },
+  "olx.pt:660811943": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Anilhas de angulo E36/E46",
+   "ts": 1797802717,
+   "url": "https://www.olx.pt/d/anuncio/anilhas-de-angulo-e36-e46-IDIIHn9.html"
+  },
   "olx.pt:661008648": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "1:64 Matchbox Majorette, recentes e antigos",
@@ -11426,6 +11468,12 @@
    "title": "Trotinete com travão e descanso. Travassós-Fafe",
    "ts": 1797136990,
    "url": "https://www.olx.pt/d/anuncio/trotinete-com-travo-e-descanso-travasss-fafe-IDIPKLI.html"
+  },
+  "olx.pt:662627465": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete de adolescente",
+   "ts": 1797802717,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-de-adolescente-IDIQjFL.html"
   },
   "olx.pt:662639855": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11960,6 +12008,12 @@
    "title": "Carro Para Peças Toyota Corolla 2002 - 2006",
    "ts": 1797344444,
    "url": "https://www.olx.pt/d/anuncio/carro-para-peas-toyota-corolla-2002-2006-IDJicEY.html"
+  },
+  "olx.pt:669280498": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aparador de wall",
+   "ts": 1797802717,
+   "url": "https://www.olx.pt/d/anuncio/aparador-de-wall-IDJieqK.html"
   },
   "olx.pt:669319430": {
    "status": "reject:price under 500 EUR (parts)",
