@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 170,
+   "empty": 171,
    "fails": 0
   },
   "bazos.cz": {
@@ -6800,6 +6800,12 @@
    "title": "Toyota Corolla Wagon derde remlicht Origineel! 8157013140",
    "ts": 1797741084,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478820966-toyota-corolla-wagon-derde-remlicht-origineel-8157013140"
+  },
+  "marktplaats:m2478821229": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Hatchback (E21) achterlicht Rechts binnen Ori",
+   "ts": 1797746540,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2478821229-toyota-corolla-hatchback-e21-achterlicht-rechts-binnen-ori"
   },
   "marktplaats:m2478821230": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16922,6 +16928,12 @@
    "title": "Regenhose / Matschhose mit Auto-Motiv & Reflektoren, Gr. 86, Blau - C&A",
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/regenhose-matschhose-mit-auto-motiv-reflektoren-gr-86-blau-c-a-1713933279/"
+  },
+  "willhaben.at:1717969610": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "3 Shirts T-Shirts Gr. 98",
+   "ts": 1797746612,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/3-shirts-t-shirts-gr-98-1717969610/"
   },
   "willhaben.at:1729407159": {
    "status": "reject:price under 500 EUR (parts)",
