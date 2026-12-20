@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 185,
+   "empty": 186,
    "fails": 0
   },
   "bazos.cz": {
@@ -4329,6 +4329,12 @@
    "ts": 1797770418,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-1-64/3604075485-23-1287"
   },
+  "kleinanzeigen:3604517761": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels 2026 Toyota AE86 Sprinter Trueno 198/250 OVP",
+   "ts": 1797794117,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-2026-toyota-ae86-sprinter-trueno-198-250-ovp/3604517761-23-26155"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -6998,6 +7004,12 @@
    "title": "TOYOTA COROLLA CROSS FULL LED KOPLAMP ALLES LEVERBAAR !!!",
    "ts": 1797777732,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2479030401-toyota-corolla-cross-full-led-koplamp-alles-leverbaar"
+  },
+  "marktplaats:m2479145350": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Touch 2 / Go / Go Plus– 2026 Europa Navigatie Update",
+   "ts": 1797794134,
+   "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2479145350-toyota-touch-2-go-go-plus-2026-europa-navigatie-update"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10988,6 +11000,12 @@
    "title": "COMICS TEBEOS ANTIGOS - GUERR. DEL ANTIFAZ, CAP. TRUENO, EL PUMA...",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/comics-tebeos-antigos-guerr-del-antifaz-cap-trueno-el-puma-IDHxCMU.html"
+  },
+  "olx.pt:643403590": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Barras tejadilho Thule para diversas marcas / modelos",
+   "ts": 1797794174,
+   "url": "https://www.olx.pt/d/anuncio/barras-tejadilho-thule-para-diversas-marcas-modelos-IDHxEFg.html"
   },
   "olx.pt:645079756": {
    "status": "reject:price under 500 EUR (parts)",
