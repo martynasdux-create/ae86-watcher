@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 173,
+   "empty": 174,
    "fails": 0
   },
   "bazos.cz": {
@@ -4509,6 +4509,12 @@
    "ts": 1796894044,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/elektronica-en-kabels/m2405937530-abs-pomp-van-een-ford-fiesta"
   },
+  "marktplaats:m2408046779": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Thuiskomer Reservewiel  Suzuki Vitara S-Cross Toy Corolla 16",
+   "ts": 1797757523,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/banden-en-velgen/m2408046779-thuiskomer-reservewiel-suzuki-vitara-s-cross-toy-corolla-16"
+  },
   "marktplaats:m2409134031": {
    "status": "reject:no AE86 keyword",
    "title": "Siemens inbouw vaatwasser SX63HX60AE",
@@ -8013,6 +8019,12 @@
    "ts": 1797616733,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae-86-corolla-CID88-ID197Tn2.html"
   },
+  "olx.pl:1051266501": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Japan Historics - Toyota AE86 Sprinter Trueno",
+   "ts": 1797757548,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-japan-historics-toyota-ae86-sprinter-trueno-CID88-ID1990rj.html"
+  },
   "olx.pl:1051890143": {
    "status": "reject:generic Corolla without a 1983-1987 year",
    "title": "FELGI R20 5x114,3 DO Tesla Model 3 Performance Long Standard Mid Range",
@@ -9806,6 +9818,30 @@
    "title": "Hot Wheels autko \"Resorak\" TOYOTA AE86 SPRINTER TRUENO edycja 2021r.",
    "ts": 1797710257,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-autko-resorak-toyota-ae86-sprinter-trueno-edycja-2021r-CID88-ID1dNhnc.html"
+  },
+  "olx.pl:1120022226": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla PREMIUM+DESIGN+COMFORT+TECH+NAVI 1,6 VVT-i 132 KM",
+   "ts": 1797757548,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-premium-design-comfort-tech-navi-1-6-vvt-i-132-km-CID5-ID1dNuVC.html"
+  },
+  "olx.pl:1120024647": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Audi A3 A4 A5 TT Podnośnik Mechanizm Opuszczania Podnoszenia Szyby Szyby Naprawa Profesjonalna Regeneracja",
+   "ts": 1797757548,
+   "url": "https://www.olx.pl/d/oferta/audi-a3-a4-a5-tt-podnosnik-mechanizm-opuszczania-podnoszenia-szyby-szyby-naprawa-profesjonalna-regeneracja-CID5-ID1dNwzF.html"
+  },
+  "olx.pl:1120024813": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "BMW Z3 Z4 3GT 5GT E46 G14 G15 G16 Podnośnik Mechanizm Opuszczania Podnoszenia Szyby Szyby Naprawa Profesjonalna Regenera",
+   "ts": 1797757548,
+   "url": "https://www.olx.pl/d/oferta/bmw-z3-z4-3gt-5gt-e46-g14-g15-g16-podnosnik-mechanizm-opuszczania-podnoszenia-szyby-szyby-naprawa-profesjonalna-regeneracja-CID5-ID1dNwCl.html"
+  },
+  "olx.pl:1120025039": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Citroen C3 Pluriel C4 C5 DS3 DS4 DS5 Berlingo Jumpy Xsara Podnośnik Mechanizm Opuszczania Podnoszenia Szyby Szyby Napraw",
+   "ts": 1797757548,
+   "url": "https://www.olx.pl/d/oferta/citroen-c3-pluriel-c4-c5-ds3-ds4-ds5-berlingo-jumpy-xsara-podnosnik-mechanizm-opuszczania-podnoszenia-szyby-szyby-naprawa-profesjonalna-regeneracja-CID5-ID1dNwFZ.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16635,6 +16671,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/elm327-v2-1-obdii-auto-bluetooth-diagnoseschnittstelle-interface-scanner-tool-fuer-windows-und-android-1346845911/"
   },
+  "willhaben.at:1348784149": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bodie Bodies kurzarm 8Stk C&A Größe 86",
+   "ts": 1797757600,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bodie-bodies-kurzarm-8stk-c-a-groesse-86-1348784149/"
+  },
   "willhaben.at:1352665549": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Baby Langarmshirt",
@@ -16982,6 +17024,12 @@
    "title": "Strumpfhosen 80/86/92",
    "ts": 1797335839,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/strumpfhosen-80-86-92-1662114069/"
+  },
+  "willhaben.at:1669177116": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Weihnachts/ X-Mas-Pullover Gr. 86",
+   "ts": 1797757600,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachts-x-mas-pullover-gr-86-1669177116/"
   },
   "willhaben.at:1674311940": {
    "status": "reject:price under 500 EUR (parts)",
