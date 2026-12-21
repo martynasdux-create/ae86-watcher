@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 191,
+   "empty": 192,
    "fails": 0
   },
   "bazos.cz": {
@@ -13646,6 +13646,12 @@
    "title": "Farolim Esquerdo - TOYOTA COROLLA Compact E9",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/farolim-esquerdo-toyota-corolla-compact-e9-IDJGoDF.html"
+  },
+  "olx.pt:675041816": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Motor Limpa Vidros Frente 3397022399 - FORD FIESTA VII HJ/HF",
+   "ts": 1797814918,
+   "url": "https://www.olx.pt/d/anuncio/motor-limpa-vidros-frente-3397022399-ford-fiesta-vii-hj-hf-IDJGpde.html"
   },
   "olx.pt:675041879": {
    "status": "reject:price under 500 EUR (parts)",
