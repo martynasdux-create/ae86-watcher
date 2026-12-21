@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 207,
+   "empty": 208,
    "fails": 0
   },
   "bazos.cz": {
@@ -4407,6 +4407,12 @@
    "ts": 1797871183,
    "url": "https://www.kleinanzeigen.de/s-anzeige/jada-toys-hollywood-rides-1986-toyota-trueno-ae86-aggretsuko/3605164008-23-3742"
   },
+  "kleinanzeigen:3605232010": {
+   "status": "reject:model car / merchandise",
+   "title": "3 Schallplatten mit 2 Hüllen, u.a. 86. Katholikentag 1980",
+   "ts": 1797874442,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/3-schallplatten-mit-2-huellen-u-a-86-katholikentag-1980/3605232010-78-8254"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -6921,6 +6927,12 @@
    "ts": 1797606739,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/overige-auto-onderdelen/m2478342163-waterpomp-nieuw-toyota-corolla-e80-en-celica-a60-nos"
   },
+  "marktplaats:m2478432571": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Nieuw blauw vest maat 86-92",
+   "ts": 1797874458,
+   "url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/babykleding-maat-86/m2478432571-nieuw-blauw-vest-maat-86-92"
+  },
   "marktplaats:m2478576933": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla 1.3 Remvoering voor een kant FSB241 Nieuw",
@@ -7172,6 +7184,18 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno Nieuw in Verpakking",
    "ts": 1797867739,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479422744-hot-wheels-toyota-ae86-sprinter-trueno-nieuw-in-verpakking"
+  },
+  "marktplaats:m2479455215": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Autokampioen dubbeltest Toyota Corolla 1967 en Corolla 2005",
+   "ts": 1797874458,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2479455215-autokampioen-dubbeltest-toyota-corolla-1967-en-corolla-2005"
+  },
+  "marktplaats:m2479455624": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno Anime Livery",
+   "ts": 1797874458,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479455624-hot-wheels-toyota-ae86-sprinter-trueno-anime-livery"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8102,6 +8126,12 @@
    "title": "Elite 64 Toyota Corolla Levin AE86 Custon",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/elite-64-toyota-corolla-levin-ae86-custon-CID88-ID17OGhT.html"
+  },
+  "olx.pl:1031902049": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "SILNICZEK Podnośnika szyby przód tył REGENER W-WA",
+   "ts": 1797874480,
+   "url": "https://www.olx.pl/d/oferta/silniczek-podnosnika-szyby-przod-tyl-regener-w-wa-CID5-ID17PKRr.html"
   },
   "olx.pl:1032719299": {
    "status": "reject:no AE86 keyword",
