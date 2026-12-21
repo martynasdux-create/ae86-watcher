@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 198,
+   "empty": 199,
    "fails": 0
   },
   "bazos.cz": {
@@ -4353,6 +4353,12 @@
    "ts": 1797802648,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-sprinter-trueno/3604669109-23-30164"
   },
+  "kleinanzeigen:3604780310": {
+   "status": "reject:no AE86 keyword",
+   "title": "Einbauspüle Edelstahl 86x43,5 cm inkl. Niederdruck-Wasserhahn",
+   "ts": 1797843125,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/einbauspuele-edelstahl-86x43-5-cm-inkl-niederdruck-wasserhahn/3604780310-86-1118"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -7053,6 +7059,12 @@
    "ts": 1797839692,
    "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479229106-zeus-led-lamp-bluetooth-luidspreker"
   },
+  "marktplaats:m2479243586": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno J-Imports",
+   "ts": 1797843142,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479243586-hot-wheels-toyota-ae86-sprinter-trueno-j-imports"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -8180,6 +8192,12 @@
    "title": "Elegancki Smartwatch Fitonyo Rose Gold",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/elegancki-smartwatch-fitonyo-rose-gold-CID99-ID190OIO.html"
+  },
+  "olx.pl:1049449578": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "1/18 Ivy Models Toyota Corolla Trueno GT_Apex AE 86 in Black  99 pcs.",
+   "ts": 1797843160,
+   "url": "https://www.olx.pl/d/oferta/1-18-ivy-models-toyota-corolla-trueno-gt-apex-ae-86-in-black-99-pcs-CID4042-ID191nM6.html"
   },
   "olx.pl:1051001000": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13947,6 +13965,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/painel-trs-direito-toyota-corolla-hatchback-e21-IDJIZtT.html"
   },
+  "olx.pt:675670046": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Módulo genérico TOYOTA Corolla Touring Sports (_E21_)",
+   "ts": 1797843179,
+   "url": "https://www.olx.pt/d/anuncio/mdulo-genrico-toyota-corolla-touring-sports-e21-IDJJ2DY.html"
+  },
   "olx.pt:675682870": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Pneus Michelin Primacy 4 - 205/55/16 - Como NOVOS",
@@ -14768,6 +14792,12 @@
    "title": "Sistem audio / boxe Laptop HP i7 15 ENVY - 15-ae166nz Bang & Olufsen",
    "ts": 1797580492,
    "url": "https://www.olx.ro/d/oferta/sistem-audio-boxe-laptop-hp-i7-15-envy-15-ae166nz-bang-olufsen-IDjkaoa.html"
+  },
+  "olx.ro:287201629": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Update hărți navigatie 2026 Toyota Corolla CH-R RAV4 Avensis Hilux",
+   "ts": 1797843166,
+   "url": "https://www.olx.ro/d/oferta/update-harti-navigatie-2026-toyota-corolla-ch-r-rav4-avensis-hilux-IDjr4gl.html"
   },
   "olx.ro:287628021": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17451,6 +17481,12 @@
    "ts": 1797421187,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/schiposter-50-hahnenkammrennen-1546994075/"
   },
+  "willhaben.at:1549437448": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pullover Elch C&A 80/86",
+   "ts": 1797843208,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pullover-elch-c-a-80-86-1549437448/"
+  },
   "willhaben.at:1550420063": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno Falken Design",
@@ -17726,6 +17762,12 @@
    "title": "Tacho Toyota AE86",
    "ts": 1797335839,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/tacho-toyota-ae86-1798382403/"
+  },
+  "willhaben.at:1802209487": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hemd Größe 86",
+   "ts": 1797843208,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hemd-groesse-86-1802209487/"
   },
   "willhaben.at:1813383681": {
    "status": "reject:price under 500 EUR (parts)",
