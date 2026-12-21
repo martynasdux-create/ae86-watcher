@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 204,
+   "empty": 205,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,11 +189,11 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "marktplaats": {
    "alerted": false,
@@ -4376,6 +4376,18 @@
    "ts": 1797849895,
    "url": "https://www.kleinanzeigen.de/s-anzeige/latzhose-shorts-c-a-86/3604871164-22-21027"
   },
+  "kleinanzeigen:3605018684": {
+   "status": "reject:model car / merchandise",
+   "title": "Kaido House Toyota AE86 Sprinter Trueno Kaido Racing V1",
+   "ts": 1797864321,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kaido-house-toyota-ae86-sprinter-trueno-kaido-racing-v1/3605018684-23-2918"
+  },
+  "kleinanzeigen:3605024283": {
+   "status": "reject:no AE86 keyword",
+   "title": "Automatikgetriebe 1.6 BENZIN A86QD3 HYUNDAI I20 I30 KIA CEED 37TK",
+   "ts": 1797864318,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/automatikgetriebe-1-6-benzin-a86qd3-hyundai-i20-i30-kia-ceed-37tk/3605024283-223-3340"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -5275,6 +5287,12 @@
    "title": "HotWheels Toyota AE86 Sprinter Trueno 198/250",
    "ts": 1796893988,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2469102641-hotwheels-toyota-ae86-sprinter-trueno-198-250"
+  },
+  "marktplaats:m2469178920": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "SPIEGEL LINKS - voor een TOYOTA COROLLA E9 - Buitenspiegel",
+   "ts": 1797864336,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/spiegels/m2469178920-spiegel-links-voor-een-toyota-corolla-e9-buitenspiegel"
   },
   "marktplaats:m2469490537": {
    "status": "reject:model car / merchandise",
@@ -7106,11 +7124,23 @@
    "ts": 1797857227,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2479336593-modelauto-1-43-hi-story-toyota-corolla-ae86-zwart"
   },
+  "marktplaats:m2479345294": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid CAMERA NAVI ADAPT C",
+   "ts": 1797864336,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479345294-toyota-corolla-touring-sports-1-8-hybrid-camera-navi-adapt-c"
+  },
   "marktplaats:m2479368980": {
    "status": "reject:price over 12000 EUR",
    "title": "toyota Corolla Touring Sports Hybrid 140 60th Anniversary Ed",
    "ts": 1797861237,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479368980-toyota-corolla-touring-sports-hybrid-140-60th-anniversary-ed"
+  },
+  "marktplaats:m2479397330": {
+   "status": "reject:model car / merchandise",
+   "title": "Toyota AE86 Trueno Modelauto Falken Drift Blauw/Groen",
+   "ts": 1797864336,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479397330-toyota-ae86-trueno-modelauto-falken-drift-blauw-groen"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14827,6 +14857,12 @@
    "title": "Peugeot e-208 50 kWh Allure",
    "ts": 1797853251,
    "url": "https://www.olx.pt/d/anuncio/peugeot-e-208-50-kwh-allure-IDJLJjR.html"
+  },
+  "olx.pt:676316722": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Cesto entrançado IKEA",
+   "ts": 1797864383,
+   "url": "https://www.olx.pt/d/anuncio/cesto-entranado-ikea-IDJLKSe.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
