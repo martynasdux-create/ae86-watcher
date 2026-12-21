@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 206,
+   "empty": 207,
    "fails": 0
   },
   "bazos.cz": {
@@ -188,8 +188,9 @@
    "fails": 0
   },
   "jofogas.hu": {
-   "alerted": false,
-   "fails": 2
+   "alerted": true,
+   "fails": 3,
+   "retry_at": 1797882059.6609106
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -3404,6 +3405,12 @@
    "ts": 1796984618,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-celica-2tg-2t-g-kolben-neu-0-5-ta22-23-40-gt-corolla-te71/3033647597-223-11895"
   },
+  "kleinanzeigen:3044490432": {
+   "status": "reject:no AE86 keyword",
+   "title": "Akku-Gehölzschneider Stihl GTA 26 mit Akku und Ladegerät",
+   "ts": 1797871183,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/akku-gehoelzschneider-stihl-gta-26-mit-akku-und-ladegeraet/3044490432-84-21158"
+  },
   "kleinanzeigen:3067424878": {
    "status": "reject:no AE86 keyword",
    "title": "A12986000859A86 Neuer Sicherheitsgurt hinten Mercedes R129 Becken",
@@ -4393,6 +4400,12 @@
    "title": "Automatikgetriebe 1.6 BENZIN A86QD3 HYUNDAI I20 I30 KIA CEED 37TK",
    "ts": 1797864318,
    "url": "https://www.kleinanzeigen.de/s-anzeige/automatikgetriebe-1-6-benzin-a86qd3-hyundai-i20-i30-kia-ceed-37tk/3605024283-223-3340"
+  },
+  "kleinanzeigen:3605164008": {
+   "status": "reject:model car / merchandise",
+   "title": "Jada Toys Hollywood Rides 1986 Toyota Trueno AE86 Aggretsuko",
+   "ts": 1797871183,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/jada-toys-hollywood-rides-1986-toyota-trueno-ae86-aggretsuko/3605164008-23-3742"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -11348,6 +11361,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/tampa-traseira-para-macbook-pro-15-a1286-IDI0Pqo.html"
   },
+  "olx.pt:650797005": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Revistas de Arqueologia dos anos oitenta",
+   "ts": 1797871242,
+   "url": "https://www.olx.pt/d/anuncio/revistas-de-arqueologia-dos-anos-oitenta-IDI2G1T.html"
+  },
   "olx.pt:651008503": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Moldura em madeira com vidro",
@@ -12565,6 +12584,12 @@
    "title": "Botão / interruptor de luzes AUDI 80 (89, 89Q, 8A, B3)",
    "ts": 1797265940,
    "url": "https://www.olx.pt/d/anuncio/boto-interruptor-de-luzes-audi-80-89-89q-8a-b3-IDJluVq.html"
+  },
+  "olx.pt:670059137": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Botão / interruptor de luzes FORD Escort 86 (IV) Express (AVF)",
+   "ts": 1797871242,
+   "url": "https://www.olx.pt/d/anuncio/boto-interruptor-de-luzes-ford-escort-86-iv-express-avf-IDJluZr.html"
   },
   "olx.pt:670059138": {
    "status": "reject:price under 500 EUR (parts)",
