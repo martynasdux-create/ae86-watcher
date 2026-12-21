@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 197,
+   "empty": 198,
    "fails": 0
   },
   "bazos.cz": {
@@ -7041,6 +7041,18 @@
    "ts": 1797809552,
    "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2479191136-toyota-touch-2-go-go-plus-2026-europa-navigatie-update"
   },
+  "marktplaats:m2479226531": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 200 GR Sport Plus | Sch",
+   "ts": 1797839692,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479226531-toyota-corolla-touring-sports-hybrid-200-gr-sport-plus-sch"
+  },
+  "marktplaats:m2479229106": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zeus LED lamp Bluetooth luidspreker",
+   "ts": 1797839692,
+   "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479229106-zeus-led-lamp-bluetooth-luidspreker"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -13059,6 +13071,12 @@
    "ts": 1797167021,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-exclusive-IDJAPiS.html"
   },
+  "olx.pt:673738334": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mesa de sala de jantar 171cmx86cm",
+   "ts": 1797839738,
+   "url": "https://www.olx.pt/d/anuncio/mesa-de-sala-de-jantar-171cmx86cm-IDJAV7k.html"
+  },
   "olx.pt:673853164": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Pneus Kumho Ecsta PS71 - 225/45/17 - Como NOVOS",
@@ -17115,6 +17133,12 @@
    "ts": 1797667759,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/4er-set-ventilkappen-standard-verschiedene-farben-1292076179/"
   },
+  "willhaben.at:1311794281": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jeanshose Gr. 86",
+   "ts": 1797839771,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jeanshose-gr-86-1311794281/"
+  },
   "willhaben.at:1315490201": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Pyjama Gr. 86",
@@ -17132,6 +17156,12 @@
    "title": "2er Set Pullover Gr. 80",
    "ts": 1797696179,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2er-set-pullover-gr-80-1324085311/"
+  },
+  "willhaben.at:1330095807": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Übergangsjacke Gr. 86/92",
+   "ts": 1797839771,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacke-gr-86-92-1330095807/"
   },
   "willhaben.at:1332282460": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17180,6 +17210,12 @@
    "title": "Süßes Jeanskleid C&A Gr. 86 mit Blumen Stickereien",
    "ts": 1797235447,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/suesses-jeanskleid-c-a-gr-86-mit-blumen-stickereien-1360972526/"
+  },
+  "willhaben.at:1362540730": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pullover Weihnachten",
+   "ts": 1797839771,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pullover-weihnachten-1362540730/"
   },
   "willhaben.at:1363214750": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17433,6 +17469,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bmw-orginal-oel-twin-power-turbo-longlife04-sae-5w-30-motoroel-5w30-ll04-acea-c3-156889074/"
   },
+  "willhaben.at:1577094472": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Dicker Pullover Gr. 86",
+   "ts": 1797839771,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/dicker-pullover-gr-86-1577094472/"
+  },
   "willhaben.at:1583321379": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trägerbody c&a neuwertig 86",
@@ -17552,6 +17594,12 @@
    "title": "Gatschhose, Kleinkind",
    "ts": 1797417822,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gatschhose-kleinkind-1707934415/"
+  },
+  "willhaben.at:1708434956": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "BABY Shirt c&a",
+   "ts": 1797839771,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-shirt-c-a-1708434956/"
   },
   "willhaben.at:1712922574": {
    "status": "reject:price under 500 EUR (parts)",
