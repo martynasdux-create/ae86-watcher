@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 208,
+   "empty": 209,
    "fails": 0
   },
   "bazos.cz": {
@@ -4413,6 +4413,12 @@
    "ts": 1797874442,
    "url": "https://www.kleinanzeigen.de/s-anzeige/3-schallplatten-mit-2-huellen-u-a-86-katholikentag-1980/3605232010-78-8254"
   },
+  "kleinanzeigen:3605253402": {
+   "status": "reject:no AE86 keyword",
+   "title": "3 Hose C&A 86/92 Mickey Disney",
+   "ts": 1797878270,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/3-hose-c-a-86-92-mickey-disney/3605253402-22-3954"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -7124,6 +7130,12 @@
    "title": "✅Toyota Touch 2 / Go / Go Plus– 2026 Europa Navigatie Update",
    "ts": 1797809552,
    "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2479191136-toyota-touch-2-go-go-plus-2026-europa-navigatie-update"
+  },
+  "marktplaats:m2479215739": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "1990 Toyota Corolla USA brochure",
+   "ts": 1797878283,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2479215739-1990-toyota-corolla-usa-brochure"
   },
   "marktplaats:m2479226531": {
    "status": "reject:price over 12000 EUR",
@@ -9927,6 +9939,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/pradnica-rowerowa-supernowa-infiniti-s-nowa-disc-36-otw-os-9-CID767-ID1dBgdK.html"
   },
+  "olx.pl:1117197549": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota GR Corolla Toyot Gr Corolla -Supersonic Red",
+   "ts": 1797878307,
+   "url": "https://www.olx.pl/d/oferta/toyota-gr-corolla-toyot-gr-corolla-supersonic-red-CID5-ID1dBE7j.html"
+  },
   "olx.pl:1117226477": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kontroler bezprzewodowy YAXO Hornet Elite (Inferno Orange)",
@@ -11996,6 +12014,12 @@
    "title": "1:64 Diorama Velocidade Furiosa, Fast and Furious Hot Wheels",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/164-diorama-velocidade-furiosa-fast-and-furious-hot-wheels-IDJ7adv.html"
+  },
+  "olx.pt:666680614": {
+   "status": "reject:no AE86 keyword",
+   "title": "Travão elétrico para camião",
+   "ts": 1797878329,
+   "url": "https://www.olx.pt/d/anuncio/travo-eltrico-para-camio-IDJ7k58.html"
   },
   "olx.pt:666720140": {
    "status": "reject:price under 500 EUR (parts)",
