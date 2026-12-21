@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 203,
+   "empty": 204,
    "fails": 0
   },
   "bazos.cz": {
@@ -188,13 +188,12 @@
    "fails": 0
   },
   "jofogas.hu": {
-   "alerted": true,
-   "fails": 8,
-   "retry_at": 1797860829.311579
+   "alerted": false,
+   "fails": 0
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "marktplaats": {
    "alerted": false,
@@ -7107,6 +7106,12 @@
    "ts": 1797857227,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2479336593-modelauto-1-43-hi-story-toyota-corolla-ae86-zwart"
   },
+  "marktplaats:m2479368980": {
+   "status": "reject:price over 12000 EUR",
+   "title": "toyota Corolla Touring Sports Hybrid 140 60th Anniversary Ed",
+   "ts": 1797861237,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479368980-toyota-corolla-touring-sports-hybrid-140-60th-anniversary-ed"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -8997,6 +9002,12 @@
    "ts": 1797846645,
    "url": "https://www.olx.pl/d/oferta/toyota-trueno-ae86-hot-wheels-premium-z-protektorem-CID88-ID1cr7YP.html"
   },
+  "olx.pl:1100616934": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla 2017",
+   "ts": 1797861258,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-2017-CID5-ID1cu4K2.html"
+  },
   "olx.pl:1100689311": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Premium Toyota AE86 Sprinter Trueno",
@@ -9639,6 +9650,12 @@
    "ts": 1797186132,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-polski-salon-1-4i-gaz-bardzo-zadbany-zamiana-CID5-ID1dpGlu.html"
   },
+  "olx.pl:1114399217": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Premium Fast and Furious diorama Tokyo Drift",
+   "ts": 1797861258,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-fast-and-furious-diorama-tokyo-drift-CID88-ID1dpU8W.html"
+  },
   "olx.pl:1114647372": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Sentino Fenix CD Nowa w folii",
@@ -10190,6 +10207,12 @@
    "title": "Toyota GR Corolla Toyota GR COROLLA CIRCUIT EDITION, 1.6 Turbo, 305 KM, 2023",
    "ts": 1797853227,
    "url": "https://www.olx.pl/d/oferta/toyota-gr-corolla-toyota-gr-corolla-circuit-edition-1-6-turbo-305-km-2023-CID5-ID1dOjLx.html"
+  },
+  "olx.pl:1120242163": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla Toyota Corolla 1.6 benz + LPG Salon PL ! Serwis ASO !",
+   "ts": 1797861258,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-toyota-corolla-1-6-benz-lpg-salon-pl-serwis-aso-CID5-ID1dOq9Z.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12303,6 +12326,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/inazuma-eleven-go-chrono-stones-trueno-thunderflash-IDJk4x3.html"
   },
+  "olx.pt:669748147": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 2008 1.5 BlueHDi Allure EAT8",
+   "ts": 1797861279,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-2008-1-5-bluehdi-allure-eat8-IDJkc5t.html"
+  },
   "olx.pt:669751557": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trotinete OXELO (para crianças)",
@@ -12998,6 +13027,12 @@
    "title": "Toyota Corolla 1.8 Hybrid Comfort",
    "ts": 1797112887,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-8-hybrid-comfort-IDJzfJy.html"
+  },
+  "olx.pt:673372938": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Renault Arkana 1.6 E-Tech Intens",
+   "ts": 1797861279,
+   "url": "https://www.olx.pt/d/anuncio/renault-arkana-1-6-e-tech-intens-IDJzp3Q.html"
   },
   "olx.pt:673385740": {
    "status": "reject:price over 12000 EUR",
@@ -15032,6 +15067,12 @@
    "title": "Roata Rezerva Slim 5x100 Mazda Toyota Subaru Lexus Volkswagen Skoda",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/roata-rezerva-slim-5x100-mazda-toyota-subaru-lexus-volkswagen-skoda-IDknLEb.html"
+  },
+  "olx.ro:301870936": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jante 5x100 R18 STARTECH  Monostar 3 VW Golf 4 Seat Audi Octavia 1",
+   "ts": 1797861265,
+   "url": "https://www.olx.ro/d/oferta/jante-5x100-r18-startech-monostar-3-vw-golf-4-seat-audi-octavia-1-IDkqCq4.html"
   },
   "olx.ro:301982748": {
    "status": "reject:price under 500 EUR (parts)",
