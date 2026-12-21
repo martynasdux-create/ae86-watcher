@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 212,
+   "empty": 213,
    "fails": 0
   },
   "bazos.cz": {
@@ -7245,6 +7245,18 @@
    "ts": 1797885065,
    "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2479520242-actie-toyota-touch-2-go-go-plus-europa-navigatie-update"
   },
+  "marktplaats:m2479544620": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "achterlicht Links mercury sable 1985 tot 1991  E64B13441AE",
+   "ts": 1797892272,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2479544620-achterlicht-links-mercury-sable-1985-tot-1991-e64b13441ae"
+  },
+  "marktplaats:m2479544621": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "achterlicht rechts mercury sable 1985 tot 1991  E64B13440AE",
+   "ts": 1797892272,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2479544621-achterlicht-rechts-mercury-sable-1985-tot-1991-e64b13440ae"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -8168,6 +8180,12 @@
    "title": "Stopnica górna Kompletna stelaż stopień Lewy Ford f-max Euro 6",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/stopnica-gorna-kompletna-stelaz-stopien-lewy-ford-f-max-euro-6-CID5-ID17w7xi.html"
+  },
+  "olx.pl:1029216673": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Fast Furious Premium",
+   "ts": 1797892294,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-fast-furious-premium-CID88-ID17EugW.html"
   },
   "olx.pl:1031646141": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13179,6 +13197,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/pneus-bridgestone-turanza-t005-225-45-18-como-novos-IDJx3wF.html"
   },
+  "olx.pt:672826180": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla 1.4 12V 1982",
+   "ts": 1797892315,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-4-12v-1982-IDJx6Pa.html"
+  },
   "olx.pt:672863525": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Apoio de braço BMW E87",
@@ -15056,6 +15080,12 @@
    "title": "Cesto entrançado IKEA",
    "ts": 1797864383,
    "url": "https://www.olx.pt/d/anuncio/cesto-entranado-ikea-IDJLKSe.html"
+  },
+  "olx.pt:676325289": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota corola 1.4 vvt-i",
+   "ts": 1797892315,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corola-1-4-vvt-i-IDJLN6p.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
