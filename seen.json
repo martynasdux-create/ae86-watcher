@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 205,
+   "empty": 206,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,7 +189,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 1
+   "fails": 2
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -3464,6 +3464,12 @@
    "ts": 1797857212,
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-boxster-s-986-tiptronic-getriebe-3-2l-a86-20/3229201955-223-7837"
   },
+  "kleinanzeigen:3229524813": {
+   "status": "reject:parts listing",
+   "title": "Porsche Boxster S 986 Tiptronic Getriebe, 3.2L, A86.20",
+   "ts": 1797867723,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-boxster-s-986-tiptronic-getriebe-3-2l-a86-20/3229524813-223-7837"
+  },
   "kleinanzeigen:3244158498": {
    "status": "reject:model car / merchandise",
    "title": "DVD Legend Hachiroku Trueno Levin AE86",
@@ -4567,6 +4573,12 @@
    "title": "Spatbord Rechts Voor Toyota Corolla (E21) 2020 5380102260",
    "ts": 1797679765,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2333088646-spatbord-rechts-voor-toyota-corolla-e21-2020-5380102260"
+  },
+  "marktplaats:m2333326576": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Abs pomp Toyota Corolla",
+   "ts": 1797867739,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/remmen-en-aandrijving/m2333326576-abs-pomp-toyota-corolla"
   },
   "marktplaats:m2333335594": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7141,6 +7153,12 @@
    "title": "Toyota AE86 Trueno Modelauto Falken Drift Blauw/Groen",
    "ts": 1797864336,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479397330-toyota-ae86-trueno-modelauto-falken-drift-blauw-groen"
+  },
+  "marktplaats:m2479422744": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno Nieuw in Verpakking",
+   "ts": 1797867739,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479422744-hot-wheels-toyota-ae86-sprinter-trueno-nieuw-in-verpakking"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10244,6 +10262,12 @@
    "ts": 1797861258,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-toyota-corolla-1-6-benz-lpg-salon-pl-serwis-aso-CID5-ID1dOq9Z.html"
   },
+  "olx.pl:1120268121": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kolekcja hotwheels ok. 150 sztuk",
+   "ts": 1797867760,
+   "url": "https://www.olx.pl/d/oferta/kolekcja-hotwheels-ok-150-sztuk-CID88-ID1dOvUF.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -12518,17 +12542,35 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/centralina-motor-ecu-toyota-corolla-sedan-e15-IDJluOz.html"
   },
+  "olx.pt:670058835": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Botão / interruptor desembaciador vidro trás FORD Escort 86 (IV) Expre",
+   "ts": 1797867782,
+   "url": "https://www.olx.pt/d/anuncio/boto-interruptor-desembaciador-vidro-trs-ford-escort-86-iv-expre-IDJluUz.html"
+  },
   "olx.pt:670058948": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Botão / interruptor de luzes AUDI 80 (89, 89Q, 8A, B3)",
    "ts": 1797265940,
    "url": "https://www.olx.pt/d/anuncio/boto-interruptor-de-luzes-audi-80-89-89q-8a-b3-IDJluVo.html"
   },
+  "olx.pt:670058949": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Botão / interruptor de luzes AUDI 80 (89, 89Q, 8A, B3)",
+   "ts": 1797867782,
+   "url": "https://www.olx.pt/d/anuncio/boto-interruptor-de-luzes-audi-80-89-89q-8a-b3-IDJluVp.html"
+  },
   "olx.pt:670058950": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Botão / interruptor de luzes AUDI 80 (89, 89Q, 8A, B3)",
    "ts": 1797265940,
    "url": "https://www.olx.pt/d/anuncio/boto-interruptor-de-luzes-audi-80-89-89q-8a-b3-IDJluVq.html"
+  },
+  "olx.pt:670059138": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Botão / interruptor de luzes FORD Escort 86 (IV) Express (AVF)",
+   "ts": 1797867782,
+   "url": "https://www.olx.pt/d/anuncio/boto-interruptor-de-luzes-ford-escort-86-iv-express-avf-IDJluZs.html"
   },
   "olx.pt:670059139": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12919,6 +12961,12 @@
    "title": "Aluguer clássico desportivo eventos Toyota AE86",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/aluguer-clssico-desportivo-eventos-toyota-ae86-IDJwNl1.html"
+  },
+  "olx.pt:672563519": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Cadernetas Mundial Mexico 86 e Espanha 82",
+   "ts": 1797867782,
+   "url": "https://www.olx.pt/d/anuncio/cadernetas-mundial-mexico-86-e-espanha-82-IDJv0uH.html"
   },
   "olx.pt:672579734": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17426,6 +17474,12 @@
    "ts": 1797177553,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-weste-weiss-aufdruck-bunte-schmetterlinge-glitzer-knoepfen-gr-86-1339399198/"
   },
+  "willhaben.at:1340467559": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "T - Shirt Minnie - Maus kurzarm mehrere Farben Gr 86",
+   "ts": 1797867815,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/t-shirt-minnie-maus-kurzarm-mehrere-farben-gr-86-1340467559/"
+  },
   "willhaben.at:1346845911": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "ELM327 V2.1 - OBDII Auto Bluetooth Diagnoseschnittstelle / Interface Scanner Tool für Windows und Android",
@@ -17545,6 +17599,12 @@
    "title": "Ersatzteile Alle Marken",
    "ts": 1797444102,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/ersatzteile-alle-marken-1436817272/"
+  },
+  "willhaben.at:1440222261": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder T Shirt weiß orange blaue Giraffe Gr.86",
+   "ts": 1797867815,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-t-shirt-weiss-orange-blaue-giraffe-gr-86-1440222261/"
   },
   "willhaben.at:1441060057": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17767,6 +17827,12 @@
    "title": "Weihnachts Pullover",
    "ts": 1797696179,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachts-pullover-1620155181/"
+  },
+  "willhaben.at:162758724": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Voll Ladekantenschutz, hochwertig und perfekt passgenau, mit Abkantung, aus ABS Kunststoff in OEM Qualität, sofort erhäl",
+   "ts": 1797867815,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/voll-ladekantenschutz-hochwertig-und-perfekt-passgenau-mit-abkantung-aus-abs-kunststoff-in-oem-qualitaet-sofort-erhaeltlich-fuer-ueber-600-fahrzeugtypen-ab-62-95-162758724/"
   },
   "willhaben.at:1632715520": {
    "status": "reject:price under 500 EUR (parts)",
@@ -18553,6 +18619,18 @@
    "title": "Aroba Design Kofferraumwanne passgenau in bester Qualität aus hochwertigem Rubbasol Material Kofferraummatte ab 23,95",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/aroba-design-kofferraumwanne-passgenau-in-bester-qualitaet-aus-hochwertigem-rubbasol-material-kofferraummatte-ab-23-95-466362038/"
+  },
+  "willhaben.at:608660516": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aroba Design Kofferraumwanne passgenau in bester Qualität aus hochwertigem Rubbasol Material Kofferraummatte ab 23,90",
+   "ts": 1797867815,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/aroba-design-kofferraumwanne-passgenau-in-bester-qualitaet-aus-hochwertigem-rubbasol-material-kofferraummatte-ab-23-90-608660516/"
+  },
+  "willhaben.at:608660641": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aroba Design Passform Gummi Fußmatten mit Rand, passgenau in bester Qualität, größte Auswahl für fast alle Fahrzeuge, au",
+   "ts": 1797867815,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/aroba-design-passform-gummi-fussmatten-mit-rand-passgenau-in-bester-qualitaet-groesste-auswahl-fuer-fast-alle-fahrzeuge-aus-hochwertigem-oeko-material-gummimatten-automatten-ab-29-95-608660641/"
   },
   "willhaben.at:608660729": {
    "status": "reject:price under 500 EUR (parts)",
