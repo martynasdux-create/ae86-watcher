@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 201,
+   "empty": 202,
    "fails": 0
   },
   "bazos.cz": {
@@ -7089,6 +7089,12 @@
    "ts": 1797846622,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/ophanging-en-onderstel/m2479259976-draagarm-rechts-voor-lancia-ypsilon-nieuw"
   },
+  "marktplaats:m2479321983": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Radiateur 92-97 Toyota Corolla AE100 AE101 4A-FE 1.6L 7A-FE",
+   "ts": 1797853206,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2479321983-radiateur-92-97-toyota-corolla-ae100-ae101-4a-fe-1-6l-7a-fe"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -10166,6 +10172,12 @@
    "title": "Oryginalna płytka Arduino Genuino 101 – Intel Curie",
    "ts": 1797846645,
    "url": "https://www.olx.pl/d/oferta/oryginalna-plytka-arduino-genuino-101-intel-curie-CID99-ID1dOhav.html"
+  },
+  "olx.pl:1120217583": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota GR Corolla Toyota GR COROLLA CIRCUIT EDITION, 1.6 Turbo, 305 KM, 2023",
+   "ts": 1797853227,
+   "url": "https://www.olx.pl/d/oferta/toyota-gr-corolla-toyota-gr-corolla-circuit-edition-1-6-turbo-305-km-2023-CID5-ID1dOjLx.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14756,6 +14768,12 @@
    "title": "Trenó em plástico cor azul",
    "ts": 1797809590,
    "url": "https://www.olx.pt/d/anuncio/tren-em-plstico-cor-azul-IDJLIB3.html"
+  },
+  "olx.pt:676310747": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot e-208 50 kWh Allure",
+   "ts": 1797853251,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-e-208-50-kwh-allure-IDJLJjR.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
