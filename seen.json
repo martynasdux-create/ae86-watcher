@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 210,
+   "empty": 211,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,8 +189,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 3,
-   "retry_at": 1797882059.6609106
+   "fails": 4,
+   "retry_at": 1797906730.2913055
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -3279,6 +3279,12 @@
    "ts": 1797710284,
    "url": "https://www.finn.no/recommerce/forsale/item/483129862"
   },
+  "finn.no:483221954": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Coilovers til KP61 Starlet",
+   "ts": 1797885117,
+   "url": "https://www.finn.no/recommerce/forsale/item/483221954"
+  },
   "jofogas.hu:162367092": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels 2026 - Toyota AE86 Sprinter Trueno Új",
@@ -4772,6 +4778,30 @@
    "title": "Kyosho First Mini-Z Toyota Sprinter Trueno 1/28 rc auto",
    "ts": 1797323794,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2437655040-kyosho-first-mini-z-toyota-sprinter-trueno-1-28-rc-auto"
+  },
+  "marktplaats:m2440210597": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kyosho First Mini-Z 1:28 Toyota Sprinter Trueno AE86",
+   "ts": 1797885065,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2440210597-kyosho-first-mini-z-1-28-toyota-sprinter-trueno-ae86"
+  },
+  "marktplaats:m2440210847": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kyosho First Mini-Z 1:28 Toyota Sprinter Trueno AE86 K.66612",
+   "ts": 1797885065,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2440210847-kyosho-first-mini-z-1-28-toyota-sprinter-trueno-ae86-k-66612"
+  },
+  "marktplaats:m2440211221": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kyosho First Mini-Z 1:28 Initial-D Sprinter Trueno AE86 WH/B",
+   "ts": 1797885065,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2440211221-kyosho-first-mini-z-1-28-initial-d-sprinter-trueno-ae86-wh-b"
+  },
+  "marktplaats:m2440212358": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kyosho Fazer D2 Toyota Sprinter Trueno AE86 White 1/10 drift",
+   "ts": 1797885065,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2440212358-kyosho-fazer-d2-toyota-sprinter-trueno-ae86-white-1-10-drift"
   },
   "marktplaats:m2440984784": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7208,6 +7238,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno Anime Livery",
    "ts": 1797874458,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479455624-hot-wheels-toyota-ae86-sprinter-trueno-anime-livery"
+  },
+  "marktplaats:m2479520242": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "ACTIE Toyota Touch 2 / Go / Go Plus Europa Navigatie Update✅",
+   "ts": 1797885065,
+   "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2479520242-actie-toyota-touch-2-go-go-plus-europa-navigatie-update"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11331,6 +11367,12 @@
    "ts": 1797671088,
    "url": "https://www.olx.pt/d/anuncio/trens-com-travo-IDH3aEh.html"
   },
+  "olx.pt:636382147": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Paz de aerogerador",
+   "ts": 1797885111,
+   "url": "https://www.olx.pt/d/anuncio/paz-de-aerogerador-IDH4c4b.html"
+  },
   "olx.pt:640571194": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "PC Desktop / NAS - Baixo Consumo (Intel",
@@ -11996,6 +12038,12 @@
    "title": "Hot Wheels Toyota GR86 Cup",
    "ts": 1797619383,
    "url": "https://www.olx.pt/d/anuncio/hot-wheels-toyota-gr86-cup-IDJ4cWo.html"
+  },
+  "olx.pt:665995029": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Controlador Marantz - AV/tuner/vintage",
+   "ts": 1797885111,
+   "url": "https://www.olx.pt/d/anuncio/controlador-marantz-av-tuner-vintage-IDJ4rJj.html"
   },
   "olx.pt:666153821": {
    "status": "reject:price under 500 EUR (parts)",
