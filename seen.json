@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 213,
+   "empty": 214,
    "fails": 0
   },
   "bazos.cz": {
@@ -1730,6 +1730,12 @@
    "title": "Dily ae86",
    "ts": 1797603753,
    "url": "https://auto.bazos.cz/inzerat/227911770/dily-ae86.php"
+  },
+  "bazos.cz:228041322": {
+   "status": "reject:part listing",
+   "title": "Palubka ae86",
+   "ts": 1797895758,
+   "url": "https://auto.bazos.cz/inzerat/228041322/palubka-ae86.php"
   },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
@@ -4424,6 +4430,12 @@
    "title": "3 Hose C&A 86/92 Mickey Disney",
    "ts": 1797878270,
    "url": "https://www.kleinanzeigen.de/s-anzeige/3-hose-c-a-86-92-mickey-disney/3605253402-22-3954"
+  },
+  "kleinanzeigen:3605422353": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ae86 parts",
+   "ts": 1797895672,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ae86-parts/3605422353-223-5995"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -14318,6 +14330,12 @@
    "title": "Toyota Corolla 1.5 VVT-i Exclusive",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-5-vvt-i-exclusive-IDJICCB.html"
+  },
+  "olx.pt:675591910": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Cilindro travões",
+   "ts": 1797895730,
+   "url": "https://www.olx.pt/d/anuncio/cilindro-traves-IDJIIjI.html"
   },
   "olx.pt:675605948": {
    "status": "reject:price under 500 EUR (parts)",
