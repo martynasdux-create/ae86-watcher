@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 193,
+   "empty": 194,
    "fails": 0
   },
   "bazos.cz": {
@@ -13694,6 +13694,12 @@
    "title": "Display / Ecrã de Informações 8V0857273M - AUDI A3 8V",
    "ts": 1797733907,
    "url": "https://www.olx.pt/d/anuncio/display-ecr-de-informaes-8v0857273m-audi-a3-8v-IDJGqKt.html"
+  },
+  "olx.pt:675051131": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Farolim Esquerdo - TOYOTA COROLLA Compact E9",
+   "ts": 1797823314,
+   "url": "https://www.olx.pt/d/anuncio/farolim-esquerdo-toyota-corolla-compact-e9-IDJGrDt.html"
   },
   "olx.pt:675070501": {
    "status": "reject:price over 12000 EUR",
