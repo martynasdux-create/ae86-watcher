@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 209,
+   "empty": 210,
    "fails": 0
   },
   "bazos.cz": {
@@ -8697,6 +8697,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-toyota-corolla-gr-sport-1-8-hybrid-sedan-nowa-2026-od-reki-CID5-ID1aRoN6.html"
   },
+  "olx.pl:1076852066": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Sprinter Truneo czerwona Hot Wheels",
+   "ts": 1797881935,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-truneo-czerwona-hot-wheels-CID88-ID1aSmpI.html"
+  },
   "olx.pl:1077122165": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot wheels toyota ae86 Sprinter trueno",
@@ -10328,6 +10334,18 @@
    "title": "Kolekcja hotwheels ok. 150 sztuk",
    "ts": 1797867760,
    "url": "https://www.olx.pl/d/oferta/kolekcja-hotwheels-ok-150-sztuk-CID88-ID1dOvUF.html"
+  },
+  "olx.pl:1120295676": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels team transport Ferrari Lykan Toyota",
+   "ts": 1797881935,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-team-transport-ferrari-lykan-toyota-CID88-ID1dOE56.html"
+  },
+  "olx.pl:1120301788": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Corolla Hot Wheels",
+   "ts": 1797881935,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae86-corolla-hot-wheels-CID88-ID1dOFFG.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
