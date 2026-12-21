@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 192,
+   "empty": 193,
    "fails": 0
   },
   "bazos.cz": {
@@ -11397,6 +11397,12 @@
    "ts": 1797802717,
    "url": "https://www.olx.pt/d/anuncio/anilhas-de-angulo-e36-e46-IDIIHn9.html"
   },
+  "olx.pt:660812910": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Interruptor, elevador de vidros A3 8l (novo)",
+   "ts": 1797820142,
+   "url": "https://www.olx.pt/d/anuncio/interruptor-elevador-de-vidros-a3-8l-novo-IDIIHCK.html"
+  },
   "olx.pt:661008648": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "1:64 Matchbox Majorette, recentes e antigos",
@@ -13047,6 +13053,12 @@
    "ts": 1797167021,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-exclusive-IDJAPiS.html"
   },
+  "olx.pt:673853164": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Kumho Ecsta PS71 - 225/45/17 - Como NOVOS",
+   "ts": 1797820142,
+   "url": "https://www.olx.pt/d/anuncio/pneus-kumho-ecsta-ps71-225-45-17-como-novos-IDJBpZq.html"
+  },
   "olx.pt:673860710": {
    "status": "reject:price over 12000 EUR",
    "title": "Mercedes-Benz E-Vito 66Kwh Longa",
@@ -13448,6 +13460,18 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/hot-wheels-toyota-ae86-sprinter-trueno-IDJFdxA.html"
+  },
+  "olx.pt:674802539": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Bridgestone Turanza T005 - 225/45/19 - Excelentes",
+   "ts": 1797820142,
+   "url": "https://www.olx.pt/d/anuncio/pneus-bridgestone-turanza-t005-225-45-19-excelentes-IDJFoXW.html"
+  },
+  "olx.pt:674802550": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Pirelli Pzero PZ4 - 225/45/19 - Excelentes",
+   "ts": 1797820142,
+   "url": "https://www.olx.pt/d/anuncio/pneus-pirelli-pzero-pz4-225-45-19-excelentes-IDJFoY6.html"
   },
   "olx.pt:674810595": {
    "status": "reject:price under 500 EUR (parts)",
