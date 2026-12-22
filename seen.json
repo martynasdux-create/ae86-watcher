@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 225,
+   "empty": 226,
    "fails": 0
   },
   "bazos.cz": {
@@ -7311,6 +7311,18 @@
    "ts": 1797936090,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479643189-mini-gt-1-64-toyota-ae86-sprinter-kaido-advan-mgt535"
   },
+  "marktplaats:m2479657756": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla 1200 ( E10 ) test in Autokampioen 1970",
+   "ts": 1797939350,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2479657756-toyota-corolla-1200-e10-test-in-autokampioen-1970"
+  },
+  "marktplaats:m2479671540": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Comfort",
+   "ts": 1797939350,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479671540-toyota-corolla-1-8-hybrid-comfort"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -8463,6 +8475,12 @@
    "ts": 1797843160,
    "url": "https://www.olx.pl/d/oferta/1-18-ivy-models-toyota-corolla-trueno-gt-apex-ae-86-in-black-99-pcs-CID4042-ID191nM6.html"
   },
+  "olx.pl:1049489477": {
+   "status": "reject:no AE86 keyword",
+   "title": "Rower gravel GT GRADE SPORT zielony rozmiar: L",
+   "ts": 1797939371,
+   "url": "https://www.olx.pl/d/oferta/rower-gravel-gt-grade-sport-zielony-rozmiar-l-CID767-ID191y9D.html"
+  },
   "olx.pl:1051001000": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot wheels Toyota AE-86 Corolla",
@@ -8474,6 +8492,18 @@
    "title": "Hot Wheels Japan Historics - Toyota AE86 Sprinter Trueno",
    "ts": 1797757548,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-japan-historics-toyota-ae86-sprinter-trueno-CID88-ID1990rj.html"
+  },
+  "olx.pl:1051631300": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Sprinter Trueno 2021 r. 31/250 GTC14-M521 nr1714",
+   "ts": 1797939371,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-2021-r-31-250-gtc14-m521-nr1714-CID88-ID19axla.html"
+  },
+  "olx.pl:1051632511": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Sprinter Trueno Hot Wheels 2022 r. 17/250 HCV01 nr1715",
+   "ts": 1797939371,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-2022-r-17-250-hcv01-nr1715-CID88-ID19axEH.html"
   },
   "olx.pl:1051890143": {
    "status": "reject:generic Corolla without a 1983-1987 year",
@@ -8822,6 +8852,12 @@
    "title": "Toyota AE86 Sprinter Trueno - Hot Wheels",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-CID88-ID1aYH0G.html"
+  },
+  "olx.pl:1078576609": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Rower GT Laguna 24”",
+   "ts": 1797939371,
+   "url": "https://www.olx.pl/d/oferta/rower-gt-laguna-24-CID767-ID1aZB2W.html"
   },
   "olx.pl:1079226055": {
    "status": "reject:price under 500 EUR (parts)",
@@ -15194,6 +15230,12 @@
    "title": "Toyota corola 1.4 vvt-i",
    "ts": 1797892315,
    "url": "https://www.olx.pt/d/anuncio/toyota-corola-1-4-vvt-i-IDJLN6p.html"
+  },
+  "olx.pt:676331829": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinetes impecável",
+   "ts": 1797939392,
+   "url": "https://www.olx.pt/d/anuncio/trotinetes-impecvel-IDJLONT.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
