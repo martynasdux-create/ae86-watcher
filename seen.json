@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 226,
+   "empty": 227,
    "fails": 0
   },
   "bazos.cz": {
@@ -2324,6 +2324,12 @@
    "title": "5x114,3 17\" ET45 Ford Mustang GT vinterhjul, vinterdæk, vinterfælge, fælge",
    "ts": 1797674532,
    "url": "https://www.dba.dk/recommerce/forsale/item/27751929"
+  },
+  "dba.dk:27825980": {
+   "status": "reject:parts listing",
+   "title": "5x114,3 18\" ET38 TESLA 3 vinterhjul/vinterdæk/fælge/hjul/Kia/Hyundai/ 235-45R18",
+   "ts": 1797943564,
+   "url": "https://www.dba.dk/recommerce/forsale/item/27825980"
   },
   "dba.dk:3124571": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9123,6 +9129,12 @@
    "ts": 1797449557,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-team-transport-84-toyota-ae86-sprinter-trueno-fleet-street-CID88-ID1bUCyk.html"
   },
+  "olx.pl:1092333386": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zestaw Hot Wheels Acura Audi Bugatti Ford Honda Jeep Lamborghini LB Mazda MX-5 RX-7 Mercedes Morris TH Nissan 300ZX Pors",
+   "ts": 1797943519,
+   "url": "https://www.olx.pl/d/oferta/zestaw-hot-wheels-acura-audi-bugatti-ford-honda-jeep-lamborghini-lb-mazda-mx-5-rx-7-mercedes-morris-th-nissan-300zx-porsche-subaru-wrx-toyota-sprinter-CID4042-ID1bWjOq.html"
+  },
   "olx.pl:1092756679": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels autko \"Resorak\" TOYOTA AE86 SPRINTER TRUENO edycja 2026r.",
@@ -15224,6 +15236,12 @@
    "title": "Cesto entrançado IKEA",
    "ts": 1797864383,
    "url": "https://www.olx.pt/d/anuncio/cesto-entranado-ikea-IDJLKSe.html"
+  },
+  "olx.pt:676318111": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla 1.4D4d",
+   "ts": 1797943542,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-4d4d-IDJLLeD.html"
   },
   "olx.pt:676325289": {
    "status": "reject:no AE86 keyword",
