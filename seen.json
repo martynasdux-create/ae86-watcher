@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 232,
+   "empty": 233,
    "fails": 0
   },
   "bazos.cz": {
@@ -3308,6 +3308,12 @@
    "title": "Coilovers til KP61 Starlet",
    "ts": 1797885117,
    "url": "https://www.finn.no/recommerce/forsale/item/483221954"
+  },
+  "finn.no:483256409": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Travers KP61 Starlet",
+   "ts": 1797964804,
+   "url": "https://www.finn.no/recommerce/forsale/item/483256409"
   },
   "jofogas.hu:162367092": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7358,6 +7364,12 @@
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Dynamic",
    "ts": 1797957677,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479790539-toyota-corolla-touring-sports-1-8-hybrid-dynamic"
+  },
+  "marktplaats:m2479825315": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Diverse 1/64 Nissan Mazda Honda Toyota Skyline Civic",
+   "ts": 1797964753,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479825315-diverse-1-64-nissan-mazda-honda-toyota-skyline-civic"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12146,6 +12158,12 @@
    "title": "Truman Capote - A arpa de ervas",
    "ts": 1797783796,
    "url": "https://www.olx.pt/d/anuncio/truman-capote-a-arpa-de-ervas-IDIYFZk.html"
+  },
+  "olx.pt:664653195": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Válvulas EF 80 - EF183 - PCL86",
+   "ts": 1797964797,
+   "url": "https://www.olx.pt/d/anuncio/vlvulas-ef-80-ef183-pcl86-IDIYOEP.html"
   },
   "olx.pt:664747609": {
    "status": "reject:no AE86 keyword",
