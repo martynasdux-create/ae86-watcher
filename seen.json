@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 218,
+   "empty": 219,
    "fails": 0
   },
   "bazos.cz": {
@@ -17498,6 +17498,12 @@
    "title": "Langarmshirt Rollkragen H&M Gr. 86/92",
    "ts": 1797830976,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/langarmshirt-rollkragen-h-m-gr-86-92-1184348998/"
+  },
+  "willhaben.at:1187259938": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sam Butera / Bim Bam / Twinkle In Your Eye",
+   "ts": 1797914691,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sam-butera-bim-bam-twinkle-in-your-eye-1187259938/"
   },
   "willhaben.at:1197227824": {
    "status": "reject:parts listing",
