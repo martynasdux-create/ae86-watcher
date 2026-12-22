@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 231,
+   "empty": 232,
    "fails": 0
   },
   "bazos.cz": {
@@ -8637,6 +8637,12 @@
    "ts": 1797717584,
    "url": "https://www.olx.pl/d/oferta/nowa-dj-tuniziano-the-notorious-b-i-g-15-years-after-death-CID751-ID19wE7O.html"
   },
+  "olx.pl:1057157296": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Samochód do driftu auto rc toyota napęd 4x4 drift 2,4 ghz światła czar",
+   "ts": 1797961071,
+   "url": "https://www.olx.pl/d/oferta/samochod-do-driftu-auto-rc-toyota-naped-4x4-drift-2-4-ghz-swiatla-czar-CID88-ID19xIU8.html"
+  },
   "olx.pl:1059164596": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kurtyna powietrzna FERONO FK120Z",
@@ -10598,6 +10604,12 @@
    "title": "Skrzynia biegów nissan Primera p12 1.9dci 2005r 6 biegów 113.tys mil",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/skrzynia-biegow-nissan-primera-p12-1-9dci-2005r-6-biegow-113-tys-mil-CID5-IDFGaXl.html"
+  },
+  "olx.pl:617849403": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Turbosprężarka Turbo Auris Yaris Corolla 1,4 D4D 1ND-TV 90KM",
+   "ts": 1797961071,
+   "url": "https://www.olx.pl/d/oferta/turbosprezarka-turbo-auris-yaris-corolla-1-4-d4d-1nd-tv-90km-CID5-IDFOqQX.html"
   },
   "olx.pl:629928726": {
    "status": "reject:generic Corolla without a 1983-1987 year",
@@ -19244,6 +19256,12 @@
    "title": "Pullover C&A Gr. 86",
    "ts": 1797751744,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pullover-c-a-gr-86-827542944/"
+  },
+  "willhaben.at:829874486": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Poloshirt C&A 86 (eher 80) Neuwertig",
+   "ts": 1797961121,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/poloshirt-c-a-86-eher-80-neuwertig-829874486/"
   },
   "willhaben.at:834970647": {
    "status": "reject:price under 500 EUR (parts)",
