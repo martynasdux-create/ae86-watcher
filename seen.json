@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 223,
+   "empty": 224,
    "fails": 0
   },
   "bazos.cz": {
@@ -4443,6 +4443,12 @@
    "ts": 1797895672,
    "url": "https://www.kleinanzeigen.de/s-anzeige/ae86-parts/3605422353-223-5995"
   },
+  "kleinanzeigen:3605541646": {
+   "status": "reject:no AE86 keyword",
+   "title": "Hose / Leggings  c&a 86",
+   "ts": 1797932574,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hose-leggings-c-a-86/3605541646-22-2904"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -7257,6 +7263,12 @@
    "ts": 1797874458,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479455624-hot-wheels-toyota-ae86-sprinter-trueno-anime-livery"
   },
+  "marktplaats:m2479499389": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid CAMERA NAVI ADAPT C",
+   "ts": 1797932591,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479499389-toyota-corolla-touring-sports-1-8-hybrid-camera-navi-adapt-c"
+  },
   "marktplaats:m2479520242": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "ACTIE Toyota Touch 2 / Go / Go Plus Europa Navigatie Update✅",
@@ -7280,6 +7292,12 @@
    "title": "Achterklep Toyota Corolla Hatchback 1997 Zwart",
    "ts": 1797922248,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2479547404-achterklep-toyota-corolla-hatchback-1997-zwart"
+  },
+  "marktplaats:m2479611946": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 2.0 Hybrid GR Sport | Parkeers",
+   "ts": 1797932591,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479611946-toyota-corolla-touring-sports-2-0-hybrid-gr-sport-parkeers"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12807,6 +12825,12 @@
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/parachoque-bmw-e87-IDJm0QO.html"
   },
+  "olx.pt:670181700": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Parachoque audi a8",
+   "ts": 1797932634,
+   "url": "https://www.olx.pt/d/anuncio/parachoque-audi-a8-IDJm0Sg.html"
+  },
   "olx.pt:670181978": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Parachoque renault talismã",
@@ -14402,6 +14426,12 @@
    "title": "Trotinetes Criança",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinetes-criana-IDJITMR.html"
+  },
+  "olx.pt:675641929": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Umbreon 86 inglês",
+   "ts": 1797932634,
+   "url": "https://www.olx.pt/d/anuncio/umbreon-86-ingls-IDJIWkt.html"
   },
   "olx.pt:675652614": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16743,6 +16773,12 @@
    "ts": 1797762768,
    "url": "https://www.olx.ro/d/oferta/vand-set-jurnalul-national-1-114-IDlbRFy.html"
   },
+  "olx.ro:313182189": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Iphone 15 Pro 128GB",
+   "ts": 1797932623,
+   "url": "https://www.olx.ro/d/oferta/iphone-15-pro-128gb-IDlc4ZD.html"
+  },
   "otomoto.pl:6E9fO8": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla",
@@ -18452,6 +18488,12 @@
    "title": "3 T-Shirts Gr. 86/92 im Set",
    "ts": 1797315307,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/3-t-shirts-gr-86-92-im-set-1921708741/"
+  },
+  "willhaben.at:1933626828": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Fast and Furious",
+   "ts": 1797932661,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-fast-and-furious-1933626828/"
   },
   "willhaben.at:1934338601": {
    "status": "reject:price under 500 EUR (parts)",
