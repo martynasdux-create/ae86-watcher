@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 215,
+   "empty": 216,
    "fails": 0
   },
   "bazos.cz": {
@@ -13232,6 +13232,12 @@
    "title": "Sofá com entrega",
    "ts": 1797335809,
    "url": "https://www.olx.pt/d/anuncio/sof-com-entrega-IDJxqE3.html"
+  },
+  "olx.pt:673013362": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Fechadura de segurança e trancas",
+   "ts": 1797903557,
+   "url": "https://www.olx.pt/d/anuncio/fechadura-de-segurana-e-trancas-IDJxTve.html"
   },
   "olx.pt:673054354": {
    "status": "reject:price under 500 EUR (parts)",
