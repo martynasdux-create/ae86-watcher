@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 228,
+   "empty": 229,
    "fails": 0
   },
   "bazos.cz": {
@@ -4461,6 +4461,12 @@
    "ts": 1797932574,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hose-leggings-c-a-86/3605541646-22-2904"
   },
+  "kleinanzeigen:3605780492": {
+   "status": "reject:no AE86 keyword",
+   "title": "Edelstahl Spülbecken mit Wasserhahn",
+   "ts": 1797950557,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/edelstahl-spuelbecken-mit-wasserhahn/3605780492-86-1066"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -7329,6 +7335,12 @@
    "ts": 1797939350,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479671540-toyota-corolla-1-8-hybrid-comfort"
   },
+  "marktplaats:m2479745787": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "VW Golf 6 Aircoleiding (1K0820721AE)",
+   "ts": 1797950572,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/airco-en-verwarming/m2479745787-vw-golf-6-aircoleiding-1k0820721ae"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -8696,6 +8708,12 @@
    "title": "Felgi Japan Racing Flow Form SL03 19\" 20\" Matt Bronze",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/felgi-japan-racing-flow-form-sl03-19-20-matt-bronze-CID5-ID1awslh.html"
+  },
+  "olx.pl:1071557555": {
+   "status": "reject:model car / merchandise",
+   "title": "Kolekcja odpakowanych modeli Hot Wheels Premium",
+   "ts": 1797950594,
+   "url": "https://www.olx.pl/d/oferta/kolekcja-odpakowanych-modeli-hot-wheels-premium-CID4042-ID1av94n.html"
   },
   "olx.pl:1071592314": {
    "status": "reject:price under 500 EUR (parts)",
@@ -15021,6 +15039,12 @@
    "ts": 1797104810,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-8-hybrid-comfort-p-sport-financiamento-disponvel-IDJLdyt.html"
   },
+  "olx.pt:676194378": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 2008 PureTech 130 EAT8 Allure",
+   "ts": 1797950613,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-2008-puretech-130-eat8-allure-IDJLf2V.html"
+  },
   "olx.pt:676196122": {
    "status": "reject:price over 12000 EUR",
    "title": "Toyota Corolla 1.8 Hybrid Comfort+P.Sport",
@@ -15260,6 +15284,12 @@
    "title": "Trotinetes impecável",
    "ts": 1797939392,
    "url": "https://www.olx.pt/d/anuncio/trotinetes-impecvel-IDJLONT.html"
+  },
+  "olx.pt:676334852": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Caixa De Velocidades PEUGEOT 3008 (2018-) P84 Peugeot 3008 allure 20EA60",
+   "ts": 1797950613,
+   "url": "https://www.olx.pt/d/anuncio/caixa-de-velocidades-peugeot-3008-2018-p84-peugeot-3008-allure-20ea60-IDJLPAE.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
