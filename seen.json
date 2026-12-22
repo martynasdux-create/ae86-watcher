@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 230,
+   "empty": 231,
    "fails": 0
   },
   "bazos.cz": {
@@ -7353,6 +7353,12 @@
    "ts": 1797954043,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479769373-toyota-corolla-touring-sports-1-8-122pk-hybrid-business-stoe"
   },
+  "marktplaats:m2479790539": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Dynamic",
+   "ts": 1797957677,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479790539-toyota-corolla-touring-sports-1-8-hybrid-dynamic"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -10551,6 +10557,12 @@
    "ts": 1797881935,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-corolla-hot-wheels-CID88-ID1dOFFG.html"
   },
+  "olx.pl:1120414973": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno (uszkodzony blister)",
+   "ts": 1797957702,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-uszkodzony-blister-CID88-ID1dP97f.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -11588,6 +11600,12 @@
    "title": "Kit Embraiagem EXEDY STAGE1 Toyota AE86 Twincam 16V MX5 Mazda NB NC NA",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/kit-embraiagem-exedy-stage1-toyota-ae86-twincam-16v-mx5-mazda-nb-nc-na-IDHOpmg.html"
+  },
+  "olx.pt:647929060": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Panasonic Lumix DMC-FZ200 impecável",
+   "ts": 1797957722,
+   "url": "https://www.olx.pt/d/anuncio/panasonic-lumix-dmc-fz200-impecvel-IDHQDVI.html"
   },
   "olx.pt:647972413": {
    "status": "reject:price under 500 EUR (parts)",
@@ -15165,6 +15183,12 @@
    "ts": 1797344444,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-2t-comfort-p-sport-IDJLpkj.html"
   },
+  "olx.pt:676235170": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Airbag Volante AUDI A4 B6 8E 8E0 880 201 L (e 8E0 880 201 T)",
+   "ts": 1797957722,
+   "url": "https://www.olx.pt/d/anuncio/airbag-volante-audi-a4-b6-8e-8e0-880-201-l-e-8e0-880-201-t-IDJLpES.html"
+  },
   "olx.pt:676235325": {
    "status": "reject:no AE86 keyword",
    "title": "Mini Clubman cooper D",
@@ -18309,6 +18333,12 @@
    "ts": 1797173115,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/strampler-gr-ca-50-56-1635105250/"
   },
+  "willhaben.at:1635171025": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Jeanshose",
+   "ts": 1797957753,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-jeanshose-1635171025/"
+  },
   "willhaben.at:1639646029": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Gewandpaket Größe 80",
@@ -18836,6 +18866,12 @@
    "title": "Buben Jogging Hosen",
    "ts": 1797926372,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/buben-jogging-hosen-2038014101/"
+  },
+  "willhaben.at:2038106634": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Hose",
+   "ts": 1797957753,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-hose-2038106634/"
   },
   "willhaben.at:2040707775": {
    "status": "reject:price under 500 EUR (parts)",
