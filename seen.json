@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 233,
+   "empty": 234,
    "fails": 0
   },
   "bazos.cz": {
@@ -4479,6 +4479,12 @@
    "ts": 1797950557,
    "url": "https://www.kleinanzeigen.de/s-anzeige/edelstahl-spuelbecken-mit-wasserhahn/3605780492-86-1066"
   },
+  "kleinanzeigen:3606016353": {
+   "status": "reject:no AE86 keyword",
+   "title": "LG 86NANO81T6A 86 Zoll 120Hz NanoCell 4K Ultra HD SMART TV 218 cm",
+   "ts": 1797968605,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lg-86nano81t6a-86-zoll-120hz-nanocell-4k-ultra-hd-smart-tv-218-cm/3606016353-175-6805"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -7370,6 +7376,24 @@
    "title": "Diverse 1/64 Nissan Mazda Honda Toyota Skyline Civic",
    "ts": 1797964753,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479825315-diverse-1-64-nissan-mazda-honda-toyota-skyline-civic"
+  },
+  "marktplaats:m2479826459": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Business Intro ACC Stoelv Keyless",
+   "ts": 1797968619,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479826459-toyota-corolla-1-8-hybrid-business-intro-acc-stoelv-keyless"
+  },
+  "marktplaats:m2479844829": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Team Transport Toyota AE86 Trueno & Fleet Street",
+   "ts": 1797968619,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479844829-hot-wheels-team-transport-toyota-ae86-trueno-fleet-street"
+  },
+  "marktplaats:m2479845702": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Car Culture Team Transport 1972 Toyota Corolla",
+   "ts": 1797968619,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479845702-hot-wheels-car-culture-team-transport-1972-toyota-corolla"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
