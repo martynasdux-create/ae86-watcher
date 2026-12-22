@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 222,
+   "empty": 223,
    "fails": 0
   },
   "bazos.cz": {
@@ -15147,6 +15147,12 @@
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/2-distantieri-toyota-gt86-celica-avensis-corolla-auris-prius-lexus-IDbOIPq.html"
   },
+  "olx.ro:196830670": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "USB hărți navigatie 2026 Toyota Auris Avensis Corolla CH-R RAV4 Hilux",
+   "ts": 1797929486,
+   "url": "https://www.olx.ro/d/oferta/usb-harti-navigatie-2026-toyota-auris-avensis-corolla-ch-r-rav4-hilux-IDdjSEe.html"
+  },
   "olx.ro:219542610": {
    "status": "reject:generic Corolla without a 1983-1987 year",
    "title": "Jante R18 nichelate / cromate  5 × 114.3",
@@ -17709,6 +17715,12 @@
    "ts": 1797867815,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/t-shirt-minnie-maus-kurzarm-mehrere-farben-gr-86-1340467559/"
   },
+  "willhaben.at:1343479441": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "kurze Latzhose, Mickey Mouse, Gr. 86, mit Knopfleiste an den Beinen",
+   "ts": 1797929531,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kurze-latzhose-mickey-mouse-gr-86-mit-knopfleiste-an-den-beinen-1343479441/"
+  },
   "willhaben.at:1346845911": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "ELM327 V2.1 - OBDII Auto Bluetooth Diagnoseschnittstelle / Interface Scanner Tool für Windows und Android",
@@ -17840,6 +17852,12 @@
    "title": "Übergangsjacke Gr.86 C&A",
    "ts": 1797625769,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacke-gr-86-c-a-1441060057/"
+  },
+  "willhaben.at:1447696010": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels HATCHBACKS: TOYOTA AE86 SPRINGER TRUENO - 1/5 - NEU & OVP",
+   "ts": 1797929531,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-hatchbacks-toyota-ae86-springer-trueno-1-5-neu-ovp-1447696010/"
   },
   "willhaben.at:1458897104": {
    "status": "reject:price under 500 EUR (parts)",
@@ -18345,6 +18363,12 @@
    "ts": 1797799971,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/petit-bateau-jacke-1843478650/"
   },
+  "willhaben.at:1846781871": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Set weiches Langarmshirt und Hosen C&A 86",
+   "ts": 1797929531,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/set-weiches-langarmshirt-und-hosen-c-a-86-1846781871/"
+  },
   "willhaben.at:1851031107": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hotwheels Toyota AE 86 Trueno",
@@ -18722,6 +18746,12 @@
    "title": "Kinder Kaputzen-Jacke mit Zippverschluss 2 Taschen aufgenäht 1973 rot Gr.86/92",
    "ts": 1797344475,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-kaputzen-jacke-mit-zippverschluss-2-taschen-aufgenaeht-1973-rot-gr-86-92-2123579683/"
+  },
+  "willhaben.at:2125468020": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2x Scheibenwischer alca START 560mm / 22 Zoll - Neu & OVP",
+   "ts": 1797929531,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2x-scheibenwischer-alca-start-560mm-22-zoll-neu-ovp-2125468020/"
   },
   "willhaben.at:2125673179": {
    "status": "reject:price under 500 EUR (parts)",
