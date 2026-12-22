@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 219,
+   "empty": 220,
    "fails": 0
   },
   "bazos.cz": {
@@ -18033,6 +18033,12 @@
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kurze-hosen-gestreift-groesse-86-1612881958/"
   },
+  "willhaben.at:1614775487": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "3 T Shirts zusammen 6 EUR Gr 86 92 kurzärmelig Nr 147",
+   "ts": 1797918231,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/3-t-shirts-zusammen-6-eur-gr-86-92-kurzaermelig-nr-147-1614775487/"
+  },
   "willhaben.at:1620155181": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Weihnachts Pullover",
@@ -19028,6 +19034,12 @@
    "title": "Winterjacke",
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-940593191/"
+  },
+  "willhaben.at:954060741": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Babyjacke",
+   "ts": 1797918231,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/babyjacke-954060741/"
   },
   "willhaben.at:955904442": {
    "status": "reject:price under 500 EUR (parts)",
