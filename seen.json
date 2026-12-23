@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 245,
+   "empty": 246,
    "fails": 0
   },
   "bazos.cz": {
@@ -4497,6 +4497,12 @@
    "ts": 1797980449,
    "url": "https://www.kleinanzeigen.de/s-anzeige/ae86-pro-max-gps-drohne-3-akkus-/3606063658-23-7478"
   },
+  "kleinanzeigen:3606147304": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla AE86 Levin 1.6 4age (Oldtimer)",
+   "ts": 1798008614,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-ae86-levin-1-6-4age-oldtimer-/3606147304-216-20552"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -7425,6 +7431,12 @@
    "ts": 1797968619,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2479845702-hot-wheels-car-culture-team-transport-1972-toyota-corolla"
   },
+  "marktplaats:m2479902271": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid GR SPORT Navi | Cam",
+   "ts": 1798008628,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479902271-toyota-corolla-touring-sports-1-8-hybrid-gr-sport-navi-cam"
+  },
   "marktplaats:m2479907247": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Folder Toyota Corolla Sportswagon 1977",
@@ -8624,6 +8636,12 @@
    "title": "Toyota AE86 Sprinter Trueno Hot Wheels 2022 r. 17/250 HCV01 nr1715",
    "ts": 1797939371,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-2022-r-17-250-hcv01-nr1715-CID88-ID19axEH.html"
+  },
+  "olx.pl:1051672970": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ford Transit MK4 Zbiorniczek Wyrównawczy Płynu Chłodniczego",
+   "ts": 1798008649,
+   "url": "https://www.olx.pl/d/oferta/ford-transit-mk4-zbiorniczek-wyrownawczy-plynu-chlodniczego-CID5-ID19aIbg.html"
   },
   "olx.pl:1051890143": {
    "status": "reject:generic Corolla without a 1983-1987 year",
@@ -18194,6 +18212,12 @@
    "title": "Hobby - Das Magazin der Technik - verschiedene Zeitschriften bis 1976",
    "ts": 1797095500,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hobby-das-magazin-der-technik-verschiedene-zeitschriften-bis-1976-1391152424/"
+  },
+  "willhaben.at:1399206996": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Reichsthaler",
+   "ts": 1798008698,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/reichsthaler-1399206996/"
   },
   "willhaben.at:1406811105": {
    "status": "reject:price under 500 EUR (parts)",
