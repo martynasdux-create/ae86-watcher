@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 262,
+   "empty": 263,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,7 +189,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -19321,6 +19321,12 @@
    "title": "4 Pullover Jungs 80",
    "ts": 1797112920,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/4-pullover-jungs-80-1940938764/"
+  },
+  "willhaben.at:1941515077": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Disney Minnie Mouse Set 2-teilig C&A Gr. 86 (12-18 Monate) - Shirt & Shorts",
+   "ts": 1798067291,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/disney-minnie-mouse-set-2-teilig-c-a-gr-86-12-18-monate-shirt-shorts-1941515077/"
   },
   "willhaben.at:1946022984": {
    "status": "reject:price under 500 EUR (parts)",
