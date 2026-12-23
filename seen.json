@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 257,
+   "empty": 258,
    "fails": 0
   },
   "bazos.cz": {
@@ -188,8 +188,9 @@
    "fails": 0
   },
   "jofogas.hu": {
-   "alerted": false,
-   "fails": 2
+   "alerted": true,
+   "fails": 3,
+   "retry_at": 1798062046.5036194
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -12458,6 +12459,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trein-plano-criana-IDIUcgj.html"
   },
+  "olx.pt:663601288": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mala ferramenta Toyota",
+   "ts": 1798051227,
+   "url": "https://www.olx.pt/d/anuncio/mala-ferramenta-toyota-IDIUp0A.html"
+  },
   "olx.pt:664115759": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Livros e Revistas de BD, Schtroumpf de Paul Gillon",
@@ -15781,6 +15788,12 @@
    "title": "Trotinete criança bom estado",
    "ts": 1798040506,
    "url": "https://www.olx.pt/d/anuncio/trotinete-criana-bom-estado-IDJLUzM.html"
+  },
+  "olx.pt:676356674": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Active",
+   "ts": 1798051227,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-active-IDJLWgC.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
