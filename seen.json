@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 246,
+   "empty": 247,
    "fails": 0
   },
   "bazos.cz": {
@@ -7239,6 +7239,12 @@
    "ts": 1797777732,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2479030401-toyota-corolla-cross-full-led-koplamp-alles-leverbaar"
   },
+  "marktplaats:m2479044314": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Business Plus | App",
+   "ts": 1798012727,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479044314-toyota-corolla-touring-sports-1-8-hybrid-business-plus-app"
+  },
   "marktplaats:m2479145350": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Touch 2 / Go / Go Plus– 2026 Europa Navigatie Update",
@@ -9411,6 +9417,12 @@
    "ts": 1797846645,
    "url": "https://www.olx.pl/d/oferta/toyota-trueno-ae86-hot-wheels-premium-z-protektorem-CID88-ID1cr7YP.html"
   },
+  "olx.pl:1100407225": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels toyota ae86 sprinter trueno fioletowy",
+   "ts": 1798012747,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-fioletowy-CID88-ID1ctcbD.html"
+  },
   "olx.pl:1100616934": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla 2017",
@@ -10010,6 +10022,12 @@
    "title": "Hot Wheels Elite64 Toyota Corolla Levin (AE86) Custom",
    "ts": 1797493931,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-elite64-toyota-corolla-levin-ae86-custom-CID88-ID1diKpB.html"
+  },
+  "olx.pl:1112829160": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Wynajem długoterminowy samochodów Warszawa | Premium i Sportowe",
+   "ts": 1798012747,
+   "url": "https://www.olx.pl/d/oferta/wynajem-dlugoterminowy-samochodow-warszawa-premium-i-sportowe-CID3018-ID1djjHq.html"
   },
   "olx.pl:1113150737": {
    "status": "reject:no AE86 keyword",
@@ -15057,6 +15075,18 @@
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/piscas-frontais-audi-80-86-96-IDJKPzq.html"
   },
+  "olx.pt:676096449": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PISCAS FRONTAIS AUDI 80 86-96",
+   "ts": 1798012770,
+   "url": "https://www.olx.pt/d/anuncio/piscas-frontais-audi-80-86-96-IDJKPzr.html"
+  },
+  "olx.pt:676096450": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PISCAS FRONTAIS AUDI 80 86-96",
+   "ts": 1798012770,
+   "url": "https://www.olx.pt/d/anuncio/piscas-frontais-audi-80-86-96-IDJKPzs.html"
+  },
   "olx.pt:676096451": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "PISCAS FRONTAIS AUDI 80 86-96",
@@ -18699,6 +18729,12 @@
    "ts": 1797235447,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/black-friday-woche-10-auf-alles-passgenauer-ladekantenschutz-und-einstiegsleisten-aus-edelstahl-oder-carbon-ab-39-99-175634290/"
   },
+  "willhaben.at:1760735381": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Marderschutz Kunagone natürlicher wirksamer Schutz gegen Marder & Wildtiere Marderabwehr Marder Stop Anti Marder Schreck",
+   "ts": 1798012803,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/marderschutz-kunagone-natuerlicher-wirksamer-schutz-gegen-marder-wildtiere-marderabwehr-marder-stop-anti-marder-schreck-fuer-auto-motorrad-camping-dachboden-keller-haus-carport-naturprodukt-1760735381/"
+  },
   "willhaben.at:1761021690": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "kleid c&a gr 86",
@@ -19335,6 +19371,12 @@
    "ts": 1797173115,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/voll-ladekantenschutz-hochwertig-und-perfekt-passgenau-mit-abkantung-aus-abs-kunststoff-in-oem-qualitaet-sofort-erhaeltlich-fuer-ueber-600-fahrzeugtypen-ab-62-95-465466112/"
   },
+  "willhaben.at:465466474": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "RIMBLADES Original UNIVERSAL FELGENSCHUTZ für Alu Felgen bis 24 Zoll Felgenrandaufkleber 9 FARBEN Felgenhornschutz Felge",
+   "ts": 1798012803,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/rimblades-original-universal-felgenschutz-fuer-alu-felgen-bis-24-zoll-felgenrandaufkleber-9-farben-felgenhornschutz-felgenstyling-alu-felgen-schutzring-ab-59-95-465466474/"
+  },
   "willhaben.at:465495603": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "BLACK FRIDAY RABATT -10% auf ALLES!! Passgenaue EVA Fußmattenset oder Kofferraumwannen um nur 69,99 €",
@@ -19346,6 +19388,12 @@
    "title": "Aroba Design Passform Gummi Fußmatten mit Rand, passgenau in bester Qualität, größte Auswahl für fast alle Fahrzeuge, au",
    "ts": 1797331157,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/aroba-design-passform-gummi-fussmatten-mit-rand-passgenau-in-bester-qualitaet-groesste-auswahl-fuer-fast-alle-fahrzeuge-aus-hochwertigem-oeko-material-gummimatten-automatten-ab-29-95-466361778/"
+  },
+  "willhaben.at:466361891": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2X Premium Auto Kennzeichenhalter 100% EDELSTAHL SCHWARZ POLIERT (BLACK CHROME) für Österreich Kennzeichen (520MM X 120M",
+   "ts": 1798012803,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2x-premium-auto-kennzeichenhalter-100-edelstahl-schwarz-poliert-black-chrome-fuer-oesterreich-kennzeichen-520mm-x-120mm-nummernschildhalter-kennzeichenhalterung-inox-v2a-rostfreier-stahl-466361891/"
   },
   "willhaben.at:466361964": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19382,6 +19430,18 @@
    "title": "BLACK FRIDAY RABATT -10% auf ALLES!! Car Bags / Kjust Reisetaschen Set - Passgenaue Reisetaschen ab 199,99 €",
    "ts": 1797235447,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/black-friday-rabatt-10-auf-alles-car-bags-kjust-reisetaschen-set-passgenaue-reisetaschen-ab-199-99-683794136/"
+  },
+  "willhaben.at:691789286": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Original All-Fit Lip Kit Universal Spoilerlippe, die Langlebigste Spoiler Lippe zum ankleben und anschrauben, Tuning Fro",
+   "ts": 1798012803,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/original-all-fit-lip-kit-universal-spoilerlippe-die-langlebigste-spoiler-lippe-zum-ankleben-und-anschrauben-tuning-frontspoiler-gummilippe-3m-2-7m-farbe-schwarz-verschiedene-groessen-ab-69-95-691789286/"
+  },
+  "willhaben.at:691799201": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aroba EVOII Premium Hagelschutz Auto Hagelschutzdecke Hagelschutzgarage Hagelabdeckung Autogarage Vollgarage Abdeckplane",
+   "ts": 1798012803,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/aroba-evoii-premium-hagelschutz-auto-hagelschutzdecke-hagelschutzgarage-hagelabdeckung-autogarage-vollgarage-abdeckplane-die-ideale-hagelschutzplane-verschiedene-groessen-691799201/"
   },
   "willhaben.at:784065615": {
    "status": "reject:price under 500 EUR (parts)",
