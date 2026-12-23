@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 251,
+   "empty": 252,
    "fails": 0
   },
   "bazos.cz": {
@@ -7485,6 +7485,12 @@
    "ts": 1798015968,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2479938186-voorbumper-onderbumper-spoiler-toyota-corolla-52129-02010"
   },
+  "marktplaats:m2479994969": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Motor Klassiek 8 2025 Mercedes-Benz 280 GE, Ginetta G33",
+   "ts": 1798029930,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2479994969-auto-motor-klassiek-8-2025-mercedes-benz-280-ge-ginetta-g33"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -9339,6 +9345,12 @@
    "ts": 1797622718,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-autko-resorak-toyota-ae86-sprinter-trueno-edycja-2026r-CID88-ID1bX5WJ.html"
   },
+  "olx.pl:1093751241": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno - idealny!",
+   "ts": 1798029952,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-idealny-CID88-ID1c1gF3.html"
+  },
   "olx.pl:1094062677": {
    "status": "reject:price over 12000 EUR",
    "title": "Ford Mustang 5.0 V8 420 KM ! BDB STAN ! 2013r ! Warszawa",
@@ -11115,6 +11127,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/felgi-r17-5x114-3-jeep-compass-i-1-liberty-i-1-kia-sportage-iii-ql-CID5-IDTZmHw.html"
   },
+  "olx.pl:829108727": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Figurka Burnout Fortnite Funko Pop",
+   "ts": 1798029952,
+   "url": "https://www.olx.pl/d/oferta/figurka-burnout-fortnite-funko-pop-CID88-IDU6R3p.html"
+  },
   "olx.pl:835805698": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "MITSUBISHI COLT LANCER GALANT SAPPORO STARION CARISMA SIGMA 3000GT SPACE WAGON EV0 PAJERO NAKRĘTKI NAKRĘTKA FELG ALUMINI",
@@ -11522,6 +11540,12 @@
    "title": "Gwint gwintowane BC Racing Toyota Supra MR2 Celica Corolla Yaris GR86",
    "ts": 1797600538,
    "url": "https://www.olx.pl/d/oferta/gwint-gwintowane-bc-racing-toyota-supra-mr2-celica-corolla-yaris-gr86-CID5-ID15zKSV.html"
+  },
+  "olx.pl:999389442": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zderzak tył tylni Toyota Corolla kombi 4 Pdc E210 E21 5215902080 52159-02080 19&gt;",
+   "ts": 1798029952,
+   "url": "https://www.olx.pl/d/oferta/zderzak-tyl-tylni-toyota-corolla-kombi-4-pdc-e210-e21-5215902080-52159-02080-19-ampgt-CID5-ID15DkQy.html"
   },
   "olx.pt:443805865": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13364,6 +13388,12 @@
    "title": "Initial D AE86 Trueno Tomica Premium Drift Turn Stage",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/initial-d-ae86-trueno-tomica-premium-drift-turn-stage-IDJq8MQ.html"
+  },
+  "olx.pt:671184350": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Travagem e46  e Z4",
+   "ts": 1798029972,
+   "url": "https://www.olx.pt/d/anuncio/travagem-e46-e-z4-IDJqdI2.html"
   },
   "olx.pt:671211994": {
    "status": "reject:price over 12000 EUR",
@@ -16202,6 +16232,12 @@
    "title": "Volkswagen T-Roc Primul Proprietar,Import Germania VW",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/volkswagen-t-roc-primul-proprietar-import-germania-vw-IDkRKXL.html"
+  },
+  "olx.ro:308454583": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tavite portbagaj speciale pentru orice model",
+   "ts": 1798029958,
+   "url": "https://www.olx.ro/d/oferta/tavite-portbagaj-speciale-pentru-orice-model-IDkSf7W.html"
   },
   "olx.ro:308648142": {
    "status": "reject:price under 500 EUR (parts)",
