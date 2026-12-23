@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 253,
+   "empty": 254,
    "fails": 0
   },
   "bazos.cz": {
@@ -4526,6 +4526,12 @@
    "title": "Toyota Corolla AE86 Levin 1.6 4age (Oldtimer)",
    "ts": 1798008614,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-ae86-levin-1-6-4age-oldtimer-/3606147304-216-20552"
+  },
+  "kleinanzeigen:3606433734": {
+   "status": "reject:model car / merchandise",
+   "title": "CaDA Toyota AE86  Set C61024W",
+   "ts": 1798037071,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/cada-toyota-ae86-set-c61024w/3606433734-23-5490"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -10791,6 +10797,12 @@
    "ts": 1797980486,
    "url": "https://www.olx.pl/d/oferta/klocki-cada-toyota-ae86-z-pilotem-do-sterowania-initial-d-nr-c51086w-CID88-ID1dPkVu.html"
   },
+  "olx.pl:1120511740": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hulajnoga elektryczna Volteno Street Vibe 1200",
+   "ts": 1798037108,
+   "url": "https://www.olx.pl/d/oferta/hulajnoga-elektryczna-volteno-street-vibe-1200-CID767-ID1dPyi0.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -11355,6 +11367,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID114o7M.html"
   },
+  "olx.pl:932753362": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Rower GT Karakoram 4,0. MTB, rama aluminiowa, rozmiar L, koła 29\"",
+   "ts": 1798037108,
+   "url": "https://www.olx.pl/d/oferta/rower-gt-karakoram-4-0-mtb-rama-aluminiowa-rozmiar-l-kola-29-CID767-ID117JL4.html"
+  },
   "olx.pl:933541999": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Słuchawki TECNO True 1",
@@ -11912,6 +11930,12 @@
    "title": "Aparelho de soldar",
    "ts": 1797372247,
    "url": "https://www.olx.pt/d/anuncio/aparelho-de-soldar-IDHZhFM.html"
+  },
+  "olx.pt:650304588": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "The DC-8 Series Sixty... Excellence Through Evolution",
+   "ts": 1798037130,
+   "url": "https://www.olx.pt/d/anuncio/the-dc-8-series-sixty-excellence-through-evolution-IDI0BWG.html"
   },
   "olx.pt:650356464": {
    "status": "reject:price under 500 EUR (parts)",
