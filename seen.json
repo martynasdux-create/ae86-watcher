@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 252,
+   "empty": 253,
    "fails": 0
   },
   "bazos.cz": {
@@ -4496,6 +4496,12 @@
    "title": "Hose / Leggings  c&a 86",
    "ts": 1797932574,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hose-leggings-c-a-86/3605541646-22-2904"
+  },
+  "kleinanzeigen:3605748644": {
+   "status": "reject:no AE86 keyword",
+   "title": "Edelstahl Spülbecken 86cm x 43cm neu",
+   "ts": 1798033942,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/edelstahl-spuelbecken-86cm-x-43cm-neu/3605748644-86-2315"
   },
   "kleinanzeigen:3605780492": {
    "status": "reject:no AE86 keyword",
@@ -9249,6 +9255,24 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/kurtyna-powietrzna-volteno-life-energy-vo0443-CID99-ID1bzEQV.html"
   },
+  "olx.pl:1087523330": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Trueno AE86 ADVAN Hot Wheels Premium",
+   "ts": 1798033985,
+   "url": "https://www.olx.pl/d/oferta/toyota-trueno-ae86-advan-hot-wheels-premium-CID88-ID1bB8uS.html"
+  },
+  "olx.pl:1087523667": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota Trueno AE86 Fast & Furious Premium",
+   "ts": 1798033985,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-trueno-ae86-fast-furious-premium-CID88-ID1bB8Aj.html"
+  },
+  "olx.pl:1087524906": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Slide Street Toyota Trueno AE86 Premium",
+   "ts": 1798033985,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-slide-street-toyota-trueno-ae86-premium-CID88-ID1bB8Ui.html"
+  },
   "olx.pl:1087969938": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "klamka klapy tylnych drzwi ford transit 86-00",
@@ -9488,6 +9512,12 @@
    "title": "Hot wheels toyota ae86 sprinter trueno fioletowy",
    "ts": 1798012747,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-fioletowy-CID88-ID1ctcbD.html"
+  },
+  "olx.pl:1100491236": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kaido house toyota ae86 sprinter trueno advan",
+   "ts": 1798033985,
+   "url": "https://www.olx.pl/d/oferta/kaido-house-toyota-ae86-sprinter-trueno-advan-CID88-ID1cty2E.html"
   },
   "olx.pl:1100616934": {
    "status": "reject:no AE86 keyword",
