@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 243,
+   "empty": 244,
    "fails": 0
   },
   "bazos.cz": {
@@ -18146,6 +18146,12 @@
    "title": "Vordere Bremsklötze für Toyota",
    "ts": 1797411000,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/vordere-bremskloetze-fuer-toyota-1370213550/"
+  },
+  "willhaben.at:1377933247": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "1993 VW Golf Variant GL 90PS Ford Escort Ghia Turnier 105PS Honda Prelude 1984 Mazda MX-5 1.8i 130PS Opel Vectra Turbo 4",
+   "ts": 1798001192,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/1993-vw-golf-variant-gl-90ps-ford-escort-ghia-turnier-105ps-honda-prelude-1984-mazda-mx-5-1-8i-130ps-opel-vectra-turbo-4x4-204ps-bmw-316i-102ps-honda-accord-2-3i-sr-158ps-peugeot-306-xr-dt-90ps-audi-80-1-6e-100ps-opel-astra-caravan-club-1-6-si-100ps-1377933247/"
   },
   "willhaben.at:1379479681": {
    "status": "reject:price under 500 EUR (parts)",
