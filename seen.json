@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 248,
+   "empty": 249,
    "fails": 0
   },
   "bazos.cz": {
@@ -10064,6 +10064,12 @@
    "title": "Toyota AE86 sprinter trueno Hot Wheels Mainline",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-mainline-CID88-ID1dlkyZ.html"
+  },
+  "olx.pl:1113356345": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "kolumny DALI Zensor 5 + wzmacniacz Denon PMA-710AE + kable w cenie!",
+   "ts": 1798019061,
+   "url": "https://www.olx.pl/d/oferta/kolumny-dali-zensor-5-wzmacniacz-denon-pma-710ae-kable-w-cenie-CID99-ID1dlvQp.html"
   },
   "olx.pl:1113524481": {
    "status": "reject:no AE86 keyword",
