@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 238,
+   "empty": 239,
    "fails": 0
   },
   "bazos.cz": {
@@ -12171,6 +12171,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-ae86-sprinter-trueno-hot-wheels-rodas-de-borracha-IDITlhT.html"
   },
+  "olx.pt:663410252": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Ae-86 corolla hot wheels",
+   "ts": 1797984043,
+   "url": "https://www.olx.pt/d/anuncio/toyota-ae-86-corolla-hot-wheels-IDITBjm.html"
+  },
   "olx.pt:663537768": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Motor eléctrico 12/24v",
@@ -15740,6 +15746,12 @@
    "title": "Macheta Toyota AE-86 scara 1:32",
    "ts": 1797616742,
    "url": "https://www.olx.ro/d/oferta/macheta-toyota-ae-86-scara-132-IDkwoqC.html"
+  },
+  "olx.ro:303301126": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Scuturi plastic aparare",
+   "ts": 1797984027,
+   "url": "https://www.olx.ro/d/oferta/scuturi-plastic-aparare-IDkvCtE.html"
   },
   "olx.ro:304103666": {
    "status": "reject:price under 500 EUR (parts)",
