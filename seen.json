@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 259,
+   "empty": 260,
    "fails": 0
   },
   "bazos.cz": {
@@ -7539,6 +7539,12 @@
    "ts": 1798029930,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2479994969-auto-motor-klassiek-8-2025-mercedes-benz-280-ge-ginetta-g33"
   },
+  "marktplaats:m2480013278": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 2.0 Hybrid GR-Sport Plus | Tre",
+   "ts": 1798057830,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480013278-toyota-corolla-touring-sports-2-0-hybrid-gr-sport-plus-tre"
+  },
   "marktplaats:m2480092098": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Ottomobile Toyota AE86 Sprinter Trueno 1/1500 1:18 Nieuw",
@@ -13538,6 +13544,12 @@
    "title": "Travagem e46  e Z4",
    "ts": 1798029972,
    "url": "https://www.olx.pt/d/anuncio/travagem-e46-e-z4-IDJqdI2.html"
+  },
+  "olx.pt:671195689": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Apito ASP - novo",
+   "ts": 1798057870,
+   "url": "https://www.olx.pt/d/anuncio/apito-asp-novo-IDJqgEW.html"
   },
   "olx.pt:671211994": {
    "status": "reject:price over 12000 EUR",
@@ -19946,6 +19958,12 @@
    "title": "Mädchen Kleider 2 Guess, H&M , C&A Gr 86/92",
    "ts": 1797665154,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-kleider-2-guess-h-m-c-a-gr-86-92-897543253/"
+  },
+  "willhaben.at:898463298": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Latzhose mit T-Shirt",
+   "ts": 1798057903,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/latzhose-mit-t-shirt-898463298/"
   },
   "willhaben.at:900375445": {
    "status": "reject:price under 500 EUR (parts)",
