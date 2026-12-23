@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 258,
+   "empty": 259,
    "fails": 0
   },
   "bazos.cz": {
@@ -1761,6 +1761,12 @@
    "ts": 1798016036,
    "url": "https://auto.bazos.cz/inzerat/228086066/toyota-corolla-gti-ae92-originalni-rafky.php"
   },
+  "bazos.cz:228101005": {
+   "status": "reject:no AE86 keyword",
+   "title": "Nissan Pulsar NX SR20DE",
+   "ts": 1798054930,
+   "url": "https://auto.bazos.cz/inzerat/228101005/nissan-pulsar-nx-sr20de.php"
+  },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
    "title": "Honda civic ep3 Type-R",
@@ -1886,6 +1892,12 @@
    "title": "Vzduchový filter Japanparts FA-283S",
    "ts": 1797767906,
    "url": "https://auto.bazos.sk/inzerat/198687869/vzduchovy-filter-japanparts-fa-283s.php"
+  },
+  "bazos.sk:198786824": {
+   "status": "reject:no AE86 keyword",
+   "title": "Nissan Pulsar NX SR20DE",
+   "ts": 1798054936,
+   "url": "https://auto.bazos.sk/inzerat/198786824/nissan-pulsar-nx-sr20de.php"
   },
   "blocket.se:20758036": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9014,6 +9026,12 @@
    "title": "pokrowce samochodowe na fotele uniwersalne ekoskóra alkantara gt",
    "ts": 1797173060,
    "url": "https://www.olx.pl/d/oferta/pokrowce-samochodowe-na-fotele-uniwersalne-ekoskora-alkantara-gt-CID5-ID1aEYMD.html"
+  },
+  "olx.pl:1073772071": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Corolla",
+   "ts": 1798054883,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-corolla-CID88-ID1aFran.html"
   },
   "olx.pl:1074089262": {
    "status": "reject:price under 500 EUR (parts)",
