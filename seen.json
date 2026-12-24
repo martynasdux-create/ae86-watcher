@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 276,
+   "empty": 277,
    "fails": 0
   },
   "bazos.cz": {
@@ -13617,11 +13617,23 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/bicicleta-de-treino-IDJo13D.html"
   },
+  "olx.pt:670744280": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aileron Traseiro BMW Série 7 E65 E66 (2001 a 2008)",
+   "ts": 1798120422,
+   "url": "https://www.olx.pt/d/anuncio/aileron-traseiro-bmw-srie-7-e65-e66-2001-a-2008-IDJone8.html"
+  },
   "olx.pt:670744387": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Aileron de Teto Audi A3 8Y Sportback (2021 em diante)",
    "ts": 1798105510,
    "url": "https://www.olx.pt/d/anuncio/aileron-de-teto-audi-a3-8y-sportback-2021-em-diante-IDJonfR.html"
+  },
+  "olx.pt:670744517": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Estribos BMW X1 E84 (2009 a 2014)",
+   "ts": 1798120422,
+   "url": "https://www.olx.pt/d/anuncio/estribos-bmw-x1-e84-2009-a-2014-IDJonhX.html"
   },
   "olx.pt:670744852": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19892,6 +19904,12 @@
    "title": "Mercedes W210, NEUER Sicherheitsgurt A21086051859A86, rechts hinten",
    "ts": 1797830976,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mercedes-w210-neuer-sicherheitsgurt-a21086051859a86-rechts-hinten-2142617655/"
+  },
+  "willhaben.at:2144010271": {
+   "status": "reject:parts listing",
+   "title": "Felgen Oz Racing/ MSW",
+   "ts": 1798120452,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/felgen-oz-racing-msw-2144010271/"
   },
   "willhaben.at:2146349061": {
    "status": "reject:price under 500 EUR (parts)",
