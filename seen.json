@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 270,
+   "empty": 271,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,7 +189,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -18427,6 +18427,12 @@
    "title": "Weisstanne Softline 15x97 mm, Kl. A",
    "ts": 1797500486,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weisstanne-softline-15x97-mm-kl-a-1227324046/"
+  },
+  "willhaben.at:1229764070": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jacken C&A Mädchen 86",
+   "ts": 1798099199,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jacken-c-a-maedchen-86-1229764070/"
   },
   "willhaben.at:1230991029": {
    "status": "reject:price under 500 EUR (parts)",
