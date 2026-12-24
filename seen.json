@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 280,
+   "empty": 281,
    "fails": 0
   },
   "bazos.cz": {
@@ -7652,6 +7652,12 @@
    "title": "Toyota Corolla Touring Sports Hybrid 140 Dynamic | BTW voert",
    "ts": 1798126820,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480365476-toyota-corolla-touring-sports-hybrid-140-dynamic-btw-voert"
+  },
+  "marktplaats:m2480377547": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TOYOTA COROLLA E210 ACHTERBUMPER PDC ORIGINEEL 5215902D60",
+   "ts": 1798133697,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2480377547-toyota-corolla-e210-achterbumper-pdc-origineel-5215902d60"
   },
   "marktplaats:m2480391705": {
    "status": "reject:price over 12000 EUR",
@@ -18410,6 +18416,12 @@
    "title": "Gelbes Langarmshirt Winnie the Pooh C&A Gr.86",
    "ts": 1797754396,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gelbes-langarmshirt-winnie-the-pooh-c-a-gr-86-1052798251/"
+  },
+  "willhaben.at:1054217381": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Sammlung 14 Stück - Audi BMW Ferrari Mazda Toyota Mercedes - OVP",
+   "ts": 1798133775,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-sammlung-14-stueck-audi-bmw-ferrari-mazda-toyota-mercedes-ovp-1054217381/"
   },
   "willhaben.at:1065635257": {
    "status": "reject:price under 500 EUR (parts)",
