@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 281,
+   "empty": 282,
    "fails": 0
   },
   "bazos.cz": {
@@ -17036,6 +17036,12 @@
    "title": "Toyota Corolla",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/toyota-corolla-IDl8gMt.html"
+  },
+  "olx.ro:312296244": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Amplificator Denon PMA-700 AE",
+   "ts": 1798137330,
+   "url": "https://www.olx.ro/d/oferta/amplificator-denon-pma-700-ae-IDl8mvc.html"
   },
   "olx.ro:312366650": {
    "status": "reject:price over 12000 EUR",
