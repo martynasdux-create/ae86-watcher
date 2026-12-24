@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 284,
+   "empty": 285,
    "fails": 0
   },
   "bazos.cz": {
@@ -19611,6 +19611,12 @@
    "ts": 1797315307,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/3-t-shirts-gr-86-92-im-set-1921708741/"
   },
+  "willhaben.at:1925448916": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen langarm Shirt von C&A Größe 86",
+   "ts": 1798147777,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-langarm-shirt-von-c-a-groesse-86-1925448916/"
+  },
   "willhaben.at:1933626828": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Fast and Furious",
@@ -19790,6 +19796,12 @@
    "title": "Kinder T-Shirt rot Aufdruck Mama Gr 86",
    "ts": 1797722858,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-t-shirt-rot-aufdruck-mama-gr-86-2029383549/"
+  },
+  "willhaben.at:2033519888": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Hose von C&A Größe 86",
+   "ts": 1798147777,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-hose-von-c-a-groesse-86-2033519888/"
   },
   "willhaben.at:2034081603": {
    "status": "reject:price under 500 EUR (parts)",
