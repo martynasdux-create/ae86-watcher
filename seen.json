@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 277,
+   "empty": 278,
    "fails": 0
   },
   "bazos.cz": {
@@ -7641,6 +7641,12 @@
    "ts": 1798112369,
    "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2480297181-repair-manual-engine-toyota-2a-3a-3a-c-4a-4a-c-motor"
   },
+  "marktplaats:m2480359637": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Business Plus/ comp",
+   "ts": 1798123383,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480359637-toyota-corolla-touring-sports-1-8-hybrid-business-plus-comp"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -12536,6 +12542,12 @@
    "title": "Hot WHEELS Premium - Fast & Furious Toyota AE86 Sprinter Trueno",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/hot-wheels-premium-fast-furious-toyota-ae86-sprinter-trueno-IDIQmTB.html"
+  },
+  "olx.pt:662658088": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels e outros - 15 carros",
+   "ts": 1798123427,
+   "url": "https://www.olx.pt/d/anuncio/hot-wheels-e-outros-15-carros-IDIQrDG.html"
   },
   "olx.pt:662790737": {
    "status": "reject:price under 500 EUR (parts)",
