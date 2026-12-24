@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 264,
+   "empty": 265,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,7 +189,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -4747,6 +4747,12 @@
    "title": "VOORRUITEN VOOR ALLE TOYOTA MODELLEN - BESTE PRIJZEN",
    "ts": 1796901047,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2318695516-voorruiten-voor-alle-toyota-modellen-beste-prijzen"
+  },
+  "marktplaats:m2322779650": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Schokdemperpoot rechts-voor van een Ford Transit",
+   "ts": 1798076309,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ophanging-en-onderstel/m2322779650-schokdemperpoot-rechts-voor-van-een-ford-transit"
   },
   "marktplaats:m2327547929": {
    "status": "reject:no AE86 keyword",
@@ -13160,6 +13166,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-oxelo-para-crianas-IDJkcYt.html"
   },
+  "olx.pt:669769901": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Lanterna de alta qualidade",
+   "ts": 1798076353,
+   "url": "https://www.olx.pt/d/anuncio/lanterna-de-alta-qualidade-IDJkhKl.html"
+  },
   "olx.pt:669873163": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trotinete - oxelo",
@@ -14527,6 +14539,12 @@
    "title": "Triângulo de Aprendizagem Montessori",
    "ts": 1797846670,
    "url": "https://www.olx.pt/d/anuncio/tringulo-de-aprendizagem-montessori-IDJEVdW.html"
+  },
+  "olx.pt:674739263": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Manual físico química Faq8 som e luz",
+   "ts": 1798076353,
+   "url": "https://www.olx.pt/d/anuncio/manual-fsico-qumica-faq8-som-e-luz-IDJF8wl.html"
   },
   "olx.pt:674743144": {
    "status": "reject:price over 12000 EUR",
