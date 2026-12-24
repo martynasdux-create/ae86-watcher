@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 279,
+   "empty": 280,
    "fails": 0
   },
   "bazos.cz": {
@@ -7653,6 +7653,18 @@
    "ts": 1798126820,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480365476-toyota-corolla-touring-sports-hybrid-140-dynamic-btw-voert"
   },
+  "marktplaats:m2480391705": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid GR-Sport Limited | Sportstoelen |",
+   "ts": 1798130399,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480391705-toyota-corolla-1-8-hybrid-gr-sport-limited-sportstoelen"
+  },
+  "marktplaats:m2480396977": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Autovisie 10 1997 : Fiat Coupe Turbo 20V - Alfa Romeo GTV V6",
+   "ts": 1798130399,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2480396977-autovisie-10-1997-fiat-coupe-turbo-20v-alfa-romeo-gtv-v6"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -9291,6 +9303,12 @@
    "ts": 1797367424,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-drift-2-CID88-ID1b8vKX.html"
   },
+  "olx.pl:1080881514": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Fitonyo Smart watch g37 nowy powystawowy",
+   "ts": 1798130421,
+   "url": "https://www.olx.pl/d/oferta/fitonyo-smart-watch-g37-nowy-powystawowy-CID99-ID1b9gEO.html"
+  },
   "olx.pl:1081817046": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot wheels premium team transport toyota ae86 sprinter trueno fleet street #84",
@@ -9752,6 +9770,12 @@
    "title": "Toyota Trueno AE86 Falken Hot Wheels",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-trueno-ae86-falken-hot-wheels-CID88-ID1cEJTI.html"
+  },
+  "olx.pl:1103277067": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Salon Polska, instalacja LPG FV23%",
+   "ts": 1798130421,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-salon-polska-instalacja-lpg-fv23-CID5-ID1cFeLp.html"
   },
   "olx.pl:1103724519": {
    "status": "reject:price under 500 EUR (parts)",
