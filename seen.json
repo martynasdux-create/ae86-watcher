@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 278,
+   "empty": 279,
    "fails": 0
   },
   "bazos.cz": {
@@ -7647,6 +7647,12 @@
    "ts": 1798123383,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480359637-toyota-corolla-touring-sports-1-8-hybrid-business-plus-comp"
   },
+  "marktplaats:m2480365476": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 140 Dynamic | BTW voert",
+   "ts": 1798126820,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480365476-toyota-corolla-touring-sports-hybrid-140-dynamic-btw-voert"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -10545,6 +10551,12 @@
    "ts": 1797372222,
    "url": "https://www.olx.pl/d/oferta/inferno-winyl-nowy-produkt-CID751-ID1dzOmt.html"
   },
+  "olx.pl:1116768422": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Salon PL| Gr Sport| Zadbany|Full led|kamera",
+   "ts": 1798126838,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-salon-pl-gr-sport-zadbany-full-led-kamera-CID5-ID1dzQtU.html"
+  },
   "olx.pl:1116845621": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla Toyota Corolla Benzyna Gaz",
@@ -12597,6 +12609,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/jantes-17-5x114-3-toyota-corolla-IDISQ9H.html"
   },
+  "olx.pt:663318718": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota GR86 cup hot wheels",
+   "ts": 1798126863,
+   "url": "https://www.olx.pt/d/anuncio/toyota-gr86-cup-hot-wheels-IDITdw0.html"
+  },
   "olx.pt:663348657": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota ae86 sprinter trueno hot wheels rodas de borracha",
@@ -13052,6 +13070,12 @@
    "title": "Reservatório / depósito da água / líquido de refrigeração FORD Transit",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/reservatrio-depsito-da-gua-lquido-de-refrigerao-ford-transit-IDJgKCh.html"
+  },
+  "olx.pt:668955286": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Revistas Youngtimers",
+   "ts": 1798126863,
+   "url": "https://www.olx.pt/d/anuncio/revistas-youngtimers-IDJgRPo.html"
   },
   "olx.pt:668957191": {
    "status": "reject:price under 500 EUR (parts)",
