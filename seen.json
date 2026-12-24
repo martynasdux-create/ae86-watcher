@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 263,
+   "empty": 264,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,7 +189,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -1897,6 +1897,12 @@
    "title": "Nissan Pulsar NX SR20DE",
    "ts": 1798054936,
    "url": "https://auto.bazos.sk/inzerat/198786824/nissan-pulsar-nx-sr20de.php"
+  },
+  "bazos.sk:198789889": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Originál TPMS senzory Toyota Lexus 433 MHz",
+   "ts": 1798070546,
+   "url": "https://auto.bazos.sk/inzerat/198789889/original-tpms-senzory-toyota-lexus-433-mhz.php"
   },
   "blocket.se:20758036": {
    "status": "reject:price under 500 EUR (parts)",
