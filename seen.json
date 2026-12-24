@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 282,
+   "empty": 283,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,8 +189,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 4,
-   "retry_at": 1798137997.815572
+   "fails": 5,
+   "retry_at": 1798184351.440658
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -12314,6 +12314,12 @@
    "title": "Bomba Gasolina AEM Alto Debito 340 Litros/H LPH Universal BMW Honda",
    "ts": 1797936133,
    "url": "https://www.olx.pt/d/anuncio/bomba-gasolina-aem-alto-debito-340-litros-h-lph-universal-bmw-honda-IDIiVZ8.html"
+  },
+  "olx.pt:654675497": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pedaleira OBP Completa OBP Ford Escort Mk2 Mk1 Opel BMW E21 E30",
+   "ts": 1798141132,
+   "url": "https://www.olx.pt/d/anuncio/pedaleira-obp-completa-obp-ford-escort-mk2-mk1-opel-bmw-e21-e30-IDIiX0d.html"
   },
   "olx.pt:654728768": {
    "status": "reject:price under 500 EUR (parts)",
