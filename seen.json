@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 265,
+   "empty": 266,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,7 +189,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 1
+   "fails": 2
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -7574,6 +7574,12 @@
    "ts": 1798047528,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480115577-toyota-corolla-1-8-hybrid-first-edition-stoel-stuurverw"
   },
+  "marktplaats:m2480207786": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno Paars Nieuw",
+   "ts": 1798080252,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2480207786-hot-wheels-toyota-ae86-sprinter-trueno-paars-nieuw"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -10297,6 +10303,12 @@
    "title": "Toyota Corolla Polski Salon, 1,4i+Gaz Bardzo zadbany. Zamiana",
    "ts": 1797186132,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-polski-salon-1-4i-gaz-bardzo-zadbany-zamiana-CID5-ID1dpGlu.html"
+  },
+  "olx.pl:1114386658": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Sprinter Trueno - Hot Wheels Premium (Advan)",
+   "ts": 1798080277,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-trueno-hot-wheels-premium-advan-CID88-ID1dpQSm.html"
   },
   "olx.pl:1114399217": {
    "status": "reject:price under 500 EUR (parts)",
