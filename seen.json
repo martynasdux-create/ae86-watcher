@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 269,
+   "empty": 270,
    "fails": 0
   },
   "bazos.cz": {
@@ -188,9 +188,8 @@
    "fails": 0
   },
   "jofogas.hu": {
-   "alerted": true,
-   "fails": 3,
-   "retry_at": 1798094658.7080195
+   "alerted": false,
+   "fails": 0
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -18885,6 +18884,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae86-sprinter-trueno-falken-design-1550420063/"
   },
+  "willhaben.at:1559270432": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Thinkcar OBD2 Auto-KFZ Scanner-Diagnosegerät, NEU u. verpackt. Gratis Update für immer.",
+   "ts": 1798095166,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/thinkcar-obd2-auto-kfz-scanner-diagnosegeraet-neu-u-verpackt-gratis-update-fuer-immer-1559270432/"
+  },
   "willhaben.at:1560679255": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Set Hosen Jogginghosen Gr. 86/92",
@@ -19124,6 +19129,12 @@
    "title": "Mobil 1 ESP 5W-30 Motoröl Longlife",
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mobil-1-esp-5w-30-motoroel-longlife-173468097/"
+  },
+  "willhaben.at:1739492566": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Kleid",
+   "ts": 1798095166,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-kleid-1739492566/"
   },
   "willhaben.at:1749075888": {
    "status": "reject:no AE86 keyword",
@@ -20096,6 +20107,12 @@
    "title": "stoffhose",
    "ts": 1797489984,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/stoffhose-955904442/"
+  },
+  "willhaben.at:957317873": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Wago Klemmbrücken 2 und 4 polig",
+   "ts": 1798095166,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/wago-klemmbruecken-2-und-4-polig-957317873/"
   },
   "willhaben.at:963236532": {
    "status": "reject:price under 500 EUR (parts)",
