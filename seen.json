@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 268,
+   "empty": 269,
    "fails": 0
   },
   "bazos.cz": {
@@ -13797,6 +13797,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/aluguer-clssico-desportivo-eventos-toyota-ae86-IDJwNl1.html"
   },
+  "olx.pt:672520379": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Continental Eco Contact 6 - 225/45/18 - Como NOVOS",
+   "ts": 1798091067,
+   "url": "https://www.olx.pt/d/anuncio/pneus-continental-eco-contact-6-225-45-18-como-novos-IDJwPgT.html"
+  },
   "olx.pt:672563519": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Cadernetas Mundial Mexico 86 e Espanha 82",
@@ -14174,6 +14180,24 @@
    "title": "Toyota corolla dx 1.3",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-dx-1-3-IDJBzLi.html"
+  },
+  "olx.pt:673899935": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Continental Eco Contact 6 - 225/45/18 - Como NOVOS",
+   "ts": 1798091067,
+   "url": "https://www.olx.pt/d/anuncio/pneus-continental-eco-contact-6-225-45-18-como-novos-IDJBC9N.html"
+  },
+  "olx.pt:673900045": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Continental Eco Contact 6 - 225/45/18 - Excelentes",
+   "ts": 1798091067,
+   "url": "https://www.olx.pt/d/anuncio/pneus-continental-eco-contact-6-225-45-18-excelentes-IDJBCbz.html"
+  },
+  "olx.pt:673900049": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Goodyear Efficient Grip Performance - 205/55/16 - Como NOVOS",
+   "ts": 1798091067,
+   "url": "https://www.olx.pt/d/anuncio/pneus-goodyear-efficient-grip-performance-205-55-16-como-novos-IDJBCbD.html"
   },
   "olx.pt:673979462": {
    "status": "reject:price over 12000 EUR",
