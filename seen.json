@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 266,
+   "empty": 267,
    "fails": 0
   },
   "bazos.cz": {
@@ -188,8 +188,9 @@
    "fails": 0
   },
   "jofogas.hu": {
-   "alerted": false,
-   "fails": 2
+   "alerted": true,
+   "fails": 3,
+   "retry_at": 1798094658.7080195
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -1927,6 +1928,12 @@
    "title": "Toyota Corolla 2020 golvmattor",
    "ts": 1797331136,
    "url": "https://www.blocket.se/recommerce/forsale/item/26012989"
+  },
+  "blocket.se:26473300": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla bilmattor svarta",
+   "ts": 1798083850,
+   "url": "https://www.blocket.se/recommerce/forsale/item/26473300"
   },
   "blocket.se:26541531": {
    "status": "reject:price under 500 EUR (parts)",
