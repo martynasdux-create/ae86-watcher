@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 271,
+   "empty": 272,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,7 +189,7 @@
   },
   "jofogas.hu": {
    "alerted": false,
-   "fails": 1
+   "fails": 2
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -10921,6 +10921,18 @@
    "title": "Hulajnoga elektryczna Volteno Street Vibe 1200",
    "ts": 1798037108,
    "url": "https://www.olx.pl/d/oferta/hulajnoga-elektryczna-volteno-street-vibe-1200-CID767-ID1dPyi0.html"
+  },
+  "olx.pl:1120565914": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Prospekt toyota AE86 TRUENO corolla JDM initial D",
+   "ts": 1798102465,
+   "url": "https://www.olx.pl/d/oferta/prospekt-toyota-ae86-trueno-corolla-jdm-initial-d-CID4042-ID1dPMnM.html"
+  },
+  "olx.pl:1120566101": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Prospekt toyota AE86 Levin JDM INITIAL D",
+   "ts": 1798102465,
+   "url": "https://www.olx.pl/d/oferta/prospekt-toyota-ae86-levin-jdm-initial-d-CID4042-ID1dPMqN.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
