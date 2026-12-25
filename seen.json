@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 312,
+   "empty": 313,
    "fails": 0
   },
   "bazos.cz": {
@@ -12248,6 +12248,12 @@
    "title": "1:64, hot Wheels loose, Majorette e matcbox. Ver fotos",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/164-hot-wheels-loose-majorette-e-matcbox-ver-fotos-IDFHf7V.html"
+  },
+  "olx.pt:617186799": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Elasticos",
+   "ts": 1798241753,
+   "url": "https://www.olx.pt/d/anuncio/elasticos-IDFLEtN.html"
   },
   "olx.pt:617956870": {
    "status": "reject:price under 500 EUR (parts)",
