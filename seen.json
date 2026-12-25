@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 302,
+   "empty": 303,
    "fails": 0
   },
   "bazos.cz": {
@@ -3464,6 +3464,12 @@
    "title": "Makita Akku-Laubbläser mieten | mit 2 Akkus",
    "ts": 1797493895,
    "url": "https://www.kleinanzeigen.de/s-anzeige/makita-akku-laubblaeser-mieten-mit-2-akkus/2641704832-89-3037"
+  },
+  "kleinanzeigen:2649520673": {
+   "status": "reject:parts listing",
+   "title": "MOTOR N57D30A 86TKM✔️ Komplett 3.0 D BMW 530D F10 F11 245 PS",
+   "ts": 1798209626,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/motor-n57d30a-86tkm-komplett-3-0-d-bmw-530d-f10-f11-245-ps/2649520673-223-2462"
   },
   "kleinanzeigen:2668628416": {
    "status": "reject:no AE86 keyword",
@@ -11871,6 +11877,12 @@
    "ts": 1797677944,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-toyota-ae86-sprinter-CID88-ID13Gd5C.html"
   },
+  "olx.pl:971134684": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zegarek sportowy  GT watch",
+   "ts": 1798209663,
+   "url": "https://www.olx.pl/d/oferta/zegarek-sportowy-gt-watch-CID87-ID13IMuE.html"
+  },
   "olx.pl:974774734": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Czujniki ciśnienia TPMS Toyota Auris Avensis Aygo Hilux Rav4  (T12)",
@@ -19647,6 +19659,12 @@
    "ts": 1797417822,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-von-c-a-gr-86-1762265596/"
   },
+  "willhaben.at:1768989217": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Metallkoffer (Gorilla) inkl. 50 Autos - JDM, Porsche, Lamborghini, GT-R, McLaren",
+   "ts": 1798209711,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-metallkoffer-gorilla-inkl-50-autos-jdm-porsche-lamborghini-gt-r-mclaren-1768989217/"
+  },
   "willhaben.at:1781018746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Winterjacke",
@@ -20132,6 +20150,12 @@
    "title": "Thermojeans Hello Kitty",
    "ts": 1797230686,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/thermojeans-hello-kitty-2085933027/"
+  },
+  "willhaben.at:2089014049": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Body's Gr. 86-92",
+   "ts": 1798209711,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-bodys-gr-86-92-2089014049/"
   },
   "willhaben.at:2092189489": {
    "status": "reject:price under 500 EUR (parts)",
