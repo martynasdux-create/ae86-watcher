@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 307,
+   "empty": 308,
    "fails": 0
   },
   "bazos.cz": {
@@ -1520,6 +1520,12 @@
    "title": "Brandstofpomp Mechanisch van een Ford Transit",
    "ts": 1798222045,
    "url": "https://www.2dehands.be/v/auto-onderdelen/brandstofsystemen/m2480683777-brandstofpomp-mechanisch-van-een-ford-transit"
+  },
+  "2dehands:m2480710837": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Parkeer camera module Ford fiesta MK8 H1BT-19H406-AE bj 2018",
+   "ts": 1798226165,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/elektronica-en-kabels/m2480710837-parkeer-camera-module-ford-fiesta-mk8-h1bt-19h406-ae-bj-2018"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -7820,6 +7826,12 @@
    "title": "onderdelen Toyota Corolla ke30 35 bieden",
    "ts": 1798216626,
    "url": "https://www.marktplaats.nl/v/auto-diversen/overige-auto-diversen/m2480660178-onderdelen-toyota-corolla-ke30-35-bieden"
+  },
+  "marktplaats:m2480699490": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2x 225/50 R18 Pirelli zomerbanden Runflat - Past op Zie adv.",
+   "ts": 1798226150,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/banden-en-velgen/m2480699490-2x-225-50-r18-pirelli-zomerbanden-runflat-past-op-zie-adv"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16353,6 +16365,12 @@
    "ts": 1798051227,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-active-IDJLWgC.html"
   },
+  "olx.pt:676362325": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Porsche Cayenne E-Hybrid",
+   "ts": 1798226194,
+   "url": "https://www.olx.pt/d/anuncio/porsche-cayenne-e-hybrid-IDJLVJL.html"
+  },
   "olx.pt:676375366": {
    "status": "reject:no AE86 keyword",
    "title": "Audi A80 ano1986",
@@ -18932,6 +18950,12 @@
    "title": "Set aus flauschiger Jacke und Hose von C&A, Größe 86",
    "ts": 1797162394,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/set-aus-flauschiger-jacke-und-hose-von-c-a-groesse-86-1224145545/"
+  },
+  "willhaben.at:1224600571": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinderjacke C&A Größe 86",
+   "ts": 1798226224,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinderjacke-c-a-groesse-86-1224600571/"
   },
   "willhaben.at:1227324046": {
    "status": "reject:price under 500 EUR (parts)",
