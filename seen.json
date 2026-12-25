@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 297,
+   "empty": 298,
    "fails": 0
   },
   "bazos.cz": {
@@ -5000,6 +5000,12 @@
    "title": "Airbag Set + Dashboard Toyota Corolla (E21) 7322002630C0",
    "ts": 1797987521,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/interieur-en-bekleding/m2432588974-airbag-set-dashboard-toyota-corolla-e21-7322002630c0"
+  },
+  "marktplaats:m2434053208": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Accu (Hybride) van een Toyota Corolla",
+   "ts": 1798191713,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2434053208-accu-hybride-van-een-toyota-corolla"
   },
   "marktplaats:m2435934628": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12963,6 +12969,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/4x-micron-7300-pro-960gb-nvme-ssd-asrock-rack-rb4m2-pcie-adapter-IDJ7umE.html"
   },
+  "olx.pt:666883120": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels - Team Transporter Toyota AE86",
+   "ts": 1798191753,
+   "url": "https://www.olx.pt/d/anuncio/hot-wheels-team-transporter-toyota-ae86-IDJ8aLm.html"
+  },
   "olx.pt:666919350": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Bancos Toyota AE86 Corolla GT twincam",
@@ -19904,6 +19916,12 @@
    "title": "Winteranzug, Größe 86/92",
    "ts": 1798144322,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winteranzug-groesse-86-92-2034081603/"
+  },
+  "willhaben.at:2034146314": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tür Corolla 80 GT",
+   "ts": 1798191783,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/tuer-corolla-80-gt-2034146314/"
   },
   "willhaben.at:2038014101": {
    "status": "reject:price under 500 EUR (parts)",
