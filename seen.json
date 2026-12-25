@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 311,
+   "empty": 312,
    "fails": 0
   },
   "bazos.cz": {
@@ -16394,6 +16394,12 @@
    "title": "Audi A80 ano1986",
    "ts": 1798222073,
    "url": "https://www.olx.pt/d/anuncio/audi-a80-ano1986-IDJM086.html"
+  },
+  "olx.pt:676376387": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Telemóvel Nokia N86 8mp",
+   "ts": 1798239679,
+   "url": "https://www.olx.pt/d/anuncio/telemvel-nokia-n86-8mp-IDJM0oz.html"
   },
   "olx.pt:676377149": {
    "status": "reject:price over 12000 EUR",
