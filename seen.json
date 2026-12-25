@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 298,
+   "empty": 299,
    "fails": 0
   },
   "bazos.cz": {
@@ -4611,6 +4611,12 @@
    "ts": 1798156792,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-ae86/3607058211-216-1927"
   },
+  "kleinanzeigen:3607153259": {
+   "status": "reject:model car / merchandise",
+   "title": "Hotwheels Toyota AE86 Sprinter Tueno 9/10 HW J-imports",
+   "ts": 1798195114,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hotwheels-toyota-ae86-sprinter-tueno-9-10-hw-j-imports/3607153259-23-18697"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -4748,6 +4754,24 @@
    "title": "Achteras voorwielaandrijving van een Ford Fiesta",
    "ts": 1796894040,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/remmen-en-aandrijving/m2138291731-achteras-voorwielaandrijving-van-een-ford-fiesta"
+  },
+  "marktplaats:m2199509948": {
+   "status": "reject:no AE86 keyword",
+   "title": "TOYOTA COROLLA CROSS FULL LED KOPLAMP ALLES LEVERBAAR !!!",
+   "ts": 1798195133,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2199509948-toyota-corolla-cross-full-led-koplamp-alles-leverbaar"
+  },
+  "marktplaats:m2199510016": {
+   "status": "reject:no AE86 keyword",
+   "title": "TOYOTA COROLLA CROSS FULL LED KOPLAMP ALLES LEVERBAAR !!!",
+   "ts": 1798195135,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2199510016-toyota-corolla-cross-full-led-koplamp-alles-leverbaar"
+  },
+  "marktplaats:m2199512622": {
+   "status": "reject:no AE86 keyword",
+   "title": "TOYOTA COROLLA CROSS LED KOPLAMP ALLES LEVERBAAR !!!",
+   "ts": 1798195130,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2199512622-toyota-corolla-cross-led-koplamp-alles-leverbaar"
   },
   "marktplaats:m2204968051": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12333,6 +12357,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-oxelo-dobrvel-IDIcPx4.html"
   },
+  "olx.pt:653463807": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "O Trono - a história de Maquiavel",
+   "ts": 1798195178,
+   "url": "https://www.olx.pt/d/anuncio/o-trono-a-histria-de-maquiavel-IDIdRMP.html"
+  },
   "olx.pt:653475212": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Volante madeira universal estilo nardi offset mercedes bmw toyota e36",
@@ -12507,6 +12537,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/trotinete-com-travo-e-suspenso-IDICSmQ.html"
   },
+  "olx.pt:659574163": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Guardanapos motivo Natal",
+   "ts": 1798195178,
+   "url": "https://www.olx.pt/d/anuncio/guardanapos-motivo-natal-IDIDwmX.html"
+  },
   "olx.pt:659617527": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Rᴇʟóɢɪᴏ Fᴇʀʀᴀʀɪ ᴏʀɪɢɪɴᴀʟ",
@@ -12584,6 +12620,12 @@
    "title": "Controlador da traktor x1    mais bolça tranporte esta como novo…",
    "ts": 1797344444,
    "url": "https://www.olx.pt/d/anuncio/controlador-da-traktor-x1-mais-bola-tranporte-esta-como-novo-IDIKvsZ.html"
+  },
+  "olx.pt:661292312": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Calendários Masters of Universe 86 1986",
+   "ts": 1798195178,
+   "url": "https://www.olx.pt/d/anuncio/calendrios-masters-of-universe-86-1986-IDIKIl2.html"
   },
   "olx.pt:661558998": {
    "status": "reject:price under 500 EUR (parts)",
