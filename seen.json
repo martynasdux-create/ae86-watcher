@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 310,
+   "empty": 311,
    "fails": 0
   },
   "bazos.cz": {
@@ -12627,6 +12627,12 @@
    "ts": 1797382729,
    "url": "https://www.olx.pt/d/anuncio/srie-anual-bnc-escudo-coleo-de-moedas-no-circuladas-86-IDIwtaP.html"
   },
+  "olx.pt:657853045": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ovo  Jane Koos em optimo estado",
+   "ts": 1798236105,
+   "url": "https://www.olx.pt/d/anuncio/ovo-jane-koos-em-optimo-estado-IDIvhCZ.html"
+  },
   "olx.pt:658089536": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trotinete dobrável",
@@ -13340,6 +13346,12 @@
    "title": "PC Servidor / NAS 16GB RAM – Ideal TrueNAS, Plex, Home Assistant",
    "ts": 1797350531,
    "url": "https://www.olx.pt/d/anuncio/pc-servidor-nas-16gb-ram-ideal-truenas-plex-home-assistant-IDJgnir.html"
+  },
+  "olx.pt:668876497": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tirantes diferencial (4 link) AE86",
+   "ts": 1798236105,
+   "url": "https://www.olx.pt/d/anuncio/tirantes-diferencial-4-link-ae86-IDJgxkB.html"
   },
   "olx.pt:668878669": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16382,6 +16394,12 @@
    "title": "Audi A80 ano1986",
    "ts": 1798222073,
    "url": "https://www.olx.pt/d/anuncio/audi-a80-ano1986-IDJM086.html"
+  },
+  "olx.pt:676377149": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Cross",
+   "ts": 1798236105,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-cross-IDJM0AR.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
