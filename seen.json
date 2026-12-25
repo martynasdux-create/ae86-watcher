@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 295,
+   "empty": 296,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,8 +189,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 5,
-   "retry_at": 1798184351.440658
+   "fails": 6,
+   "retry_at": 1798272058.4850643
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -1916,6 +1916,12 @@
    "title": "Originál TPMS senzory Toyota Lexus 433 MHz",
    "ts": 1798070546,
    "url": "https://auto.bazos.sk/inzerat/198789889/original-tpms-senzory-toyota-lexus-433-mhz.php"
+  },
+  "bazos.sk:198807552": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "AUTOMODELY JAPAN 1:43 – časť 2",
+   "ts": 1798185667,
+   "url": "https://ostatne.bazos.sk/inzerat/198807552/automodely-japan-143-cast-2.php"
   },
   "blocket.se:20758036": {
    "status": "reject:price under 500 EUR (parts)",
@@ -5055,6 +5061,12 @@
    "ts": 1796893981,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2441339864-mini-gt-kaido-1983-toyota-ae86-sprinter-trueno-kaido-adva"
   },
+  "marktplaats:m2441355809": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kyosho First Mini-Z 1:28 Initial-D Sprinter Trueno AE86",
+   "ts": 1798185594,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2441355809-kyosho-first-mini-z-1-28-initial-d-sprinter-trueno-ae86"
+  },
   "marktplaats:m2444495248": {
    "status": "reject:model car / merchandise",
    "title": "Mini GT Kaido house Toyota AE86 Sprinter Trueno Kaido ADVAN",
@@ -5090,6 +5102,12 @@
    "title": "Toyota Corolla AE86 Levin Hot Wheels",
    "ts": 1796901058,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2448619200-toyota-corolla-ae86-levin-hot-wheels"
+  },
+  "marktplaats:m2448920719": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla E12 Tankklep",
+   "ts": 1798185594,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2448920719-toyota-corolla-e12-tankklep"
   },
   "marktplaats:m2448955410": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11678,6 +11696,12 @@
    "title": "Gebo trójnik 1 1/2 -6/4 złączka trójnik nowy",
    "ts": 1797438615,
    "url": "https://www.olx.pl/d/oferta/gebo-trojnik-1-1-2-6-4-zlaczka-trojnik-nowy-CID5216-ID11nUsx.html"
+  },
+  "olx.pl:941919583": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zderzak Przedni Grill Toyota Corolla Gt Ae90",
+   "ts": 1798185619,
+   "url": "https://www.olx.pl/d/oferta/zderzak-przedni-grill-toyota-corolla-gt-ae90-CID5-ID11Kcjl.html"
   },
   "olx.pl:943608422": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19490,6 +19514,12 @@
    "title": "Winterjacke",
    "ts": 1797583476,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-1781018746/"
+  },
+  "willhaben.at:1781341984": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PHILIPS (2026) Teil 6 Schaltpläne Service Unterlagen von FW335C-ZD538A Technik Audio Fundgrube",
+   "ts": 1798185670,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/philips-2026-teil-6-schaltplaene-service-unterlagen-von-fw335c-zd538a-technik-audio-fundgrube-1781341984/"
   },
   "willhaben.at:1788968827": {
    "status": "reject:price under 500 EUR (parts)",
