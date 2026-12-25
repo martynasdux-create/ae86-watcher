@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 294,
+   "empty": 295,
    "fails": 0
   },
   "bazos.cz": {
@@ -18530,6 +18530,12 @@
    "title": "Kinder Badehose gelb Gummizug mit 2 Druckknöpfe an der Seite Meeresaufdruck Gr. Medium",
    "ts": 1797350562,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-badehose-gelb-gummizug-mit-2-druckknoepfe-an-der-seite-meeresaufdruck-gr-medium-1104377989/"
+  },
+  "willhaben.at:1114349949": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Fäustlinge ca Gr.80",
+   "ts": 1798181689,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/faeustlinge-ca-gr-80-1114349949/"
   },
   "willhaben.at:1123967545": {
    "status": "reject:price under 500 EUR (parts)",
