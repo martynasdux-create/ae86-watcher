@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 309,
+   "empty": 310,
    "fails": 0
   },
   "bazos.cz": {
@@ -20798,6 +20798,12 @@
    "title": "Winterjacke",
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-940593191/"
+  },
+  "willhaben.at:947321246": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pullover Set",
+   "ts": 1798232766,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pullover-set-947321246/"
   },
   "willhaben.at:954060741": {
    "status": "reject:price under 500 EUR (parts)",
