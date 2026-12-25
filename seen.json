@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 308,
+   "empty": 309,
    "fails": 0
   },
   "bazos.cz": {
@@ -1526,6 +1526,12 @@
    "title": "Parkeer camera module Ford fiesta MK8 H1BT-19H406-AE bj 2018",
    "ts": 1798226165,
    "url": "https://www.2dehands.be/v/auto-onderdelen/elektronica-en-kabels/m2480710837-parkeer-camera-module-ford-fiesta-mk8-h1bt-19h406-ae-bj-2018"
+  },
+  "2dehands:m2480717946": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "SPATBORD RECHTS ACHTER Toyota Corolla (E21 / EA1 / EH1)",
+   "ts": 1798228925,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2480717946-spatbord-rechts-achter-toyota-corolla-e21-ea1-eh1"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
