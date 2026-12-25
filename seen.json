@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 299,
+   "empty": 300,
    "fails": 0
   },
   "bazos.cz": {
@@ -8301,6 +8301,12 @@
    "ts": 1797095196,
    "url": "https://www.olx.bg/d/ad/komplekt-za-smyana-na-nakladki-21-chasti-CID1012-IDa5QW2.html"
   },
+  "olx.bg:149179712": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Компютърно захранване 1000W Raidmax Cobra RX-1000AE-B",
+   "ts": 1798198465,
+   "url": "https://www.olx.bg/d/ad/kompyutarno-zahranvane-1000w-raidmax-cobra-rx-1000ae-b-CID632-IDa5Vso.html"
+  },
   "olx.bg:149302239": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Фарове/Стопове/Мигачи/Халогени на марката Depo",
@@ -12230,6 +12236,12 @@
    "title": "Modulo/s bomba/s ABS para todas as marcas e modelos.",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/modulo-s-bomba-s-abs-para-todas-as-marcas-e-modelos-IDHFhuH.html"
+  },
+  "olx.pt:647309834": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Super Gol, revista italiana de futebol",
+   "ts": 1798198472,
+   "url": "https://www.olx.pt/d/anuncio/super-gol-revista-italiana-de-futebol-IDHO2Rc.html"
   },
   "olx.pt:647396328": {
    "status": "reject:price under 500 EUR (parts)",
@@ -18663,6 +18675,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/boeschungsmulcher-geo-agf-180-1132158446/"
   },
+  "willhaben.at:1132299901": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "C&A 86 Strampler für Weihnachten",
+   "ts": 1798198506,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-86-strampler-fuer-weihnachten-1132299901/"
+  },
   "willhaben.at:1135630348": {
    "status": "reject:no AE86 keyword",
    "title": "AL-KO BENZIN-SCHNEEFRÄSE 700.4 E LED",
@@ -19766,6 +19784,12 @@
    "title": "Mädchen langarm Shirt von C&A Größe 86",
    "ts": 1798147777,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-langarm-shirt-von-c-a-groesse-86-1925448916/"
+  },
+  "willhaben.at:1931420668": {
+   "status": "reject:no AE86 keyword",
+   "title": "Subwoofer set",
+   "ts": 1798198506,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/subwoofer-set-1931420668/"
   },
   "willhaben.at:1933626828": {
    "status": "reject:price under 500 EUR (parts)",
