@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 303,
+   "empty": 304,
    "fails": 0
   },
   "bazos.cz": {
@@ -10557,6 +10557,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-1-6-b-gaz-salon-pl-bez-wypadkowy-zadbany-zamiana-CID5-ID1dqYja.html"
   },
+  "olx.pl:1114660518": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota Corolla Levin (AE86) Custom, seria Elite 64",
+   "ts": 1798212996,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-corolla-levin-ae86-custom-seria-elite-64-CID88-ID1dr07s.html"
+  },
   "olx.pl:1114747313": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Czujnik ciśnienia TPMS Lexus Toyota Mazda DEMO Komplet",
@@ -19196,6 +19202,12 @@
    "title": "35x T-Shirt 30x Langarmshirt 9x Schlafoverall Gr. 86 92 ab € 1,00",
    "ts": 1797665154,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/35x-t-shirt-30x-langarmshirt-9x-schlafoverall-gr-86-92-ab-1-00-1464226696/"
+  },
+  "willhaben.at:1470735615": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Beige Hose C&a Gr 86",
+   "ts": 1798213050,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/beige-hose-c-a-gr-86-1470735615/"
   },
   "willhaben.at:1480300590": {
    "status": "reject:price under 500 EUR (parts)",
