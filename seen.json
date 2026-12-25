@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 292,
+   "empty": 293,
    "fails": 0
   },
   "bazos.cz": {
@@ -19533,6 +19533,12 @@
    "ts": 1797503877,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/buben-t-shirt-von-c-a-groesse-86-1817010436/"
   },
+  "willhaben.at:1819381138": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "BABY JEANHOSE",
+   "ts": 1798174146,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-jeanhose-1819381138/"
+  },
   "willhaben.at:1821138547": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Regen Gewand C&A Gr.86/92",
@@ -19562,6 +19568,12 @@
    "title": "Petit Bateau Jacke",
    "ts": 1797799971,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/petit-bateau-jacke-1843478650/"
+  },
+  "willhaben.at:1844906122": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "BABY HOSE",
+   "ts": 1798174146,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-hose-1844906122/"
   },
   "willhaben.at:1846781871": {
    "status": "reject:price under 500 EUR (parts)",
