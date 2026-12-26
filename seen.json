@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 330,
+   "empty": 331,
    "fails": 0
   },
   "bazos.cz": {
@@ -4706,6 +4706,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno GTC14 2021 OVP Nr.070",
    "ts": 1798249803,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-gtc14-2021-ovp-nr-070/3607586447-249-19368"
+  },
+  "kleinanzeigen:3607994323": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota Supra, AE86, Prius",
+   "ts": 1798302492,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-supra-ae86-prius/3607994323-23-3826"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
