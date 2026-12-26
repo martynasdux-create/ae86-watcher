@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 337,
+   "empty": 338,
    "fails": 0
   },
   "bazos.cz": {
@@ -11409,6 +11409,12 @@
    "ts": 1798313441,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-elite-64-premium-toyota-corolla-levin-ae86-custom-sprinter-tureno-CID88-ID1dQTDU.html"
   },
+  "olx.pl:1120842157": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Plaszcz welniany Alwero wełna merino S/M teddy sand brown",
+   "ts": 1798320747,
+   "url": "https://www.olx.pl/d/oferta/plaszcz-welniany-alwero-welna-merino-s-m-teddy-sand-brown-CID87-ID1dQVfj.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -13377,6 +13383,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/4x-micron-7300-pro-960gb-nvme-ssd-asrock-rack-rb4m2-pcie-adapter-IDJ7umE.html"
   },
+  "olx.pt:666821779": {
+   "status": "reject:no AE86 keyword",
+   "title": "Torno Mecânico   .",
+   "ts": 1798320766,
+   "url": "https://www.olx.pt/d/anuncio/torno-mecnico-IDJ7UNZ.html"
+  },
   "olx.pt:666883120": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels - Team Transporter Toyota AE86",
@@ -14996,6 +15008,12 @@
    "title": "Fita de airbag - ford transit caixa (fa_ _) | 00 - 06",
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/fita-de-airbag-ford-transit-caixa-fa-00-06-IDJDrUv.html"
+  },
+  "olx.pt:674362926": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Audi A3 Sportback",
+   "ts": 1798320766,
+   "url": "https://www.olx.pt/d/anuncio/audi-a3-sportback-IDJDyBo.html"
   },
   "olx.pt:674391968": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16646,6 +16664,12 @@
    "title": "Hot wheels 2026 collection - variados",
    "ts": 1798304697,
    "url": "https://www.olx.pt/d/anuncio/hot-wheels-2026-collection-variados-IDJM2oy.html"
+  },
+  "olx.pt:676386897": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 3008 1.6 Hybrid Allure e-EAT8",
+   "ts": 1798320766,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-6-hybrid-allure-e-eat8-IDJM385.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19358,6 +19382,12 @@
    "title": "Hot Wheels Silver Ferrari",
    "ts": 1798016044,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-silver-ferrari-1298149077/"
+  },
+  "willhaben.at:1305897336": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla gt-i 16V Radzierkappen",
+   "ts": 1798320794,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/toyota-corolla-gt-i-16v-radzierkappen-1305897336/"
   },
   "willhaben.at:1311794281": {
    "status": "reject:price under 500 EUR (parts)",
