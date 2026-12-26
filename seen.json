@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 317,
+   "empty": 318,
    "fails": 0
   },
   "bazos.cz": {
@@ -19670,6 +19670,12 @@
    "title": "Übergangs- Jacke 86/ 92",
    "ts": 1797202836,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangs-jacke-86-92-1658146581/"
+  },
+  "willhaben.at:1662080882": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "1995 Mercedes E200 Coupe 136PS Triumph Spitfire MK 3 75PS VW Golf GL 90PS Mazda 323F 2.0 V6 GT 144PS Ford Escort Flair 1",
+   "ts": 1798260054,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/1995-mercedes-e200-coupe-136ps-triumph-spitfire-mk-3-75ps-vw-golf-gl-90ps-mazda-323f-2-0-v6-gt-144ps-ford-escort-flair-16v-88ps-honda-civic-1-5i-vtec-e-90ps-opel-astra-gls-1-6-16v-100ps-peugeot-306-xt-88ps-proton-415-gli-toyota-corolla-1662080882/"
   },
   "willhaben.at:1662114069": {
    "status": "reject:price under 500 EUR (parts)",
