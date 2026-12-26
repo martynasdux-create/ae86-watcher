@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 326,
+   "empty": 327,
    "fails": 0
   },
   "bazos.cz": {
@@ -3746,6 +3746,12 @@
    "title": "Kyosho Mini-Z Toyota Corolla Levin AE86 Drift OVP 1 28 Autoscale",
    "ts": 1796984635,
    "url": "https://www.kleinanzeigen.de/s-anzeige/kyosho-mini-z-toyota-corolla-levin-ae86-drift-ovp-1-28-autoscale/3468868282-249-7974"
+  },
+  "kleinanzeigen:3471523035": {
+   "status": "reject:no AE86 keyword",
+   "title": "A86 Burg-Wächter BALnéaire Postfach mit 2 Türen + Sichtfenster",
+   "ts": 1798292308,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/a86-burg-waechter-baln-aire-postfach-mit-2-tueren-sichtfenster/3471523035-87-9465"
   },
   "kleinanzeigen:3474675996": {
    "status": "reject:model car / merchandise",
@@ -8973,6 +8979,18 @@
    "ts": 1797173060,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-cross-21-ampgt-blotnik-prawy-przod-przedni-CID5-ID18q4bB.html"
   },
+  "olx.pl:1041863421": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798292342,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18wygJ.html"
+  },
+  "olx.pl:1041863869": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798292342,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18wynX.html"
+  },
   "olx.pl:1042231035": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Premium Toyota AE86 Sprinter Trueno Initial D Mountain Drif",
@@ -11331,6 +11349,12 @@
    "ts": 1798219870,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-1-6-vvti-132-km-benzyna-lpg-1szy-wlasciciel-salon-polska-bezwypadkowy-CID5-ID1dQiRw.html"
   },
+  "olx.pl:1120781963": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mini samochód RC AE86 1:64 – zdalnie sterowany, światła LED",
+   "ts": 1798292342,
+   "url": "https://www.olx.pl/d/oferta/mini-samochod-rc-ae86-164-zdalnie-sterowany-swiatla-led-CID88-ID1dQGAr.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -11894,6 +11918,12 @@
    "title": "Rower GT bicykles",
    "ts": 1798116358,
    "url": "https://www.olx.pl/d/oferta/rower-gt-bicykles-CID767-IDZBCZM.html"
+  },
+  "olx.pl:915402815": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mapy Toyota 2026 Touch & Go Touch 2 USB Android Auto CarPlay Nowość - OLSZTYN",
+   "ts": 1798292342,
+   "url": "https://www.olx.pl/d/oferta/mapy-toyota-2026-touch-go-touch-2-usb-android-auto-carplay-nowosc-olsztyn-CID5-IDZVV5x.html"
   },
   "olx.pl:917178909": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20102,6 +20132,12 @@
    "title": "BABY HOSE",
    "ts": 1798174146,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-hose-1844906122/"
+  },
+  "willhaben.at:1846001016": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2 Stück Langarm T-shirts gr. 86-92",
+   "ts": 1798292395,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stueck-langarm-t-shirts-gr-86-92-1846001016/"
   },
   "willhaben.at:1846781871": {
    "status": "reject:price under 500 EUR (parts)",
