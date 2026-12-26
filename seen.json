@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 325,
+   "empty": 326,
    "fails": 0
   },
   "bazos.cz": {
@@ -7917,6 +7917,12 @@
    "ts": 1798284682,
    "url": "https://www.marktplaats.nl/v/verzamelen/stickers/m2480917374-corolla-auto-sticker"
   },
+  "marktplaats:m2480947465": {
+   "status": "reject:no AE86 keyword",
+   "title": "Originele Toyota Corolla handleiding voor de gebruiker",
+   "ts": 1798288592,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2480947465-originele-toyota-corolla-handleiding-voor-de-gebruiker"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -12050,6 +12056,12 @@
    "title": "Zegarek sportowy  GT watch",
    "ts": 1798209663,
    "url": "https://www.olx.pl/d/oferta/zegarek-sportowy-gt-watch-CID87-ID13IMuE.html"
+  },
+  "olx.pl:971896005": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto na sterowanie do DRIFTU zdalnie sterowane",
+   "ts": 1798288615,
+   "url": "https://www.olx.pl/d/oferta/auto-na-sterowanie-do-driftu-zdalnie-sterowane-CID88-ID13LYy1.html"
   },
   "olx.pl:971897537": {
    "status": "reject:price under 500 EUR (parts)",
@@ -18681,6 +18693,12 @@
    "ts": 1798284742,
    "url": "https://www.tori.fi/recommerce/forsale/item/51596443"
   },
+  "tori.fi:51597219": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Ae86 turvakaari",
+   "ts": 1798288651,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51597219"
+  },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kaasuvaijereita vanhoihin autoihin 1960-92",
@@ -19670,6 +19688,12 @@
    "title": "Trägerbody c&a neuwertig 86",
    "ts": 1797580538,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/traegerbody-c-a-neuwertig-86-1583321379/"
+  },
+  "willhaben.at:1587071028": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinderhosen",
+   "ts": 1798288666,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinderhosen-1587071028/"
   },
   "willhaben.at:1592664764": {
    "status": "reject:price under 500 EUR (parts)",
