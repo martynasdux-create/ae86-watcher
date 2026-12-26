@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 338,
+   "empty": 339,
    "fails": 0
   },
   "bazos.cz": {
@@ -8775,6 +8775,12 @@
    "ts": 1798313441,
    "url": "https://www.olx.pl/d/oferta/elite-64-toyota-corolla-levin-ae86-custom-CID88-ID16wFUs.html"
   },
+  "olx.pl:1012341009": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Elite 64 Toyota Corolla Levin (AE86) Custom",
+   "ts": 1798324010,
+   "url": "https://www.olx.pl/d/oferta/elite-64-toyota-corolla-levin-ae86-custom-CID88-ID16wG8N.html"
+  },
   "olx.pl:1015199012": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "KOŁO DOJAZDOWE ZAPASOWE 16 Toyota MG 5X100 135/70R16 100M 56.1MM ORG.",
@@ -15962,6 +15968,12 @@
    "title": "Toyota Corolla",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-IDJKpTP.html"
+  },
+  "olx.pt:676001300": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jantes Originais Nissan 14\" 4x114.3 c/ Pneus (Maxima / Bluebird / Stanza / Datsun)",
+   "ts": 1798324032,
+   "url": "https://www.olx.pt/d/anuncio/jantes-originais-nissan-14-4x114-3-c-pneus-maxima-bluebird-stanza-datsun-IDJKqOM.html"
   },
   "olx.pt:676002758": {
    "status": "reject:price over 12000 EUR",
