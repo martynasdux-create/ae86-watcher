@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 322,
+   "empty": 323,
    "fails": 0
   },
   "bazos.cz": {
@@ -7892,6 +7892,12 @@
    "title": "Autovisie 3 2002 : Bentley Arnage - Skoda Superb - Toyota",
    "ts": 1798271264,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2480831327-autovisie-3-2002-bentley-arnage-skoda-superb-toyota"
+  },
+  "marktplaats:m2480878784": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Sprinter Trueno Hotwheels",
+   "ts": 1798279628,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2480878784-toyota-ae86-sprinter-trueno-hotwheels"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
