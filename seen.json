@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 324,
+   "empty": 325,
    "fails": 0
   },
   "bazos.cz": {
@@ -7911,6 +7911,12 @@
    "ts": 1798282768,
    "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2480900158-toyota-touch-2-go-go-plus-navigation-2026-europa"
   },
+  "marktplaats:m2480917374": {
+   "status": "reject:model car / merchandise",
+   "title": "Corolla Auto sticker",
+   "ts": 1798284682,
+   "url": "https://www.marktplaats.nl/v/verzamelen/stickers/m2480917374-corolla-auto-sticker"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -8708,6 +8714,12 @@
    "title": "Zestaw hot wheels",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/zestaw-hot-wheels-CID88-ID16sRvx.html"
+  },
+  "olx.pl:1011919040": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Elite 64 Toyota Corolla Levin (AE86) Custom",
+   "ts": 1798284703,
+   "url": "https://www.olx.pl/d/oferta/elite-64-toyota-corolla-levin-ae86-custom-CID88-ID16tUmQ.html"
   },
   "olx.pl:1015199012": {
    "status": "reject:price under 500 EUR (parts)",
@@ -12038,6 +12050,12 @@
    "title": "Zegarek sportowy  GT watch",
    "ts": 1798209663,
    "url": "https://www.olx.pl/d/oferta/zegarek-sportowy-gt-watch-CID87-ID13IMuE.html"
+  },
+  "olx.pl:971897537": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto na sterowanie do driftu",
+   "ts": 1798284703,
+   "url": "https://www.olx.pl/d/oferta/auto-na-sterowanie-do-driftu-CID88-ID13LYVJ.html"
   },
   "olx.pl:974774734": {
    "status": "reject:price under 500 EUR (parts)",
@@ -18656,6 +18674,12 @@
    "title": "Toyota Corolla -88 liftback osina",
    "ts": 1798044099,
    "url": "https://www.tori.fi/recommerce/forsale/item/51554542"
+  },
+  "tori.fi:51596443": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota 4a-ge venakopat",
+   "ts": 1798284742,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51596443"
   },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
