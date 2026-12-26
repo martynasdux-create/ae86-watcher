@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 314,
+   "empty": 315,
    "fails": 0
   },
   "bazos.cz": {
@@ -1532,6 +1532,18 @@
    "title": "SPATBORD RECHTS ACHTER Toyota Corolla (E21 / EA1 / EH1)",
    "ts": 1798228925,
    "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2480717946-spatbord-rechts-achter-toyota-corolla-e21-ea1-eh1"
+  },
+  "2dehands:m2480776389": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "SPATBORD LINKS ACHTER Toyota Corolla (E21 / EA1 / EH1)",
+   "ts": 1798249830,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2480776389-spatbord-links-achter-toyota-corolla-e21-ea1-eh1"
+  },
+  "2dehands:m2480777810": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "ANTENNE Corolla (E15) (|8630012860|30GT01903D|0068377|)",
+   "ts": 1798249830,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/elektronica-en-kabels/m2480777810-antenne-corolla-e15-8630012860-30gt01903d-0068377"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -4670,6 +4682,18 @@
    "title": "Toyota AE86 Sprinter Trueno Hot Wheels Team Transport",
    "ts": 1798222016,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-sprinter-trueno-hot-wheels-team-transport/3607458157-23-1287"
+  },
+  "kleinanzeigen:3607586209": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno GTC14 31/250 2021 OVP",
+   "ts": 1798249803,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-gtc14-31-250-2021-ovp/3607586209-249-19368"
+  },
+  "kleinanzeigen:3607586447": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno GTC14 2021 OVP Nr.070",
+   "ts": 1798249803,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-gtc14-2021-ovp-nr-070/3607586447-249-19368"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -12440,6 +12464,12 @@
    "title": "Aparelho de soldar",
    "ts": 1797372247,
    "url": "https://www.olx.pt/d/anuncio/aparelho-de-soldar-IDHZhFM.html"
+  },
+  "olx.pt:650200608": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PULP FICTION (Quentin Tarantino/Bruce Willis/Uma Thurman/John Travolta",
+   "ts": 1798249860,
+   "url": "https://www.olx.pt/d/anuncio/pulp-fiction-quentin-tarantino-bruce-willis-uma-thurman-john-travolta-IDI0aSA.html"
   },
   "olx.pt:650304588": {
    "status": "reject:price under 500 EUR (parts)",
