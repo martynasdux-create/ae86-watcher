@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 323,
+   "empty": 324,
    "fails": 0
   },
   "bazos.cz": {
@@ -7898,6 +7898,18 @@
    "title": "Toyota AE86 Sprinter Trueno Hotwheels",
    "ts": 1798279628,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2480878784-toyota-ae86-sprinter-trueno-hotwheels"
+  },
+  "marktplaats:m2480896121": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "REPAIR MANUAL AUTOMATIC TRANSMISSION TOYOTA A40D A42D A43D",
+   "ts": 1798282768,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2480896121-repair-manual-automatic-transmission-toyota-a40d-a42d-a43d"
+  },
+  "marktplaats:m2480900158": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Touch 2  Go, Go Plus Navigation ✅ 2026 Europa",
+   "ts": 1798282768,
+   "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2480900158-toyota-touch-2-go-go-plus-navigation-2026-europa"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20984,6 +20996,12 @@
    "title": "SPURVERBREITERUNG 2x10mm 15mm 20mm 25mm 5x120 72,6 DISTANZSCHEIBEN 5/120 SPURPLATTEN 5 x 112 BMW audi vw mercedes",
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/spurverbreiterung-2x10mm-15mm-20mm-25mm-5x120-72-6-distanzscheiben-5-120-spurplatten-5-x-112-bmw-audi-vw-mercedes-92553421/"
+  },
+  "willhaben.at:926054933": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sommerkleid C&A Größe 86",
+   "ts": 1798282843,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sommerkleid-c-a-groesse-86-926054933/"
   },
   "willhaben.at:934882844": {
    "status": "reject:price under 500 EUR (parts)",
