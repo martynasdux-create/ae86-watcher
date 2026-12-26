@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 334,
+   "empty": 335,
    "fails": 0
   },
   "bazos.cz": {
@@ -8769,6 +8769,12 @@
    "ts": 1798284703,
    "url": "https://www.olx.pl/d/oferta/elite-64-toyota-corolla-levin-ae86-custom-CID88-ID16tUmQ.html"
   },
+  "olx.pl:1012340120": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Elite 64 Toyota Corolla Levin (AE86) Custom",
+   "ts": 1798313441,
+   "url": "https://www.olx.pl/d/oferta/elite-64-toyota-corolla-levin-ae86-custom-CID88-ID16wFUs.html"
+  },
   "olx.pl:1015199012": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "KOŁO DOJAZDOWE ZAPASOWE 16 Toyota MG 5X100 135/70R16 100M 56.1MM ORG.",
@@ -11396,6 +11402,12 @@
    "title": "Mini samochód RC AE86 1:64 – zdalnie sterowany, światła LED",
    "ts": 1798292342,
    "url": "https://www.olx.pl/d/oferta/mini-samochod-rc-ae86-164-zdalnie-sterowany-swiatla-led-CID88-ID1dQGAr.html"
+  },
+  "olx.pl:1120832150": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels elite 64 Premium  toyota Corolla Levin (ae86) custom sprinter tureno",
+   "ts": 1798313441,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-elite-64-premium-toyota-corolla-levin-ae86-custom-sprinter-tureno-CID88-ID1dQTDU.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20043,6 +20055,12 @@
    "ts": 1798206517,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-hw-drift-2021-7-autos-ovp-ae86-mazda-rx-3-mustang-1749767308/"
   },
+  "willhaben.at:1751665719": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "CaDA Initial-D Toyota AE86 Trueno C61024W",
+   "ts": 1798313493,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cada-initial-d-toyota-ae86-trueno-c61024w-1751665719/"
+  },
   "willhaben.at:1753336663": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "1994 Renault R19 Toyota Corolla Compact Kia Sportage Audi Cabriolet Chevrolet Corvette Sting Ray Ferrari 456GT Honda CBR",
@@ -20108,6 +20126,12 @@
    "title": "PHILIPS (2026) Teil 6 Schaltpläne Service Unterlagen von FW335C-ZD538A Technik Audio Fundgrube",
    "ts": 1798185670,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/philips-2026-teil-6-schaltplaene-service-unterlagen-von-fw335c-zd538a-technik-audio-fundgrube-1781341984/"
+  },
+  "willhaben.at:1787993340": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Strickweste Mädchen C&A Gr. 86",
+   "ts": 1798313493,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/strickweste-maedchen-c-a-gr-86-1787993340/"
   },
   "willhaben.at:1788968827": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20667,6 +20691,12 @@
    "ts": 1797265974,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/audi-2095880987/"
   },
+  "willhaben.at:2099030741": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "T - Shirt ohne Ärmel mit Katze und Hund Aufdruck mit Steinen Gr 86",
+   "ts": 1798313493,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/t-shirt-ohne-aermel-mit-katze-und-hund-aufdruck-mit-steinen-gr-86-2099030741/"
+  },
   "willhaben.at:2102824194": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "SHORT + SHIRT Mickey Mouse",
@@ -21218,6 +21248,12 @@
    "title": "Hot Wheels JDM - Toyota AE86 & Mitsubishi Starion - Neu & OVP",
    "ts": 1797191216,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-jdm-toyota-ae86-mitsubishi-starion-neu-ovp-965074201/"
+  },
+  "willhaben.at:973625540": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Sweater rot/ hellgrau rückwärts Drucker zum schließen New York Gigants Gr.86",
+   "ts": 1798313493,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-sweater-rot-hellgrau-rueckwaerts-drucker-zum-schliessen-new-york-gigants-gr-86-973625540/"
   },
   "willhaben.at:978864160": {
    "status": "reject:price under 500 EUR (parts)",
