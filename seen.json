@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 339,
+   "empty": 340,
    "fails": 0
   },
   "bazos.cz": {
@@ -7940,6 +7940,12 @@
    "title": "Corolla Auto sticker",
    "ts": 1798284682,
    "url": "https://www.marktplaats.nl/v/verzamelen/stickers/m2480917374-corolla-auto-sticker"
+  },
+  "marktplaats:m2480945660": {
+   "status": "reject:year 2008 is outside 1983-1987",
+   "title": "Toyota Corolla 1.6-16V Sol | Dealer onderhouden | Trekhaak |",
+   "ts": 1798325930,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480945660-toyota-corolla-1-6-16v-sol-dealer-onderhouden-trekhaak"
   },
   "marktplaats:m2480947465": {
    "status": "reject:no AE86 keyword",
