@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 321,
+   "empty": 322,
    "fails": 0
   },
   "bazos.cz": {
@@ -11631,6 +11631,12 @@
    "ts": 1798112396,
    "url": "https://www.olx.pl/d/oferta/porsche-podnosnik-szyby-przod-tyl-regener-w-wa-CID5-IDS2dlc.html"
   },
+  "olx.pl:798473846": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "RENAULT Podnośnik szyby przód tył REGENER W-WA",
+   "ts": 1798277382,
+   "url": "https://www.olx.pl/d/oferta/renault-podnosnik-szyby-przod-tyl-regener-w-wa-CID5-IDS2jvq.html"
+  },
   "olx.pl:800482235": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Pluszaki Henio i Milka , 58 cm",
@@ -20409,6 +20415,12 @@
    "ts": 1797809617,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kleid-gr-92-2063667510/"
   },
+  "willhaben.at:2067768463": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Langarm Shirt NEU",
+   "ts": 1798277429,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/langarm-shirt-neu-2067768463/"
+  },
   "willhaben.at:2070432188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Shirt C&A Gr 86",
@@ -20420,6 +20432,12 @@
    "title": "RETTER pneumatisches Bremskolben-Rückstellwerkzeug - 16-teilig mit Adaptern",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/retter-pneumatisches-bremskolben-rueckstellwerkzeug-16-teilig-mit-adaptern-2074310508/"
+  },
+  "willhaben.at:2075395104": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "3x ärmelloser Body Sanetta, Sanetta und C&A 86",
+   "ts": 1798277429,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/3x-aermelloser-body-sanetta-sanetta-und-c-a-86-2075395104/"
   },
   "willhaben.at:2076450291": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20558,6 +20576,12 @@
    "title": "Typenscheine! Steyr! Audi! Vw! Citroën! Fiat, Volvo, Toyota, Mercedes, Opel..........",
    "ts": 1798177670,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/typenscheine-steyr-audi-vw-citroen-fiat-volvo-toyota-mercedes-opel-2136579535/"
+  },
+  "willhaben.at:2137601641": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vordere Bremsbelege für Mazda, Toyota, Mitsubishi, Hyundai, Daihatsu,",
+   "ts": 1798277429,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/vordere-bremsbelege-fuer-mazda-toyota-mitsubishi-hyundai-daihatsu-2137601641/"
   },
   "willhaben.at:2139377546": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20750,6 +20774,12 @@
    "title": "Sweatshirt",
    "ts": 1797922317,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sweatshirt-790383326/"
+  },
+  "willhaben.at:793695713": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mickey Mouse Badehose Gr 86/92",
+   "ts": 1798277429,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mickey-mouse-badehose-gr-86-92-793695713/"
   },
   "willhaben.at:795563619": {
    "status": "reject:price under 500 EUR (parts)",
