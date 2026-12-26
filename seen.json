@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 320,
+   "empty": 321,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,8 +189,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 6,
-   "retry_at": 1798272058.4850643
+   "fails": 7,
+   "retry_at": 1798360640.9353926
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -7814,6 +7814,12 @@
    "title": "TOYOTA COROLLA E210 ACHTERBUMPER PDC ORIGINEEL 5215902D60",
    "ts": 1798133697,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2480377547-toyota-corolla-e210-achterbumper-pdc-origineel-5215902d60"
+  },
+  "marktplaats:m2480379871": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 2.0 Hybrid Dynamic",
+   "ts": 1798274179,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480379871-toyota-corolla-2-0-hybrid-dynamic"
   },
   "marktplaats:m2480391705": {
    "status": "reject:price over 12000 EUR",
@@ -16371,6 +16377,12 @@
    "ts": 1797809590,
    "url": "https://www.olx.pt/d/anuncio/tren-em-plstico-cor-azul-IDJLIB3.html"
   },
+  "olx.pt:676308475": {
+   "status": "reject:no AE86 keyword",
+   "title": "Vendo toyota corola d4d",
+   "ts": 1798274224,
+   "url": "https://www.olx.pt/d/anuncio/vendo-toyota-corola-d4d-IDJLIJd.html"
+  },
   "olx.pt:676310747": {
    "status": "reject:price over 12000 EUR",
    "title": "Peugeot e-208 50 kWh Allure",
@@ -19910,6 +19922,12 @@
    "title": "Hot Wheels Metallkoffer (Gorilla) inkl. 50 Autos - JDM, Porsche, Lamborghini, GT-R, McLaren",
    "ts": 1798209711,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-metallkoffer-gorilla-inkl-50-autos-jdm-porsche-lamborghini-gt-r-mclaren-1768989217/"
+  },
+  "willhaben.at:1771412402": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "BOSCH Zündverteilerkappe Verteilerkappe 1235522436 Opel Vauxhall Astra F",
+   "ts": 1798274250,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bosch-zuendverteilerkappe-verteilerkappe-1235522436-opel-vauxhall-astra-f-1771412402/"
   },
   "willhaben.at:1781018746": {
    "status": "reject:price under 500 EUR (parts)",
