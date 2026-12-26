@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 328,
+   "empty": 329,
    "fails": 0
   },
   "bazos.cz": {
@@ -7928,6 +7928,12 @@
    "title": "Originele Toyota Corolla handleiding voor de gebruiker",
    "ts": 1798288592,
    "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2480947465-originele-toyota-corolla-handleiding-voor-de-gebruiker"
+  },
+  "marktplaats:m2480956645": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Sedan 1.6 VVt-i Executive | Stoelverwarming |",
+   "ts": 1798297222,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2480956645-toyota-corolla-sedan-1-6-vvt-i-executive-stoelverwarming"
   },
   "marktplaats:m2480980706": {
    "status": "reject:price under 500 EUR (parts)",
