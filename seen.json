@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 336,
+   "empty": 337,
    "fails": 0
   },
   "bazos.cz": {
@@ -11768,6 +11768,12 @@
    "title": "Hot Wheels Main Hatchback Toyota/Ford/Subaru/Honda",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-main-hatchback-toyota-ford-subaru-honda-CID4042-IDSp1iT.html"
+  },
+  "olx.pl:805425281": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Model Ferrari 360 GT Silverstone GT FIA 2002",
+   "ts": 1798318832,
+   "url": "https://www.olx.pl/d/oferta/model-ferrari-360-gt-silverstone-gt-fia-2002-CID4042-IDSwtUl.html"
   },
   "olx.pl:809161468": {
    "status": "reject:price under 500 EUR (parts)",
