@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 331,
+   "empty": 332,
    "fails": 0
   },
   "bazos.cz": {
@@ -1550,6 +1550,12 @@
    "title": "INITIAL D 1/64 diorama",
    "ts": 1798271280,
    "url": "https://www.2dehands.be/v/verzamelen/beelden-en-beeldjes/m2480831260-initial-d-1-64-diorama"
+  },
+  "2dehands:m2481039396": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hasegawa toyota corolla levin gt apex",
+   "ts": 1798304668,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelbouw-auto-s-en-voertuigen/m2481039396-hasegawa-toyota-corolla-levin-gt-apex"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -16592,6 +16598,12 @@
    "title": "Renault MIDLUM TRIBASCULANTE  16 TON",
    "ts": 1798295264,
    "url": "https://www.olx.pt/d/anuncio/renault-midlum-tribasculante-16-ton-IDJM1r2.html"
+  },
+  "olx.pt:676384074": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels 2026 collection - variados",
+   "ts": 1798304697,
+   "url": "https://www.olx.pt/d/anuncio/hot-wheels-2026-collection-variados-IDJM2oy.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
