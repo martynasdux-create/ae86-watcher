@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 335,
+   "empty": 336,
    "fails": 0
   },
   "bazos.cz": {
@@ -12051,6 +12051,12 @@
    "ts": 1797108982,
    "url": "https://www.olx.pl/d/oferta/rower-gorski-gt-nowy-27-5-CID767-ID12ihxE.html"
   },
+  "olx.pl:950425249": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Brelok Toyota Supra GR breloczek prezent AE86 Celica Yaris MK4 MK5",
+   "ts": 1798315354,
+   "url": "https://www.olx.pl/d/oferta/brelok-toyota-supra-gr-breloczek-prezent-ae86-celica-yaris-mk4-mk5-CID4042-ID12jT1w.html"
+  },
   "olx.pl:950511695": {
    "status": "reject:price over 12000 EUR",
    "title": "Alfa Romeo Tonale My24 Tributo Italiano 1.5 T4 160 KM DCT7 Mild-Hybrid",
@@ -18896,6 +18902,12 @@
    "title": "Alle Hersteller Armaturenbrett ohne Airbags gurte",
    "ts": 1797282645,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/alle-hersteller-armaturenbrett-ohne-airbags-gurte-1018770268/"
+  },
+  "willhaben.at:1020871158": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "4er Set Pullover",
+   "ts": 1798315406,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/4er-set-pullover-1020871158/"
   },
   "willhaben.at:1022427543": {
    "status": "reject:price under 500 EUR (parts)",
