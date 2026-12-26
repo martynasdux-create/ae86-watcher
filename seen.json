@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 327,
+   "empty": 328,
    "fails": 0
   },
   "bazos.cz": {
@@ -7929,6 +7929,12 @@
    "ts": 1798288592,
    "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2480947465-originele-toyota-corolla-handleiding-voor-de-gebruiker"
   },
+  "marktplaats:m2480980706": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 corolla schaal 1:18 ignition model",
+   "ts": 1798295220,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2480980706-toyota-ae86-corolla-schaal-1-18-ignition-model"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -9098,6 +9104,12 @@
    "title": "Hot Wheels ELITE64 - TOYOTA COROLLA Levin AE86 Custom",
    "ts": 1797974932,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-elite64-toyota-corolla-levin-ae86-custom-CID88-ID18O2Bu.html"
+  },
+  "olx.pl:1046874700": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels 5-pak",
+   "ts": 1798295242,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-5-pak-CID88-ID18QzWO.html"
   },
   "olx.pl:1047235839": {
    "status": "reject:price under 500 EUR (parts)",
@@ -16562,6 +16574,12 @@
    "title": "Toyota Corolla Cross",
    "ts": 1798236105,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-cross-IDJM0AR.html"
+  },
+  "olx.pt:676380384": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Renault MIDLUM TRIBASCULANTE  16 TON",
+   "ts": 1798295264,
+   "url": "https://www.olx.pt/d/anuncio/renault-midlum-tribasculante-16-ton-IDJM1r2.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
