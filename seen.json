@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 355,
+   "empty": 356,
    "fails": 0
   },
   "bazos.cz": {
@@ -19221,6 +19221,12 @@
    "ts": 1797572166,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-groesse-86-1030746404/"
   },
+  "willhaben.at:1033569634": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sweathose von C&A Gr. 86",
+   "ts": 1798375124,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sweathose-von-c-a-gr-86-1033569634/"
+  },
   "willhaben.at:1034767673": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kurze Hose Größe 92",
@@ -19514,6 +19520,12 @@
    "title": "Body Kurzarm Größe 92",
    "ts": 1797272007,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/body-kurzarm-groesse-92-1216577626/"
+  },
+  "willhaben.at:1217694065": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sweathose von C&A Gr. 86",
+   "ts": 1798375124,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sweathose-von-c-a-gr-86-1217694065/"
   },
   "willhaben.at:1224145545": {
    "status": "reject:price under 500 EUR (parts)",
