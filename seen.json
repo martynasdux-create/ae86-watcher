@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 358,
+   "empty": 359,
    "fails": 0
   },
   "bazos.cz": {
@@ -4749,6 +4749,12 @@
    "ts": 1798381665,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hardtuned-toyota-ae86-kleidung-jacke-t-shirt-shirt-groesse-m/3608731734-160-3456"
   },
+  "kleinanzeigen:3608768054": {
+   "status": "reject:no AE86 keyword",
+   "title": "Spülbecken inkl. Wasserhahn / Miscbatterie",
+   "ts": 1798383726,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/spuelbecken-inkl-wasserhahn-miscbatterie/3608768054-86-9267"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -5438,6 +5444,12 @@
    "title": "Hot Wheels Premium ´72 Toyota Corolla Levin Japan Historics",
    "ts": 1796901055,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2457673942-hot-wheels-premium-72-toyota-corolla-levin-japan-historics"
+  },
+  "marktplaats:m2458378881": {
+   "status": "reject:generic Corolla without a 1983-1987 year",
+   "title": "Accu (Hybride) van een Toyota Corolla",
+   "ts": 1798383741,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2458378881-accu-hybride-van-een-toyota-corolla"
   },
   "marktplaats:m2459913276": {
    "status": "reject:no AE86 keyword",
@@ -10449,6 +10461,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/naba-slim-toyota-gt86-subaru-brz-scion-fr-s-CID5-ID1cH7an.html"
   },
+  "olx.pl:1103900218": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Ford Mustang Ford Mustang GT PREMIUM",
+   "ts": 1798383766,
+   "url": "https://www.olx.pl/d/oferta/ford-mustang-ford-mustang-gt-premium-CID5-ID1cHQSe.html"
+  },
   "olx.pl:1103910526": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot wheels Toyota Ae86 Sprinter Truneo nie Sth Th Chase prezent dla kolekcjonera",
@@ -12308,6 +12326,12 @@
    "title": "Trino: The Definitive Guide",
    "ts": 1797609947,
    "url": "https://www.olx.pl/d/oferta/trino-the-definitive-guide-CID751-IDZ28kD.html"
+  },
+  "olx.pl:904175118": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels 5 pak",
+   "ts": 1798383766,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-5-pak-CID88-IDZbPfE.html"
   },
   "olx.pl:908291745": {
    "status": "reject:price under 500 EUR (parts)",
