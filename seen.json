@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 349,
+   "empty": 350,
    "fails": 0
   },
   "bazos.cz": {
@@ -5138,6 +5138,48 @@
    "title": "Accu (Hybride) van een Toyota Corolla",
    "ts": 1798191713,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2434053208-accu-hybride-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434930762": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ruitenwissermotor achter van een Toyota Corolla",
+   "ts": 1798357621,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2434930762-ruitenwissermotor-achter-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434938061": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ruitenwissermotor achter van een Toyota Corolla",
+   "ts": 1798357621,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2434938061-ruitenwissermotor-achter-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434938123": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ruitenwissermotor voor van een Toyota Corolla",
+   "ts": 1798357621,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2434938123-ruitenwissermotor-voor-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434938209": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Achterlicht rechts van een Toyota Corolla",
+   "ts": 1798357621,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2434938209-achterlicht-rechts-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434941227": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aandrijfas rechts-voor van een Toyota Corolla",
+   "ts": 1798357621,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2434941227-aandrijfas-rechts-voor-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434941256": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ruitenwissermotor achter van een Toyota Corolla",
+   "ts": 1798357621,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2434941256-ruitenwissermotor-achter-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434941480": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aandrijfas links-voor van een Toyota Corolla",
+   "ts": 1798357621,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2434941480-aandrijfas-links-voor-van-een-toyota-corolla"
   },
   "marktplaats:m2435934628": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19455,6 +19497,12 @@
    "ts": 1797839771,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jeanshose-gr-86-1311794281/"
   },
+  "willhaben.at:1314235000": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2 Stück H7/ H8/ H11 Osram LED Lampen, 6000K, Xenon-Optik, Plug&Play, Neu!",
+   "ts": 1798357691,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stueck-h7-h8-h11-osram-led-lampen-6000k-xenon-optik-plug-play-neu-1314235000/"
+  },
   "willhaben.at:1315490201": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Pyjama Gr. 86",
@@ -20391,6 +20439,12 @@
    "ts": 1797407553,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-fliege-schwarz-groesse-86-1888980010/"
   },
+  "willhaben.at:1894089286": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "KINDER HEMD",
+   "ts": 1798357691,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-hemd-1894089286/"
+  },
   "willhaben.at:1894987546": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Premium Toyota AE86 Sprinter Tureno Japan Historics",
@@ -20570,6 +20624,12 @@
    "title": "Typenschein TOYOTA COROLLA GT AE 82",
    "ts": 1798219919,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/typenschein-toyota-corolla-gt-ae-82-1969386399/"
+  },
+  "willhaben.at:1974625692": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "4 stk Jogginghosen von c&a, gr 86",
+   "ts": 1798357691,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/4-stk-jogginghosen-von-c-a-gr-86-1974625692/"
   },
   "willhaben.at:1989831870": {
    "status": "reject:price under 500 EUR (parts)",
