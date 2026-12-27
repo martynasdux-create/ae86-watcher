@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 356,
+   "empty": 357,
    "fails": 0
   },
   "bazos.cz": {
@@ -4737,6 +4737,12 @@
    "ts": 1798371547,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-modellauto/3608486828-23-1019"
   },
+  "kleinanzeigen:3608652390": {
+   "status": "reject:no AE86 keyword",
+   "title": "Kurzarmbody 74/80 Alana, Topomini, C&A (86)",
+   "ts": 1798378853,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kurzarmbody-74-80-alana-topomini-c-a-86-/3608652390-22-1275"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -9159,6 +9165,114 @@
    "ts": 1797173060,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-cross-21-ampgt-blotnik-prawy-przod-przedni-CID5-ID18q4bB.html"
   },
+  "olx.pl:1041411694": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Do Driftu Na Sterowanie",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-do-driftu-na-sterowanie-CID88-ID18tEKO.html"
+  },
+  "olx.pl:1041411829": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Na Sterowanie Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-na-sterowanie-do-driftu-nowe-CID88-ID18tEMZ.html"
+  },
+  "olx.pl:1041412001": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Na Sterowanie Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-na-sterowanie-do-driftu-nowe-CID88-ID18tEPL.html"
+  },
+  "olx.pl:1041412149": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Na Sterowanie Nowe Do Driftu",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-na-sterowanie-nowe-do-driftu-CID88-ID18tES9.html"
+  },
+  "olx.pl:1041412300": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Do Driftu Nowe Na Sterowanie",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-do-driftu-nowe-na-sterowanie-CID88-ID18tEUA.html"
+  },
+  "olx.pl:1041412504": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Do Driftu Na Sterowanie",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-do-driftu-na-sterowanie-CID88-ID18tEXS.html"
+  },
+  "olx.pl:1041412709": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tF1b.html"
+  },
+  "olx.pl:1041412869": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tF3L.html"
+  },
+  "olx.pl:1041412950": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tF54.html"
+  },
+  "olx.pl:1041413818": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Na Sterowanie Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-na-sterowanie-do-driftu-nowe-CID88-ID18tFj4.html"
+  },
+  "olx.pl:1041413950": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tFlc.html"
+  },
+  "olx.pl:1041414082": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tFnk.html"
+  },
+  "olx.pl:1041414315": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tFr5.html"
+  },
+  "olx.pl:1041414432": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tFsY.html"
+  },
+  "olx.pl:1041416590": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tG1M.html"
+  },
+  "olx.pl:1041417200": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tGbC.html"
+  },
+  "olx.pl:1041418049": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tGpj.html"
+  },
+  "olx.pl:1041420892": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
+   "ts": 1798378893,
+   "url": "https://www.olx.pl/d/oferta/auto-zdalnie-sterowane-do-driftu-nowe-CID88-ID18tH9a.html"
+  },
   "olx.pl:1041863421": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Auto Zdalnie Sterowane Do Driftu Nowe",
@@ -12872,6 +12986,12 @@
    "title": "Tampa traseira para MacBook Pro 15\" A1286",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/tampa-traseira-para-macbook-pro-15-a1286-IDI0Pqo.html"
+  },
+  "olx.pt:650543035": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Prato de Natal de 1986",
+   "ts": 1798378914,
+   "url": "https://www.olx.pt/d/anuncio/prato-de-natal-de-1986-IDI1BXB.html"
   },
   "olx.pt:650797005": {
    "status": "reject:price under 500 EUR (parts)",
