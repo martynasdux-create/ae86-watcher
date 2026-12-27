@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 352,
+   "empty": 353,
    "fails": 0
   },
   "bazos.cz": {
@@ -4725,6 +4725,12 @@
    "ts": 1798302492,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-supra-ae86-prius/3607994323-23-3826"
   },
+  "kleinanzeigen:3608377349": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot wheels 3x Toyota sprinter trueno ae86 Falken custom / Unikat",
+   "ts": 1798366226,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-3x-toyota-sprinter-trueno-ae86-falken-custom-unikat/3608377349-23-7403"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -5156,6 +5162,12 @@
    "title": "Ruitenwissermotor achter van een Toyota Corolla",
    "ts": 1798357621,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2434930762-ruitenwissermotor-achter-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434931951": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mistlamp links-voor van een Toyota Corolla",
+   "ts": 1798366244,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2434931951-mistlamp-links-voor-van-een-toyota-corolla"
   },
   "marktplaats:m2434938020": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13880,6 +13892,12 @@
    "title": "Farolim direito TOYOTA Corolla Hatchback (_E12_)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/farolim-direito-toyota-corolla-hatchback-e12-IDJjhIf.html"
+  },
+  "olx.pt:669535518": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Binóculos novos AT66",
+   "ts": 1798366289,
+   "url": "https://www.olx.pt/d/anuncio/binculos-novos-at66-IDJjiLY.html"
   },
   "olx.pt:669615521": {
    "status": "reject:price under 500 EUR (parts)",
