@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 362,
+   "empty": 363,
    "fails": 0
   },
   "bazos.cz": {
@@ -9903,6 +9903,12 @@
    "ts": 1797881935,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-truneo-czerwona-hot-wheels-CID88-ID1aSmpI.html"
   },
+  "olx.pl:1076998449": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota Ae86 Blue Wyprzedaż mojej prywatnej kolekcji",
+   "ts": 1798394300,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-blue-wyprzedaz-mojej-prywatnej-kolekcji-CID88-ID1aSYuJ.html"
+  },
   "olx.pl:1077122165": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot wheels toyota ae86 Sprinter trueno",
@@ -17313,6 +17319,12 @@
    "ts": 1797580492,
    "url": "https://www.olx.ro/d/oferta/sistem-audio-boxe-laptop-hp-i7-15-envy-15-ae166nz-bang-olufsen-IDjkaoa.html"
   },
+  "olx.ro:287102122": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Locomotive scara HO trenulet electric",
+   "ts": 1798394308,
+   "url": "https://www.olx.ro/d/oferta/locomotive-scara-ho-trenulet-electric-IDjqEno.html"
+  },
   "olx.ro:287201629": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Update hărți navigatie 2026 Toyota Corolla CH-R RAV4 Avensis Hilux",
@@ -19833,6 +19845,12 @@
    "ts": 1798310026,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/-aktion-kleinkind-badeanzug-bikini-gr-86-92-1235328989/"
   },
+  "willhaben.at:1240519148": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kurze Hose",
+   "ts": 1798394349,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kurze-hose-1240519148/"
+  },
   "willhaben.at:1242785843": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels - Toyota AE86 Sprinter Trueno (HCW77) NEU+ OVP",
@@ -21038,6 +21056,12 @@
    "title": "Briefmarken österreich postfrisch MarkenBücher personalisierte Marken",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/briefmarken-oesterreich-postfrisch-markenbuecher-personalisierte-marken-1949811082/"
+  },
+  "willhaben.at:1950371801": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Set bestehend aus Kleid und T-Shirt, C&A, Gr. 86",
+   "ts": 1798394349,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/set-bestehend-aus-kleid-und-t-shirt-c-a-gr-86-1950371801/"
   },
   "willhaben.at:1955266479": {
    "status": "reject:price under 500 EUR (parts)",
