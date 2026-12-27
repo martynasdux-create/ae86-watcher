@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 361,
+   "empty": 362,
    "fails": 0
   },
   "bazos.cz": {
@@ -4766,6 +4766,12 @@
    "title": "Spülbecken inkl. Wasserhahn / Miscbatterie",
    "ts": 1798383726,
    "url": "https://www.kleinanzeigen.de/s-anzeige/spuelbecken-inkl-wasserhahn-miscbatterie/3608768054-86-9267"
+  },
+  "kleinanzeigen:3608899568": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE 86 Sprinter Trueno",
+   "ts": 1798392312,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae-86-sprinter-trueno/3608899568-223-717"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -17157,6 +17163,12 @@
    "ts": 1798320766,
    "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-6-hybrid-allure-e-eat8-IDJM385.html"
   },
+  "olx.pt:676389350": {
+   "status": "reject:no AE86 keyword",
+   "title": "Vendo toyota corola D4D 5 portas",
+   "ts": 1798392375,
+   "url": "https://www.olx.pt/d/anuncio/vendo-toyota-corola-d4d-5-portas-IDJM3LE.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -18813,6 +18825,12 @@
    "ts": 1797932623,
    "url": "https://www.olx.ro/d/oferta/iphone-15-pro-128gb-IDlc4ZD.html"
   },
+  "olx.ro:313282813": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Nissan / Honda / Toyota",
+   "ts": 1798392359,
+   "url": "https://www.olx.ro/d/oferta/hot-wheels-nissan-honda-toyota-IDlcwaB.html"
+  },
   "otomoto.pl:6E9fO8": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla",
@@ -19520,6 +19538,12 @@
    "title": "Hot Wheels Sammlung 14 Stück - Audi BMW Ferrari Mazda Toyota Mercedes - OVP",
    "ts": 1798133775,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-sammlung-14-stueck-audi-bmw-ferrari-mazda-toyota-mercedes-ovp-1054217381/"
+  },
+  "willhaben.at:1062486848": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Baby Bademantel Größe 80/86",
+   "ts": 1798392403,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-bademantel-groesse-80-86-1062486848/"
   },
   "willhaben.at:1065635257": {
    "status": "reject:price under 500 EUR (parts)",
