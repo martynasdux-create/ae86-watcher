@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 350,
+   "empty": 351,
    "fails": 0
   },
   "bazos.cz": {
@@ -189,8 +189,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 7,
-   "retry_at": 1798360640.9353926
+   "fails": 8,
+   "retry_at": 1798447114.6011329
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -5139,11 +5139,29 @@
    "ts": 1798191713,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2434053208-accu-hybride-van-een-toyota-corolla"
   },
+  "marktplaats:m2434930385": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Achterlicht links van een Toyota Corolla",
+   "ts": 1798360656,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2434930385-achterlicht-links-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434930711": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mistlamp rechts-voor van een Toyota Corolla",
+   "ts": 1798360656,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2434930711-mistlamp-rechts-voor-van-een-toyota-corolla"
+  },
   "marktplaats:m2434930762": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Ruitenwissermotor achter van een Toyota Corolla",
    "ts": 1798357621,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2434930762-ruitenwissermotor-achter-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434938020": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Buitenspiegel links van een Toyota Corolla",
+   "ts": 1798360656,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2434938020-buitenspiegel-links-van-een-toyota-corolla"
   },
   "marktplaats:m2434938061": {
    "status": "reject:price under 500 EUR (parts)",
@@ -5162,6 +5180,12 @@
    "title": "Achterlicht rechts van een Toyota Corolla",
    "ts": 1798357621,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2434938209-achterlicht-rechts-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434938215": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ruitmechaniek 2Deurs links-voor van een Toyota Corolla",
+   "ts": 1798360656,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2434938215-ruitmechaniek-2deurs-links-voor-van-een-toyota-corolla"
   },
   "marktplaats:m2434941227": {
    "status": "reject:price under 500 EUR (parts)",
@@ -7904,6 +7928,12 @@
    "title": "Siemens inbouw vaatwaser",
    "ts": 1798156806,
    "url": "https://www.marktplaats.nl/v/witgoed-en-apparatuur/vaatwasmachines/m2480455237-siemens-inbouw-vaatwaser"
+  },
+  "marktplaats:m2480465760": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla E21 Full LED koplamp rechts",
+   "ts": 1798360656,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2480465760-toyota-corolla-e21-full-led-koplamp-rechts"
   },
   "marktplaats:m2480555290": {
    "status": "reject:parts listing",
@@ -12548,6 +12578,12 @@
    "title": "Trenó para criança",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/tren-para-criana-IDFURA8.html"
+  },
+  "olx.pt:621932631": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete decathlon",
+   "ts": 1798360695,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-decathlon-IDG5z5t.html"
   },
   "olx.pt:627141408": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19352,6 +19388,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae86-sprinter-trueno-1209663469/"
+  },
+  "willhaben.at:1213990228": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "BM Holly Fr Legends Mini Drift Auto AE86",
+   "ts": 1798360726,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bm-holly-fr-legends-mini-drift-auto-ae86-1213990228/"
   },
   "willhaben.at:1216577626": {
    "status": "reject:price under 500 EUR (parts)",
