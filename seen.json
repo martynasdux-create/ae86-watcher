@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 348,
+   "empty": 349,
    "fails": 0
   },
   "bazos.cz": {
@@ -7977,6 +7977,12 @@
    "ts": 1798339253,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2481112400-toyota-corolla-hb-ts-03-19-schachtlijst-li-a-hb-originee"
   },
+  "marktplaats:m2481127651": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno Nieuw in Verpakking",
+   "ts": 1798353684,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-auto-s-en-voertuigen/m2481127651-hot-wheels-toyota-ae86-sprinter-trueno-nieuw-in-verpakking"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -14661,6 +14667,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/hot-wheels-toyota-ae86-sprinter-trueno-IDJyiH8.html"
   },
+  "olx.pt:673128538": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Goodyear Eagle F1 Asymetric 5 - 225/45/17 - Como NOVOS",
+   "ts": 1798353726,
+   "url": "https://www.olx.pt/d/anuncio/pneus-goodyear-eagle-f1-asymetric-5-225-45-17-como-novos-IDJyntU.html"
+  },
   "olx.pt:673149438": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Farol Toyota Corolla ( E11) 1997-2002",
@@ -15441,6 +15453,18 @@
    "ts": 1797834520,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-5-vvt-i-exclusive-IDJFPc9.html"
   },
+  "olx.pt:674911238": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Bridgestone Turanza T005 - 205/55/16 - Como NOVOS",
+   "ts": 1798353726,
+   "url": "https://www.olx.pt/d/anuncio/pneus-bridgestone-turanza-t005-205-55-16-como-novos-IDJFRf8.html"
+  },
+  "olx.pt:674911335": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Bridgestone Turanza T005 - 205/55/16 - Como NOVOS",
+   "ts": 1798353726,
+   "url": "https://www.olx.pt/d/anuncio/pneus-bridgestone-turanza-t005-205-55-16-como-novos-IDJFRgH.html"
+  },
   "olx.pt:674916200": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Capacete unisexo",
@@ -15920,6 +15944,12 @@
    "title": "Capitan TRUENO 10 vols. - Coleção nova",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/capitan-trueno-10-vols-coleo-nova-IDJJTtD.html"
+  },
+  "olx.pt:675901236": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pneus Uniroyal RainSport 5 - 205/55/16 - Como NOVOS",
+   "ts": 1798353726,
+   "url": "https://www.olx.pt/d/anuncio/pneus-uniroyal-rainsport-5-205-55-16-como-novos-IDJK0MQ.html"
   },
   "olx.pt:675905545": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19593,6 +19623,12 @@
    "ts": 1798271342,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-strickpullis-zopfmuster-gr-86-92-je-ab-1417538566/"
   },
+  "willhaben.at:1418023327": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hose",
+   "ts": 1798353752,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hose-1418023327/"
+  },
   "willhaben.at:1421420757": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "MISS GRANT HOSENROCK",
@@ -20282,6 +20318,12 @@
    "title": "Skianzug / Schneeset GR 86-98",
    "ts": 1797157648,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/skianzug-schneeset-gr-86-98-1825396733/"
+  },
+  "willhaben.at:182561038": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Universal PKW Kunstleder Alcantara Sitzbezüge für Vordersitze und/oder Rückbank (3 oder 5-Sitzer) ab 39,99 - Jetzt zusät",
+   "ts": 1798353752,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/universal-pkw-kunstleder-alcantara-sitzbezuege-fuer-vordersitze-und-oder-rueckbank-3-oder-5-sitzer-ab-39-99-jetzt-zusaetzlich-5-sonder-willhabenrabatt-182561038/"
   },
   "willhaben.at:1840995474": {
    "status": "reject:price under 500 EUR (parts)",
