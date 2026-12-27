@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 370,
+   "empty": 371,
    "fails": 0
   },
   "bazos.cz": {
@@ -17252,6 +17252,18 @@
    "title": "Terreno contruçao",
    "ts": 1798408823,
    "url": "https://www.olx.pt/d/anuncio/terreno-contruao-IDJM5jy.html"
+  },
+  "olx.pt:676401264": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Conjunto miniaturas hot wheels",
+   "ts": 1798415965,
+   "url": "https://www.olx.pt/d/anuncio/conjunto-miniaturas-hot-wheels-IDJM6RO.html"
+  },
+  "olx.pt:676401487": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Vendo Admissão 86mm",
+   "ts": 1798415965,
+   "url": "https://www.olx.pt/d/anuncio/vendo-admisso-86mm-IDJM6Wp.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
