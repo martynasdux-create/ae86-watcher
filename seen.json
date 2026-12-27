@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 365,
+   "empty": 366,
    "fails": 0
   },
   "bazos.cz": {
@@ -12440,6 +12440,12 @@
    "title": "Uchwyt wspornik ścienny Samsung WMN5090AE do telewizorów LCD i Plasma.",
    "ts": 1797514365,
    "url": "https://www.olx.pl/d/oferta/uchwyt-wspornik-scienny-samsung-wmn5090ae-do-telewizorow-lcd-i-plasma-CID99-ID10OVf8.html"
+  },
+  "olx.pl:930421818": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Klocki wzór LEGO TOYOTA AE86 Autko Samochodzik Prezent Hit  OldSchool",
+   "ts": 1798401884,
+   "url": "https://www.olx.pl/d/oferta/klocki-wzor-lego-toyota-ae86-autko-samochodzik-prezent-hit-oldschool-CID88-ID10XXdv.html"
   },
   "olx.pl:931955218": {
    "status": "reject:price under 500 EUR (parts)",
