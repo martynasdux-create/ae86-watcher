@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 364,
+   "empty": 365,
    "fails": 0
   },
   "bazos.cz": {
@@ -1568,6 +1568,24 @@
    "title": "Toyota Corolla KE30",
    "ts": 1798389393,
    "url": "https://www.2dehands.be/v/auto-s/oldtimers/m2481353193-toyota-corolla-ke30"
+  },
+  "2dehands:m2481429656": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bumperhoek rechts-achter van een Ford Transit",
+   "ts": 1798399862,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2481429656-bumperhoek-rechts-achter-van-een-ford-transit"
+  },
+  "2dehands:m2481430834": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Radio CD Speler van een Ford Transit",
+   "ts": 1798399862,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/elektronica-en-kabels/m2481430834-radio-cd-speler-van-een-ford-transit"
+  },
+  "2dehands:m2481431060": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bumperhoek links-achter van een Ford Transit",
+   "ts": 1798399862,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2481431060-bumperhoek-links-achter-van-een-ford-transit"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -3813,6 +3831,12 @@
    "ts": 1796984635,
    "url": "https://www.kleinanzeigen.de/s-anzeige/neu-hot-wheels-elite64-ae86-toyota-corolla-levin-ae86-jcv06/3516001758-23-5525"
   },
+  "kleinanzeigen:3525388853": {
+   "status": "reject:parts listing",
+   "title": "Toyota AE86 MR2 Celica Ta22 TA23 Ansaugbrücke Weber",
+   "ts": 1798399829,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-mr2-celica-ta22-ta23-ansaugbruecke-weber/3525388853-223-2433"
+  },
   "kleinanzeigen:3525773966": {
    "status": "reject:year 1996 is outside 1983-1987",
    "title": "Toyota Corolla 1.4 XLi Benzin / TÜV 05.2028 / Automatik",
@@ -5234,6 +5258,12 @@
    "title": "Ruitmechaniek 2Deurs rechts-voor van een Toyota Corolla",
    "ts": 1798363806,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2434938132-ruitmechaniek-2deurs-rechts-voor-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434938197": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aandrijfas rechts-voor van een Toyota Corolla",
+   "ts": 1798399846,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2434938197-aandrijfas-rechts-voor-van-een-toyota-corolla"
   },
   "marktplaats:m2434938209": {
    "status": "reject:price under 500 EUR (parts)",
