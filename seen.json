@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 351,
+   "empty": 352,
    "fails": 0
   },
   "bazos.cz": {
@@ -5175,6 +5175,12 @@
    "ts": 1798357621,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2434938123-ruitenwissermotor-voor-van-een-toyota-corolla"
   },
+  "marktplaats:m2434938132": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ruitmechaniek 2Deurs rechts-voor van een Toyota Corolla",
+   "ts": 1798363806,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2434938132-ruitmechaniek-2deurs-rechts-voor-van-een-toyota-corolla"
+  },
   "marktplaats:m2434938209": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Achterlicht rechts van een Toyota Corolla",
@@ -8055,6 +8061,12 @@
    "ts": 1798353684,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-auto-s-en-voertuigen/m2481127651-hot-wheels-toyota-ae86-sprinter-trueno-nieuw-in-verpakking"
   },
+  "marktplaats:m2481139246": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 200 Business Plus Team",
+   "ts": 1798363806,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2481139246-toyota-corolla-touring-sports-hybrid-200-business-plus-team"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -8894,6 +8906,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797783775,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID16NBLj.html"
+  },
+  "olx.pl:1017632137": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Levin (AE86) Custom Hot Wheels Elite64",
+   "ts": 1798363828,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-levin-ae86-custom-hot-wheels-elite64-CID88-ID16RSBz.html"
   },
   "olx.pl:1018495248": {
    "status": "reject:price under 500 EUR (parts)",
@@ -9908,6 +9926,18 @@
    "title": "klamka klapy tylnych drzwi ford transit 86-00",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/klamka-klapy-tylnych-drzwi-ford-transit-86-00-CID5-ID1bD0Ge.html"
+  },
+  "olx.pl:1088315261": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Autko Majorette hot wheels matchbox mini gt welly siku maisto toyota AE 86",
+   "ts": 1798363828,
+   "url": "https://www.olx.pl/d/oferta/autko-majorette-hot-wheels-matchbox-mini-gt-welly-siku-maisto-toyota-ae-86-CID88-ID1bEswX.html"
+  },
+  "olx.pl:1088315463": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Autko Majorette hot wheels matchbox mini gt welly siku maisto toyota AE 86",
+   "ts": 1798363828,
+   "url": "https://www.olx.pl/d/oferta/autko-majorette-hot-wheels-matchbox-mini-gt-welly-siku-maisto-toyota-ae-86-CID88-ID1bEszd.html"
   },
   "olx.pl:1088441839": {
    "status": "reject:price under 500 EUR (parts)",
@@ -18974,6 +19004,12 @@
    "title": "Toyota Ae86 turvakaari",
    "ts": 1798288651,
    "url": "https://www.tori.fi/recommerce/forsale/item/51597219"
+  },
+  "tori.fi:51620696": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels 2026 HW J-Imports – 9/10 kokoelma (JDM)",
+   "ts": 1798363864,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51620696"
   },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
