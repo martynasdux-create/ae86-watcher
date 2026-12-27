@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 353,
+   "empty": 354,
    "fails": 0
   },
   "bazos.cz": {
@@ -8079,6 +8079,12 @@
    "ts": 1798363806,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2481139246-toyota-corolla-touring-sports-hybrid-200-business-plus-team"
   },
+  "marktplaats:m2481186754": {
+   "status": "reject:no AE86 keyword",
+   "title": "Origineel instructieboekje Toyota Corolla 1980",
+   "ts": 1798369219,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/handleidingen-en-instructieboekjes/m2481186754-origineel-instructieboekje-toyota-corolla-1980"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -12512,6 +12518,12 @@
    "title": "Tronco para decoração",
    "ts": 1797674513,
    "url": "https://www.olx.pt/d/anuncio/tronco-para-decorao-IDBhwni.html"
+  },
+  "olx.pt:551403397": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Cinto trabalho",
+   "ts": 1798369262,
+   "url": "https://www.olx.pt/d/anuncio/cinto-trabalho-IDBjDdb.html"
   },
   "olx.pt:552636590": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19610,6 +19622,12 @@
    "title": "Bodys kurz",
    "ts": 1797421187,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bodys-kurz-1316499799/"
+  },
+  "willhaben.at:1320855357": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "NEUWERTIGE! Mädchen wendbare C&A Winterjacke Gr. 86 / beidseitig tragbare Winterjacke von C&A Gr. 86 / warme Steppjacke ",
+   "ts": 1798369289,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/neuwertige-maedchen-wendbare-c-a-winterjacke-gr-86-beidseitig-tragbare-winterjacke-von-c-a-gr-86-warme-steppjacke-mit-kapuze-groesse-86-1320855357/"
   },
   "willhaben.at:1324085311": {
    "status": "reject:price under 500 EUR (parts)",
