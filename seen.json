@@ -172,12 +172,12 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 390,
+   "empty": 391,
    "fails": 0
   },
   "bazos.cz": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "bazos.sk": {
    "alerted": false,
@@ -2056,6 +2056,12 @@
    "title": "Skjutbar sidoruta rally / racing",
    "ts": 1797095368,
    "url": "https://www.blocket.se/recommerce/forsale/item/20827878"
+  },
+  "blocket.se:25145852": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Monterat & klart i Sthlm Nya Vinter-, & sommardäck alla storlekar finns! år 2026",
+   "ts": 1798489970,
+   "url": "https://www.blocket.se/recommerce/forsale/item/25145852"
   },
   "blocket.se:25561331": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8327,6 +8333,12 @@
    "ts": 1798479593,
    "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2481807821-toyota-touch-2-go-go-plus-europa-navigatie-update-2026"
   },
+  "marktplaats:m2481871175": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels XL 1987 Toyota AE86 Sprinter Trueno",
+   "ts": 1798489916,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2481871175-hot-wheels-xl-1987-toyota-ae86-sprinter-trueno"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -13852,6 +13864,12 @@
    "title": "Autógrafo Carlos Paião",
    "ts": 1797600561,
    "url": "https://www.olx.pt/d/anuncio/autgrafo-carlos-paio-IDIDKW7.html"
+  },
+  "olx.pt:659784075": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trincha            .",
+   "ts": 1798489961,
+   "url": "https://www.olx.pt/d/anuncio/trincha-IDIEnYD.html"
   },
   "olx.pt:659968904": {
    "status": "reject:price under 500 EUR (parts)",
