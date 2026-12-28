@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 381,
+   "empty": 382,
    "fails": 0
   },
   "bazos.cz": {
@@ -11973,6 +11973,12 @@
    "ts": 1797961071,
    "url": "https://www.olx.pl/d/oferta/turbosprezarka-turbo-auris-yaris-corolla-1-4-d4d-1nd-tv-90km-CID5-IDFOqQX.html"
   },
+  "olx.pl:623310715": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kurtyna powietrzna 120cm bez nagrzewnicy z czujnikiem magnetycznym",
+   "ts": 1798458095,
+   "url": "https://www.olx.pl/d/oferta/kurtyna-powietrzna-120cm-bez-nagrzewnicy-z-czujnikiem-magnetycznym-CID4269-IDGblAD.html"
+  },
   "olx.pl:629928726": {
    "status": "reject:generic Corolla without a 1983-1987 year",
    "title": "FELGI R19 5x114,3 KIA Optima Sorento III Sportage 4 EV6 CV Proceed",
@@ -14432,6 +14438,24 @@
    "title": "Caixa de direção Audi A3 1.6i",
    "ts": 1797595998,
    "url": "https://www.olx.pt/d/anuncio/caixa-de-direo-audi-a3-1-6i-IDJjR3q.html"
+  },
+  "olx.pt:669668721": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pintura - Natureza Morta - Século XIX",
+   "ts": 1798458119,
+   "url": "https://www.olx.pt/d/anuncio/pintura-natureza-morta-sculo-xix-IDJjRqp.html"
+  },
+  "olx.pt:669675294": {
+   "status": "reject:no AE86 keyword",
+   "title": "Pintura - Escola Europeia - Século XVIII",
+   "ts": 1798458119,
+   "url": "https://www.olx.pt/d/anuncio/pintura-escola-europeia-sculo-xviii-IDJjT8q.html"
+  },
+  "olx.pt:669676361": {
+   "status": "reject:no AE86 keyword",
+   "title": "Pintura - Escola Europeia",
+   "ts": 1798458119,
+   "url": "https://www.olx.pt/d/anuncio/pintura-escola-europeia-IDJjTpD.html"
   },
   "olx.pt:669719105": {
    "status": "reject:price under 500 EUR (parts)",
