@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 371,
+   "empty": 372,
    "fails": 0
   },
   "bazos.cz": {
@@ -5246,6 +5246,12 @@
    "title": "Mistlamp links-voor van een Toyota Corolla",
    "ts": 1798366244,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2434931951-mistlamp-links-voor-van-een-toyota-corolla"
+  },
+  "marktplaats:m2434934986": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Buitenspiegel links van een Toyota Corolla",
+   "ts": 1798419403,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2434934986-buitenspiegel-links-van-een-toyota-corolla"
   },
   "marktplaats:m2434938020": {
    "status": "reject:price under 500 EUR (parts)",
