@@ -172,12 +172,12 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 389,
+   "empty": 390,
    "fails": 0
   },
   "bazos.cz": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "bazos.sk": {
    "alerted": false,
