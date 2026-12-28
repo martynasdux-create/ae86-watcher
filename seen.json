@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 387,
+   "empty": 388,
    "fails": 0
   },
   "bazos.cz": {
@@ -7967,6 +7967,12 @@
    "ts": 1797939350,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479671540-toyota-corolla-1-8-hybrid-comfort"
   },
+  "marktplaats:m2479684240": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Style | camera | stoelverwarming |",
+   "ts": 1798479593,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2479684240-toyota-corolla-1-8-hybrid-style-camera-stoelverwarming"
+  },
   "marktplaats:m2479745787": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "VW Golf 6 Aircoleiding (1K0820721AE)",
@@ -8308,6 +8314,12 @@
    "title": "Toyota Corolla 1.8 5-Drs Hybrid carplay, navi NLauto",
    "ts": 1798476211,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2481792092-toyota-corolla-1-8-5-drs-hybrid-carplay-navi-nlauto"
+  },
+  "marktplaats:m2481807821": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Touch 2 Go / Go Plus – Europa Navigatie Update 2026 ✅",
+   "ts": 1798479593,
+   "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2481807821-toyota-touch-2-go-go-plus-europa-navigatie-update-2026"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -10642,6 +10654,12 @@
    "title": "Hot Wheels Toyota AE-86 Corolla (2006) First Editions",
    "ts": 1798408802,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae-86-corolla-2006-first-editions-CID88-ID1cx96M.html"
+  },
+  "olx.pl:1101518775": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "błotnik przedni przód prawy mercedes a-klasa w177 19->",
+   "ts": 1798479615,
+   "url": "https://www.olx.pl/d/oferta/blotnik-przedni-przod-prawy-mercedes-a-klasa-w177-19-CID5-ID1cxRlR.html"
   },
   "olx.pl:1101735013": {
    "status": "reject:price under 500 EUR (parts)",
