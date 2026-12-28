@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 377,
+   "empty": 378,
    "fails": 0
   },
   "bazos.cz": {
@@ -8199,6 +8199,12 @@
    "ts": 1798387201,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2481334894-hotwheels-2-pack-hot-wheels-toyota-ae-86"
   },
+  "marktplaats:m2481541691": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota COROLLA Corolla Touring Sports HYBRID Automaat 140pk",
+   "ts": 1798442231,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2481541691-toyota-corolla-corolla-touring-sports-hybrid-automaat-140pk"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -9230,6 +9236,12 @@
    "title": "Klocki do złożenia jak Toyota AE86 Trueno ok. 380 elementów",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/klocki-do-zlozenia-jak-toyota-ae86-trueno-ok-380-elementow-CID88-ID1863l9.html"
+  },
+  "olx.pl:1036058521": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE-86 Corolla (AE86) - Hot Wheels (GReddy)",
+   "ts": 1798442257,
+   "url": "https://www.olx.pl/d/oferta/toyota-ae-86-corolla-ae86-hot-wheels-greddy-CID88-ID187c9j.html"
   },
   "olx.pl:1037125476": {
    "status": "reject:price under 500 EUR (parts)",
@@ -11876,6 +11888,12 @@
    "title": "Plaszcz welniany Alwero wełna merino S/M teddy sand brown",
    "ts": 1798320747,
    "url": "https://www.olx.pl/d/oferta/plaszcz-welniany-alwero-welna-merino-s-m-teddy-sand-brown-CID87-ID1dQVfj.html"
+  },
+  "olx.pl:1121044373": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla GR_SPORT 1,8 Hybrid 122 KM hatchback",
+   "ts": 1798442257,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-gr-sport-1-8-hybrid-122-km-hatchback-CID5-ID1dRMQR.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17403,6 +17421,12 @@
    "ts": 1797530593,
    "url": "https://www.olx.ro/d/oferta/sistem-denon-720-IDiTBJL.html"
   },
+  "olx.ro:283475314": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Harti navigatie TOYOTA Touch and Go + Auris Prius Yaris CH-R Corolla",
+   "ts": 1798442264,
+   "url": "https://www.olx.ro/d/oferta/harti-navigatie-toyota-touch-and-go-auris-prius-yaris-ch-r-corolla-IDjbqSu.html"
+  },
   "olx.ro:283603898": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Harti navigatie Toyota Touch & GO Auris Corolla CH-R RAV4 Hilux Prius+",
@@ -18494,6 +18518,12 @@
    "title": "Amortizor Portbagaj Spate Stanga Nty Bmw Seria 7 F01 / F02 / F03 / F04 2007-2015 AE-BM-121",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/amortizor-portbagaj-spate-stanga-nty-bmw-seria-7-f01-f02-f03-f04-2007-2015-ae-bm-121-IDl96Rh.html"
+  },
+  "olx.ro:312526738": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Senzor Parcare Fata / Spate Nty 1S0919275CGRU EPDC-AU-007",
+   "ts": 1798442264,
+   "url": "https://www.olx.ro/d/oferta/senzor-parcare-fata-spate-nty-1s0919275cgru-epdc-au-007-IDl9ktQ.html"
   },
   "olx.ro:312527856": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20727,6 +20757,12 @@
    "ts": 1797777809,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/toyota-2t-g-2tg-motordichtungssatz-neu-celica-ta22-ta23-ta40-ta61-gt-1-6-corolla-te71-levin-sprinter-carina-dichtsatz-dichtungssatz-dichtungsvollsatz-motordichtsatz-1702575215/"
   },
+  "willhaben.at:1702889623": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bademantel C&A 80 86",
+   "ts": 1798442316,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bademantel-c-a-80-86-1702889623/"
+  },
   "willhaben.at:1707927362": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kinder Jean Gummizug Reißverschluss rückwärts 1 Tasche vorne 2 Hosenträger rot/ lila Hosenbein Herz aufgenäht Gr.86",
@@ -21002,6 +21038,12 @@
    "title": "2 Stück Langarm T-shirts gr. 86-92",
    "ts": 1798292395,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stueck-langarm-t-shirts-gr-86-92-1846001016/"
+  },
+  "willhaben.at:1846066363": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hotwheels Toyota AE86 Sprinter Trueno RealRiders",
+   "ts": 1798442316,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hotwheels-toyota-ae86-sprinter-trueno-realriders-1846066363/"
   },
   "willhaben.at:1846781871": {
    "status": "reject:price under 500 EUR (parts)",
