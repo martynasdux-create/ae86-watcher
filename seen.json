@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 392,
+   "empty": 393,
    "fails": 0
   },
   "bazos.cz": {
@@ -3526,6 +3526,12 @@
    "title": "Travers KP61 Starlet",
    "ts": 1797964804,
    "url": "https://www.finn.no/recommerce/forsale/item/483256409"
+  },
+  "finn.no:483475547": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Masse KE70 deler selges!",
+   "ts": 1798497176,
+   "url": "https://www.finn.no/recommerce/forsale/item/483475547"
   },
   "jofogas.hu:162367092": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8362,6 +8368,12 @@
    "title": "Hot Wheels XL 1987 Toyota AE86 Sprinter Trueno",
    "ts": 1798489916,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2481871175-hot-wheels-xl-1987-toyota-ae86-sprinter-trueno"
+  },
+  "marktplaats:m2481890629": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Nieuw: Ridex Remblokkenset (402B0421) - Toyota & Nissan",
+   "ts": 1798497121,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/auto-accessoires/m2481890629-nieuw-ridex-remblokkenset-402b0421-toyota-nissan"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20800,6 +20812,12 @@
    "title": "MISS GRANT HOSENROCK",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/miss-grant-hosenrock-1421420757/"
+  },
+  "willhaben.at:1429445678": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Disney Baby Hose Gr. 86 Schwarz Micky Maus Hände Knie Patches Jogginghose",
+   "ts": 1798497199,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/disney-baby-hose-gr-86-schwarz-micky-maus-haende-knie-patches-jogginghose-1429445678/"
   },
   "willhaben.at:1430178222": {
    "status": "reject:price under 500 EUR (parts)",
