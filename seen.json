@@ -164,7 +164,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 379,
+   "empty": 380,
    "fails": 0
   },
   "bazos.cz": {
@@ -8204,6 +8204,12 @@
    "title": "Toyota COROLLA Corolla Touring Sports HYBRID Automaat 140pk",
    "ts": 1798442231,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2481541691-toyota-corolla-corolla-touring-sports-hybrid-automaat-140pk"
+  },
+  "marktplaats:m2481566593": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 140 GR Sport *DEMO* | S",
+   "ts": 1798451548,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2481566593-toyota-corolla-touring-sports-hybrid-140-gr-sport-demo-s"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -21002,6 +21008,12 @@
    "title": "Buben t-shirt von C&A Größe 86",
    "ts": 1797503877,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/buben-t-shirt-von-c-a-groesse-86-1817010436/"
+  },
+  "willhaben.at:1818598151": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
+   "ts": 1798451619,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae86-sprinter-trueno-1818598151/"
   },
   "willhaben.at:1819381138": {
    "status": "reject:price under 500 EUR (parts)",
