@@ -168,7 +168,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 383,
+   "empty": 384,
    "fails": 0
   },
   "bazos.cz": {
@@ -11941,6 +11941,12 @@
    "ts": 1798462045,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-levin-gt-apex-ae86-rwb-purple-model-w-skali-164-diecast-team-CID4042-ID1dRVsL.html"
   },
+  "olx.pl:1121096284": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Majorette isuzu npr + toyota sprinter trueno (ae86)",
+   "ts": 1798466261,
+   "url": "https://www.olx.pl/d/oferta/majorette-isuzu-npr-toyota-sprinter-trueno-ae86-CID88-ID1dS0m8.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -20358,6 +20364,18 @@
    "title": "Leinen Hemd",
    "ts": 1797834549,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/leinen-hemd-1283600585/"
+  },
+  "willhaben.at:1290982267": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "C&A blaue Steppjacke / Übergangsjacke mit grauer Kapuze - Gr. 86",
+   "ts": 1798466310,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-blaue-steppjacke-uebergangsjacke-mit-grauer-kapuze-gr-86-1290982267/"
+  },
+  "willhaben.at:1291782360": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Rote Cordhose von Baby Club (C&A) - Gr. 86",
+   "ts": 1798466310,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/rote-cordhose-von-baby-club-c-a-gr-86-1291782360/"
   },
   "willhaben.at:1292076179": {
    "status": "reject:price under 500 EUR (parts)",
