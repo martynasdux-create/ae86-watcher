@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 393,
+   "empty": 394,
    "fails": 0
   },
   "bazos.cz": {
@@ -4919,6 +4919,12 @@
    "ts": 1798476194,
    "url": "https://www.kleinanzeigen.de/s-anzeige/opel-omega-a-86-93-original-stossstange-vorne-inkl-nebelscheinw-/3609776926-223-7245"
   },
+  "kleinanzeigen:3610094664": {
+   "status": "reject:no AE86 keyword",
+   "title": "24 Karat Gold 86 Teiliges Porzellan set sehr selten",
+   "ts": 1798500721,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/24-karat-gold-86-teiliges-porzellan-set-sehr-selten/3610094664-86-7940"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -8374,6 +8380,18 @@
    "title": "Nieuw: Ridex Remblokkenset (402B0421) - Toyota & Nissan",
    "ts": 1798497121,
    "url": "https://www.marktplaats.nl/v/auto-diversen/auto-accessoires/m2481890629-nieuw-ridex-remblokkenset-402b0421-toyota-nissan"
+  },
+  "marktplaats:m2481891592": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla AE92 Anatomik Spoiler (1989-1992)",
+   "ts": 1798500739,
+   "url": "https://www.marktplaats.nl/v/auto-diversen/tuning-en-styling/m2481891592-toyota-corolla-ae92-anatomik-spoiler-1989-1992"
+  },
+  "marktplaats:m2481898414": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Liftback ( E71 ) test in Autokampioen 1980",
+   "ts": 1798500739,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2481898414-toyota-corolla-liftback-e71-test-in-autokampioen-1980"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17759,6 +17777,12 @@
    "ts": 1798415965,
    "url": "https://www.olx.pt/d/anuncio/vendo-admisso-86mm-IDJM6Wp.html"
   },
+  "olx.pt:676409891": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota corolla hibrida GPL",
+   "ts": 1798500782,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-hibrida-gpl-IDJM96X.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -20296,6 +20320,12 @@
    "title": "Leichte Babyjacke, Gr 12-18 M",
    "ts": 1797265971,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/leichte-babyjacke-gr-12-18-m-1136305339/"
+  },
+  "willhaben.at:1144882359": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jeansjacke Gr. 92",
+   "ts": 1798500815,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jeansjacke-gr-92-1144882359/"
   },
   "willhaben.at:1153225708": {
    "status": "reject:price under 500 EUR (parts)",
