@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 388,
+   "empty": 389,
    "fails": 0
   },
   "bazos.cz": {
@@ -4852,6 +4852,12 @@
    "title": "Toyota AE 86 Sprinter Trueno",
    "ts": 1798392312,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae-86-sprinter-trueno/3608899568-223-717"
+  },
+  "kleinanzeigen:3608943176": {
+   "status": "reject:no AE86 keyword",
+   "title": "Moderne Essgruppe – Ausziehbarer Esstisch+ 4 Stühle + Sitzbank",
+   "ts": 1798483218,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/moderne-essgruppe-ausziehbarer-esstisch-4-stuehle-sitzbank/3608943176-86-8865"
   },
   "kleinanzeigen:3609099616": {
    "status": "reject:model car / merchandise",
@@ -9706,6 +9712,12 @@
    "title": "Rower gravel GT GRADE SPORT zielony rozmiar: L",
    "ts": 1797939371,
    "url": "https://www.olx.pl/d/oferta/rower-gravel-gt-grade-sport-zielony-rozmiar-l-CID767-ID191y9D.html"
+  },
+  "olx.pl:1049869014": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Takumi Fujiwara Initial D Figurka 1:18 Toyota Trueno AE86 AUTOart",
+   "ts": 1798483256,
+   "url": "https://www.olx.pl/d/oferta/takumi-fujiwara-initial-d-figurka-118-toyota-trueno-ae86-autoart-CID4042-ID1938Tc.html"
   },
   "olx.pl:1051001000": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20068,6 +20080,12 @@
    "title": "Steyr Ersatzteile",
    "ts": 1797259898,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/steyr-ersatzteile-1049600204/"
+  },
+  "willhaben.at:1052244260": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Baby Overall Gr. 86",
+   "ts": 1798483310,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-overall-gr-86-1052244260/"
   },
   "willhaben.at:1052798251": {
    "status": "reject:price under 500 EUR (parts)",
