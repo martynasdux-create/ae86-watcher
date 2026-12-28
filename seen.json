@@ -168,7 +168,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 385,
+   "empty": 386,
    "fails": 0
   },
   "bazos.cz": {
@@ -2028,6 +2028,12 @@
    "title": "AUTOMODELY JAPAN 1:43 – časť 2",
    "ts": 1798185667,
    "url": "https://ostatne.bazos.sk/inzerat/198807552/automodely-japan-143-cast-2.php"
+  },
+  "bazos.sk:198897732": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Camaro,Porsche,Toyota,Honda, Bentley",
+   "ts": 1798472584,
+   "url": "https://ostatne.bazos.sk/inzerat/198897732/hot-wheels-camaroporschetoyotahonda-bentley.php"
   },
   "blocket.se:20758036": {
    "status": "reject:price under 500 EUR (parts)",
@@ -8257,6 +8263,12 @@
    "ts": 1798469365,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2481650443-voorbumper-toyota-corolla-xii-e21-sedan-bumper-52119-02q10"
   },
+  "marktplaats:m2481755999": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Active Luxury | Voorruit-Stuur-Sto",
+   "ts": 1798472517,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2481755999-toyota-corolla-1-8-hybrid-active-luxury-voorruit-stuur-sto"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -10494,6 +10506,12 @@
    "title": "Hot wheels Toyota ae86 sprinter trueno u",
    "ts": 1797514365,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-u-CID88-ID1cnIHl.html"
+  },
+  "olx.pl:1099342295": {
+   "status": "reject:no AE86 keyword",
+   "title": "Fiat Fiorino Qubo 1.3 MJet",
+   "ts": 1798472538,
+   "url": "https://www.olx.pl/d/oferta/fiat-fiorino-qubo-1-3-mjet-CID5-ID1coJ9l.html"
   },
   "olx.pl:1099600799": {
    "status": "reject:parts listing",
@@ -16050,6 +16068,12 @@
    "title": "Pneus Pirelli Powergy - 225/45/18 - Como NOVOS",
    "ts": 1797395987,
    "url": "https://www.olx.pt/d/anuncio/pneus-pirelli-powergy-225-45-18-como-novos-IDJEzqs.html"
+  },
+  "olx.pt:674623744": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla para peças",
+   "ts": 1798472557,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-para-peas-IDJEEs8.html"
   },
   "olx.pt:674623829": {
    "status": "reject:price over 12000 EUR",
