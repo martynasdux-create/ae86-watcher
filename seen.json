@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 404,
+   "empty": 405,
    "fails": 0
   },
   "bazos.cz": {
@@ -4972,6 +4972,12 @@
    "title": "Kaido House x Mini GT Toyota Sprinter Trueno Kaido Street V2",
    "ts": 1798546184,
    "url": "https://www.kleinanzeigen.de/s-anzeige/kaido-house-x-mini-gt-toyota-sprinter-trueno-kaido-street-v2/3610398445-23-5191"
+  },
+  "kleinanzeigen:3610588442": {
+   "status": "reject:no AE86 keyword",
+   "title": "3er Set Jungen Hosen Jogginghosen Topomini HEMA C&A 86",
+   "ts": 1798555358,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/3er-set-jungen-hosen-jogginghosen-topomini-hema-c-a-86/3610588442-22-3030"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -12275,6 +12281,12 @@
    "ts": 1798551175,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-elite-64-toyota-corolla-levin-ae86-custom-CID88-ID1dSRTB.html"
   },
+  "olx.pl:1121319827": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno – beżowa – HW J-Imports – 2026 – Case Q",
+   "ts": 1798555399,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-bezowa-hw-j-imports-2026-case-q-CID88-ID1dSVwF.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -13306,6 +13318,12 @@
    "title": "Trotineta de criança",
    "ts": 1798202415,
    "url": "https://www.olx.pt/d/anuncio/trotineta-de-criana-IDAGgKv.html"
+  },
+  "olx.pt:545052935": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "86 moedas cobre reis de ano 1881 ate ano 1884",
+   "ts": 1798555425,
+   "url": "https://www.olx.pt/d/anuncio/86-moedas-cobre-reis-de-ano-1881-ate-ano-1884-IDASZan.html"
   },
   "olx.pt:546107616": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14512,6 +14530,12 @@
    "title": "Simbolo da mala BMW E81 E87",
    "ts": 1797606781,
    "url": "https://www.olx.pt/d/anuncio/simbolo-da-mala-bmw-e81-e87-IDJ5749.html"
+  },
+  "olx.pt:666173866": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Quadro para formaçao",
+   "ts": 1798555425,
+   "url": "https://www.olx.pt/d/anuncio/quadro-para-formaao-IDJ5cfM.html"
   },
   "olx.pt:666186015": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17945,6 +17969,24 @@
    "ts": 1798551198,
    "url": "https://www.olx.pt/d/anuncio/jantes-watanabe-14-4x114-3-made-in-japan-IDJMcbx.html"
   },
+  "olx.pt:676421910": {
+   "status": "reject:parts listing",
+   "title": "JANTES ENKEI MAG RACING 13\" 6J 114,3 Raras Datsun Rally",
+   "ts": 1798555425,
+   "url": "https://www.olx.pt/d/anuncio/jantes-enkei-mag-racing-13-6j-114-3-raras-datsun-rally-IDJMceO.html"
+  },
+  "olx.pt:676422054": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla 1.3 XLi | 5 Portas | Bom estado",
+   "ts": 1798555425,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-3-xli-5-portas-bom-estado-IDJMch8.html"
+  },
+  "olx.pt:676422657": {
+   "status": "reject:parts listing",
+   "title": "JANTES WATANABE Staggered 6J/6,5J 4x114,3 Japan",
+   "ts": 1798555425,
+   "url": "https://www.olx.pt/d/anuncio/jantes-watanabe-staggered-6j-6-5j-4x114-3-japan-IDJMcqR.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -18244,6 +18286,12 @@
    "title": "Trusa cu presa si adaptoare pentru etrier frana,12 piese,nouă",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/trusa-cu-presa-si-adaptoare-pentru-etrier-frana-12-piese-noua-IDktveN.html"
+  },
+  "olx.ro:302914200": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tavite portbagaj speciale pentru orice model",
+   "ts": 1798555408,
+   "url": "https://www.olx.ro/d/oferta/tavite-portbagaj-speciale-pentru-orice-model-IDkuZOU.html"
   },
   "olx.ro:303008794": {
    "status": "reject:price under 500 EUR (parts)",
