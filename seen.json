@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 411,
+   "empty": 412,
    "fails": 0
   },
   "bazos.cz": {
@@ -8525,6 +8525,24 @@
    "ts": 1798576621,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/interieur-en-bekleding/m2482253702-achterklep-bekleding-toyota-corolla-cross-22-62505-16020"
   },
+  "marktplaats:m2482268577": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "✅Toyota Touch 2 / Go / Go Plus Europa 2026 Navigatie Update",
+   "ts": 1798579993,
+   "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2482268577-toyota-touch-2-go-go-plus-europa-2026-navigatie-update"
+  },
+  "marktplaats:m2482273851": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "brochure Toyota Corolla 3-drs Hatchback  1985",
+   "ts": 1798579993,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482273851-brochure-toyota-corolla-3-drs-hatchback-1985"
+  },
+  "marktplaats:m2482274467": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "brochure Toyota Corolla Sedan/Liftback/Coupé  1985",
+   "ts": 1798579993,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482274467-brochure-toyota-corolla-sedan-liftback-coupe-1985"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -12359,6 +12377,12 @@
    "ts": 1798565930,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-polski-salon-1-4i-gaz-bardzo-zadbany-zamiana-CID5-ID1dT7vT.html"
   },
+  "olx.pl:1121397406": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TRUENO 60 FF23570",
+   "ts": 1798580013,
+   "url": "https://www.olx.pl/d/oferta/trueno-60-ff23570-CID767-ID1dTgGV.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -14452,6 +14476,12 @@
    "title": "Válvulas EF 80 - EF183 - PCL86",
    "ts": 1797964797,
    "url": "https://www.olx.pt/d/anuncio/vlvulas-ef-80-ef183-pcl86-IDIYOEP.html"
+  },
+  "olx.pt:664709089": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ténis nike Running",
+   "ts": 1798580038,
+   "url": "https://www.olx.pt/d/anuncio/tnis-nike-running-IDIZ3cl.html"
   },
   "olx.pt:664731265": {
    "status": "reject:price under 500 EUR (parts)",
@@ -23104,6 +23134,12 @@
    "title": "Hot Wheels Premium Mountain Drifters Toyota AE86 Sprinter Trueno",
    "ts": 1797760876,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-premium-mountain-drifters-toyota-ae86-sprinter-trueno-900556985/"
+  },
+  "willhaben.at:902415300": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Jake",
+   "ts": 1798580067,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-jake-902415300/"
   },
   "willhaben.at:909245943": {
    "status": "reject:price under 500 EUR (parts)",
