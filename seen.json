@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 412,
+   "empty": 413,
    "fails": 0
   },
   "bazos.cz": {
@@ -1619,6 +1619,12 @@
    "ts": 1798576637,
    "url": "https://www.2dehands.be/v/auto-onderdelen/interieur-en-bekleding/m2482253699-achterklep-bekleding-toyota-corolla-cross-22-62505-16020"
   },
+  "2dehands:m2482284031": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Sprinter Trueno Widebody 1/18ème",
+   "ts": 1798583328,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2482284031-toyota-ae86-sprinter-trueno-widebody-1-18eme"
+  },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla GTi",
@@ -1912,6 +1918,12 @@
    "title": "ARP štefty toyota 4A-GE",
    "ts": 1798543117,
    "url": "https://auto.bazos.cz/inzerat/228281218/arp-stefty-toyota-4a-ge.php"
+  },
+  "bazos.cz:228302487": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels JDM Legendy – Velký set (5 aut)",
+   "ts": 1798583378,
+   "url": "https://ostatni.bazos.cz/inzerat/228302487/hot-wheels-jdm-legendy-velky-set-5-aut.php"
   },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
@@ -5171,6 +5183,18 @@
    "ts": 1797251614,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2211227875-motorkap-voor-toyota-corolla-e14-e15-2007-2010-gespoten-in"
   },
+  "marktplaats:m2224211100": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Yaris ('20-'23) Selectiehendel Automaat - 75G588-LHD",
+   "ts": 1798583311,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/transmissie-en-toebehoren/m2224211100-toyota-yaris-20-23-selectiehendel-automaat-75g588-lhd"
+  },
+  "marktplaats:m2224211497": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Yaris ('20-23) 1.5 12V Luchtmassameter - 22204-F2010",
+   "ts": 1798583311,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2224211497-toyota-yaris-20-23-1-5-12v-luchtmassameter-22204-f2010"
+  },
   "marktplaats:m2224211531": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Yaris ('20-'23) 1.5 12V Hyrbid | Bobine 90919-02277",
@@ -5770,6 +5794,12 @@
    "title": "INNO64 Pandem Rocket Bunny Ae86 Levin",
    "ts": 1796893988,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2462111415-inno64-pandem-rocket-bunny-ae86-levin"
+  },
+  "marktplaats:m2462617085": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mini gt Toyota gr86",
+   "ts": 1798583311,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2462617085-mini-gt-toyota-gr86"
   },
   "marktplaats:m2463095612": {
    "status": "reject:model car / merchandise",
@@ -12383,6 +12413,18 @@
    "ts": 1798580013,
    "url": "https://www.olx.pl/d/oferta/trueno-60-ff23570-CID767-ID1dTgGV.html"
   },
+  "olx.pl:1121405919": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Elite 64 Toyota Corolla Levin (AE86) Custom, 1989 Toyota HiLux Stadium Truck oraz Porsche 928 Safari",
+   "ts": 1798583334,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-elite-64-toyota-corolla-levin-ae86-custom-1989-toyota-hilux-stadium-truck-oraz-porsche-928-safari-CID88-ID1dTiUf.html"
+  },
+  "olx.pl:1121412716": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Płótno nieprzemakalne",
+   "ts": 1798583334,
+   "url": "https://www.olx.pl/d/oferta/plotno-nieprzemakalne-CID628-ID1dTkFS.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -17489,6 +17531,24 @@
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/pisca-esq-citroen-ax-86-98-branco-IDJKO5s.html"
   },
+  "olx.pt:676090747": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PISCA ESQ CITROEN AX 86-98 BRANCO",
+   "ts": 1798583356,
+   "url": "https://www.olx.pt/d/anuncio/pisca-esq-citroen-ax-86-98-branco-IDJKO5t.html"
+  },
+  "olx.pt:676090748": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PISCA ESQ CITROEN AX 86-98 BRANCO",
+   "ts": 1798583356,
+   "url": "https://www.olx.pt/d/anuncio/pisca-esq-citroen-ax-86-98-branco-IDJKO5u.html"
+  },
+  "olx.pt:676090749": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "PISCA ESQ CITROEN AX 86-98 BRANCO",
+   "ts": 1798583356,
+   "url": "https://www.olx.pt/d/anuncio/pisca-esq-citroen-ax-86-98-branco-IDJKO5w.html"
+  },
   "olx.pt:676090750": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "PISCA ESQ CITROEN AX 86-98 BRANCO",
@@ -17962,6 +18022,12 @@
    "title": "Trotinetes impecável",
    "ts": 1797939392,
    "url": "https://www.olx.pt/d/anuncio/trotinetes-impecvel-IDJLONT.html"
+  },
+  "olx.pt:676334332": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Caixa De Velocidades TL4610186 TL4610186 TL4610186",
+   "ts": 1798583356,
+   "url": "https://www.olx.pt/d/anuncio/caixa-de-velocidades-tl4610186-tl4610186-tl4610186-IDJLPsg.html"
   },
   "olx.pt:676334852": {
    "status": "reject:price under 500 EUR (parts)",
