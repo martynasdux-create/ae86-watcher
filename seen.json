@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 397,
+   "empty": 398,
    "fails": 0
   },
   "bazos.cz": {
@@ -20009,6 +20009,12 @@
    "ts": 1798363864,
    "url": "https://www.tori.fi/recommerce/forsale/item/51620696"
   },
+  "tori.fi:51682631": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla GT  4A-GE Ecu",
+   "ts": 1798526980,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51682631"
+  },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kaasuvaijereita vanhoihin autoihin 1960-92",
@@ -22049,6 +22055,12 @@
    "ts": 1798191783,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/tuer-corolla-80-gt-2034146314/"
   },
+  "willhaben.at:2034999492": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Schaftmutter Radmutter M12 bei zu kurzen Stehbolzen optimal",
+   "ts": 1798526997,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/schaftmutter-radmutter-m12-bei-zu-kurzen-stehbolzen-optimal-2034999492/"
+  },
   "willhaben.at:2038014101": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Buben Jogging Hosen",
@@ -22487,6 +22499,12 @@
    "ts": 1798277429,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/mickey-mouse-badehose-gr-86-92-793695713/"
   },
+  "willhaben.at:794802562": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels JDM Cars - 1:64",
+   "ts": 1798526997,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-jdm-cars-1-64-794802562/"
+  },
   "willhaben.at:795563619": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Apexi Halter Zusatzinstrumente Holder",
@@ -22678,6 +22696,12 @@
    "title": "Hot Wheels Premium Mountain Drifters Toyota AE86 Sprinter Trueno",
    "ts": 1797760876,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-premium-mountain-drifters-toyota-ae86-sprinter-trueno-900556985/"
+  },
+  "willhaben.at:909245943": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Weihnachts Pullover C&A",
+   "ts": 1798526997,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachts-pullover-c-a-909245943/"
   },
   "willhaben.at:909547122": {
    "status": "reject:price under 500 EUR (parts)",
