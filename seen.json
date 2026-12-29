@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 409,
+   "empty": 410,
    "fails": 0
   },
   "bazos.cz": {
@@ -4984,6 +4984,12 @@
    "title": "3er Set Jungen Hosen Jogginghosen Topomini HEMA C&A 86",
    "ts": 1798555358,
    "url": "https://www.kleinanzeigen.de/s-anzeige/3er-set-jungen-hosen-jogginghosen-topomini-hema-c-a-86/3610588442-22-3030"
+  },
+  "kleinanzeigen:3610883577": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels/ Toyota AE86 Sprinter Trueno / 198/250",
+   "ts": 1798573394,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-198-250/3610883577-234-2631"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -15719,6 +15725,12 @@
    "ts": 1797300777,
    "url": "https://www.olx.pt/d/anuncio/iphone-6s-64gb-usado-IDJuWKN.html"
   },
+  "olx.pt:672317901": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla DX coluna direção",
+   "ts": 1798573462,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-dx-coluna-direo-IDJuYB7.html"
+  },
   "olx.pt:672347867": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Armaçao Limpa Vidros AUDI 80 (89, 89Q, 8A, B3)",
@@ -20518,6 +20530,12 @@
    "title": "Süßer Bademantel Gr. 86, 92, 98",
    "ts": 1797783826,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/suesser-bademantel-gr-86-92-98-1075516149/"
+  },
+  "willhaben.at:1075817687": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Süße Kinder-Windjacke von C&A - Größe 92",
+   "ts": 1798573496,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/suesse-kinder-windjacke-von-c-a-groesse-92-1075817687/"
   },
   "willhaben.at:1082454979": {
    "status": "reject:price under 500 EUR (parts)",
