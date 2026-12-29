@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 408,
+   "empty": 409,
    "fails": 0
   },
   "bazos.cz": {
@@ -12220,6 +12220,12 @@
    "title": "Mini samochód RC AE86 1:64 – zdalnie sterowany, światła LED",
    "ts": 1798292342,
    "url": "https://www.olx.pl/d/oferta/mini-samochod-rc-ae86-164-zdalnie-sterowany-swiatla-led-CID88-ID1dQGAr.html"
+  },
+  "olx.pl:1120813888": {
+   "status": "reject:no AE86 keyword",
+   "title": "Fiat Florino  Faktura VAT! Stan! Nowe Hamulce! Zawieszenie po serwisie!",
+   "ts": 1798569705,
+   "url": "https://www.olx.pl/d/oferta/fiat-florino-faktura-vat-stan-nowe-hamulce-zawieszenie-po-serwisie-CID5-ID1dQOTm.html"
   },
   "olx.pl:1120832150": {
    "status": "reject:price under 500 EUR (parts)",
