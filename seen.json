@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 401,
+   "empty": 402,
    "fails": 0
   },
   "bazos.cz": {
@@ -1900,6 +1900,12 @@
    "title": "Toyota AE86 Sprinter Trueno",
    "ts": 1798476281,
    "url": "https://ostatni.bazos.cz/inzerat/228254643/toyota-ae86-sprinter-trueno.php"
+  },
+  "bazos.cz:228281218": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "ARP štefty toyota 4A-GE",
+   "ts": 1798543117,
+   "url": "https://auto.bazos.cz/inzerat/228281218/arp-stefty-toyota-4a-ge.php"
   },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
@@ -4913,6 +4919,12 @@
    "ts": 1798405246,
    "url": "https://www.kleinanzeigen.de/s-anzeige/kaido-house-mini-gt-toyota-sprinter-trueno-ae86-advan-khmg180-1-6/3609099616-23-2866"
   },
+  "kleinanzeigen:3609345713": {
+   "status": "reject:no AE86 keyword",
+   "title": "Audi A1 1.2L 86Ps 2.Hand Tüv/Neu Klima SHZ PDC Euro5 Scheckheft",
+   "ts": 1798543023,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/audi-a1-1-2l-86ps-2-hand-tuev-neu-klima-shz-pdc-euro5-scheckheft/3609345713-216-1576"
+  },
   "kleinanzeigen:3609673059": {
    "status": "reject:no AE86 keyword",
    "title": "Küchenspüle mit Unterschrank",
@@ -4942,6 +4954,12 @@
    "title": "El trueno que sigue al rayo - Buch über spanische Tanzmusik",
    "ts": 1798536102,
    "url": "https://www.kleinanzeigen.de/s-anzeige/el-trueno-que-sigue-al-rayo-buch-ueber-spanische-tanzmusik/3610156567-76-9677"
+  },
+  "kleinanzeigen:3610335958": {
+   "status": "reject:model car / merchandise",
+   "title": "Mini-Spielzeugrevolver „Trueno“ Made in Spain",
+   "ts": 1798543026,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mini-spielzeugrevolver-trueno-made-in-spain/3610335958-234-6774"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -12203,6 +12221,18 @@
    "ts": 1798536139,
    "url": "https://www.olx.pl/d/oferta/hot-whaals-12-sztuk-CID88-ID1dSCsb.html"
   },
+  "olx.pl:1121256882": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Samochód Sportowy AE86 RC Drift 4WD Wymienne Koła Dym Biały 1:16",
+   "ts": 1798543068,
+   "url": "https://www.olx.pl/d/oferta/samochod-sportowy-ae86-rc-drift-4wd-wymienne-kola-dym-bialy-116-CID88-ID1dSG8q.html"
+  },
+  "olx.pl:1121262675": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zamrażarka Whirlpool WH2010 A+E 204l",
+   "ts": 1798543068,
+   "url": "https://www.olx.pl/d/oferta/zamrazarka-whirlpool-wh2010-a-e-204l-CID99-ID1dSHDR.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -17932,6 +17962,12 @@
    "title": "Jante 16 sau 17 Toyota Avensis Yaris Prius GT86 Corolla Celica Urban C",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/jante-16-sau-17-toyota-avensis-yaris-prius-gt86-corolla-celica-urban-c-IDhC50F.html"
+  },
+  "olx.ro:262448449": {
+   "status": "reject:parts listing",
+   "title": "Motor IVECO CURSOR 10 F3AE0681B,Cutie de viteze ZF 12AS 2301 R=15,86-1",
+   "ts": 1798543077,
+   "url": "https://www.olx.ro/d/oferta/motor-iveco-cursor-10-f3ae0681b-cutie-de-viteze-zf-12as-2301-r15-86-1-IDhLcPw.html"
   },
   "olx.ro:263573077": {
    "status": "reject:modern GT86 / GR86 / BRZ",
