@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 406,
+   "empty": 407,
    "fails": 0
   },
   "bazos.cz": {
@@ -12293,6 +12293,18 @@
    "ts": 1798558961,
    "url": "https://www.olx.pl/d/oferta/termowentylator-farelka-volteno-vo0280-2000-w-stan-bdb-oryginalne-pudelko-CID628-ID1dT0xH.html"
   },
+  "olx.pl:1121347792": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Truneo",
+   "ts": 1798562545,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-truneo-CID88-ID1dT3MI.html"
+  },
+  "olx.pl:1121352110": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla GR, 304 HP, Serwisowany",
+   "ts": 1798562545,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-gr-304-hp-serwisowany-CID5-ID1dT4Um.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -15844,6 +15856,12 @@
    "title": "Centralina de direção TOYOTA Corolla Hatchback (_E12_)",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/centralina-de-direo-toyota-corolla-hatchback-e12-IDJy90N.html"
+  },
+  "olx.pt:673079938": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinet oxelo criança",
+   "ts": 1798562568,
+   "url": "https://www.olx.pt/d/anuncio/trotinet-oxelo-criana-IDJyaQ2.html"
   },
   "olx.pt:673094042": {
    "status": "reject:price over 12000 EUR",
@@ -20999,6 +21017,12 @@
    "ts": 1797288395,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-langarmshirt-1352665549/"
   },
+  "willhaben.at:1356077760": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Car Culture Japan Historics 4 set",
+   "ts": 1798562596,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-car-culture-japan-historics-4-set-1356077760/"
+  },
   "willhaben.at:1357871332": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Winterjacke / Jacke Gr. 86",
@@ -21592,6 +21616,12 @@
    "title": "Weihnachts Pullover",
    "ts": 1797331157,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachts-pullover-1654201773/"
+  },
+  "willhaben.at:1656521668": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kleid und Longshirts",
+   "ts": 1798562596,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kleid-und-longshirts-1656521668/"
   },
   "willhaben.at:1657504031": {
    "status": "reject:price under 500 EUR (parts)",
