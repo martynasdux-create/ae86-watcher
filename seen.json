@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 437,
+   "empty": 438,
    "fails": 0
   },
   "bazos.cz": {
@@ -202,7 +202,7 @@
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 1
+   "fails": 0
   },
   "marktplaats": {
    "alerted": false,
@@ -5080,6 +5080,12 @@
    "title": "Tartine er Chocolat Schneeanzug, 2A/ 86, Rosa, top Zustand",
    "ts": 1798648749,
    "url": "https://www.kleinanzeigen.de/s-anzeige/tartine-er-chocolat-schneeanzug-2a-86-rosa-top-zustand/3611573419-22-3170"
+  },
+  "kleinanzeigen:3611823447": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Premium | Toyota AE86 Sprinter Trueno | Car Culture",
+   "ts": 1798669955,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-premium-toyota-ae86-sprinter-trueno-car-culture/3611823447-23-1772"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -10264,6 +10270,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno",
    "ts": 1797112864,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID19qlwh.html"
+  },
+  "olx.pl:1055502558": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Prądnica Stator magneto Sea doo RXP RXT GTX GTR GTI GTS WAKE SEADOO",
+   "ts": 1798669991,
+   "url": "https://www.olx.pl/d/oferta/pradnica-stator-magneto-sea-doo-rxp-rxt-gtx-gtr-gti-gts-wake-seadoo-CID767-ID19qMqO.html"
   },
   "olx.pl:1055822758": {
    "status": "reject:price under 500 EUR (parts)",
@@ -23110,6 +23122,12 @@
    "title": "RETTER pneumatisches Bremskolben-Rückstellwerkzeug - 16-teilig mit Adaptern",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/retter-pneumatisches-bremskolben-rueckstellwerkzeug-16-teilig-mit-adaptern-2074310508/"
+  },
+  "willhaben.at:2075249789": {
+   "status": "reject:model car / merchandise",
+   "title": "Mädchen Shirt",
+   "ts": 1798670040,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-shirt-2075249789/"
   },
   "willhaben.at:2075395104": {
    "status": "reject:price under 500 EUR (parts)",
