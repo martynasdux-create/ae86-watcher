@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 434,
+   "empty": 435,
    "fails": 0
   },
   "bazos.cz": {
@@ -1642,6 +1642,18 @@
    "title": "Stripverhalen",
    "ts": 1798652279,
    "url": "https://www.2dehands.be/v/boeken/stripverhalen/m2482594835-stripverhalen"
+  },
+  "2dehands:m2482629648": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Lancia Y (12/96-5/03) Achterlicht Links OES! 46777340",
+   "ts": 1798659855,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/verlichting/m2482629648-lancia-y-12-96-5-03-achterlicht-links-oes-46777340"
+  },
+  "2dehands:m2482631001": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Lancia Y (5/03-6/11) Gasveer achterklep OES! 46817935",
+   "ts": 1798659855,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2482631001-lancia-y-5-03-6-11-gasveer-achterklep-oes-46817935"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -8698,6 +8710,12 @@
    "title": "Auto Zeitung: Honda CRX, Brabus 190 E, Lonnemann 190 E, R21",
    "ts": 1798648769,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482572023-auto-zeitung-honda-crx-brabus-190-e-lonnemann-190-e-r21"
+  },
+  "marktplaats:m2482625663": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "hot wheels Toyota AE86",
+   "ts": 1798659840,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482625663-hot-wheels-toyota-ae86"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17045,6 +17063,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/mdulo-genrico-toyota-corolla-hatchback-e12-IDJFCUn.html"
   },
+  "olx.pt:674860043": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Terreno, Real",
+   "ts": 1798659885,
+   "url": "https://www.olx.pt/d/anuncio/terreno-real-IDJFDWp.html"
+  },
   "olx.pt:674873821": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Reservatório / depósito da água / líquido de refrigeração FORD Transit",
@@ -21971,6 +21995,12 @@
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-toyota-ae86-sprinter-trueno-falken-design-1550420063/"
   },
+  "willhaben.at:1551920605": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "weißes, schickes Hemd in Gr. 86",
+   "ts": 1798659916,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weisses-schickes-hemd-in-gr-86-1551920605/"
+  },
   "willhaben.at:1558066140": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Schlafanzug c&a unisex 86/ versand möglich",
@@ -23464,6 +23494,12 @@
    "title": "Apexi Halter Zusatzinstrumente Holder",
    "ts": 1797576309,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/apexi-halter-zusatzinstrumente-holder-795563619/"
+  },
+  "willhaben.at:797894956": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kleinkindkleidung",
+   "ts": 1798659916,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kleinkindkleidung-797894956/"
   },
   "willhaben.at:798652328": {
    "status": "reject:price under 500 EUR (parts)",
