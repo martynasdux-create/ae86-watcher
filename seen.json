@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 416,
+   "empty": 417,
    "fails": 0
   },
   "bazos.cz": {
@@ -8579,6 +8579,12 @@
    "ts": 1798592205,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482275985-brochure-toyota-corolla-1990"
   },
+  "marktplaats:m2482276352": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "brochure Toyota Corolla  1988",
+   "ts": 1798595710,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482276352-brochure-toyota-corolla-1988"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -16258,6 +16264,12 @@
    "title": "Mesa de sala de jantar 171cmx86cm",
    "ts": 1797839738,
    "url": "https://www.olx.pt/d/anuncio/mesa-de-sala-de-jantar-171cmx86cm-IDJAV7k.html"
+  },
+  "olx.pt:673784380": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 308 1.6 Hybrid Allure e-EAT8",
+   "ts": 1798595753,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-308-1-6-hybrid-allure-e-eat8-IDJB860.html"
   },
   "olx.pt:673853164": {
    "status": "reject:price under 500 EUR (parts)",
