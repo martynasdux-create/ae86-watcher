@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 433,
+   "empty": 434,
    "fails": 0
   },
   "bazos.cz": {
@@ -3976,6 +3976,12 @@
    "title": "HotWheels CarCulture 1972 Toyota Corolla Levin Neu 1:64",
    "ts": 1796984635,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hotwheels-carculture-1972-toyota-corolla-levin-neu-1-64/3489544855-23-19869"
+  },
+  "kleinanzeigen:3500745857": {
+   "status": "reject:no AE86 keyword",
+   "title": "Brennabor A-86e 2023 - 56 cm - 175-185cm",
+   "ts": 1798655998,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/brennabor-a-86e-2023-56-cm-175-185cm/3500745857-217-16367"
   },
   "kleinanzeigen:3512915802": {
    "status": "reject:model car / merchandise",
@@ -13343,6 +13349,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/rekawiczki-ocieplane-CID87-ID139TBH.html"
   },
+  "olx.pl:966968546": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pancho z golfem 100% wełna UNISONO",
+   "ts": 1798656037,
+   "url": "https://www.olx.pl/d/oferta/pancho-z-golfem-100-welna-unisono-CID87-ID13riGS.html"
+  },
   "olx.pl:968189892": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Fitonyo Dziecięcy Smartwatch 4G GPS LBS j.polski",
@@ -16528,6 +16540,12 @@
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Exclusive",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-exclusive-IDJBVQu.html"
+  },
+  "olx.pt:673981245": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Terreno, localizado em Vermoil",
+   "ts": 1798656057,
+   "url": "https://www.olx.pt/d/anuncio/terreno-localizado-em-vermoil-IDJBXjf.html"
   },
   "olx.pt:673982401": {
    "status": "reject:price over 12000 EUR",
@@ -22270,6 +22288,12 @@
    "title": "BABY Shirt c&a",
    "ts": 1797839771,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-shirt-c-a-1708434956/"
+  },
+  "willhaben.at:1711824635": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder Sommer Kleid ärmellos Matrosen Look Oberteil blau weiß gestreift Gr.86",
+   "ts": 1798656086,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-sommer-kleid-aermellos-matrosen-look-oberteil-blau-weiss-gestreift-gr-86-1711824635/"
   },
   "willhaben.at:1712922574": {
    "status": "reject:price under 500 EUR (parts)",
