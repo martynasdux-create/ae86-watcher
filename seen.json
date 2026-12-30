@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 431,
+   "empty": 432,
    "fails": 0
   },
   "bazos.cz": {
@@ -5045,6 +5045,18 @@
    "ts": 1798645318,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-sprinter-trueno/3611534909-23-30164"
   },
+  "kleinanzeigen:3611555595": {
+   "status": "reject:no AE86 keyword",
+   "title": "Jeans - C&A - 86cm - 12/18 Monate",
+   "ts": 1798648753,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/jeans-c-a-86cm-12-18-monate/3611555595-22-1379"
+  },
+  "kleinanzeigen:3611573419": {
+   "status": "reject:no AE86 keyword",
+   "title": "Tartine er Chocolat Schneeanzug, 2A/ 86, Rosa, top Zustand",
+   "ts": 1798648749,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/tartine-er-chocolat-schneeanzug-2a-86-rosa-top-zustand/3611573419-22-3170"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -5278,6 +5290,12 @@
    "title": "Schokdemperpoot rechts-voor van een Ford Transit",
    "ts": 1798076309,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/ophanging-en-onderstel/m2322779650-schokdemperpoot-rechts-voor-van-een-ford-transit"
+  },
+  "marktplaats:m2323037555": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Gasdrukveerset achter Toyota Corolla 5267VH0440N",
+   "ts": 1798648769,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2323037555-gasdrukveerset-achter-toyota-corolla-5267vh0440n"
   },
   "marktplaats:m2327547929": {
    "status": "reject:no AE86 keyword",
@@ -8662,6 +8680,12 @@
    "title": "Knipperlicht RV Toyota Corolla KE50",
    "ts": 1798645334,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2482549638-knipperlicht-rv-toyota-corolla-ke50"
+  },
+  "marktplaats:m2482572023": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zeitung: Honda CRX, Brabus 190 E, Lonnemann 190 E, R21",
+   "ts": 1798648769,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482572023-auto-zeitung-honda-crx-brabus-190-e-lonnemann-190-e-r21"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14723,6 +14747,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/nas-my-cloud-pro-wd-pr4100-IDIZddD.html"
   },
+  "olx.pt:664762083": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "T-shirt Flamengo Ronaldinho",
+   "ts": 1798648816,
+   "url": "https://www.olx.pt/d/anuncio/t-shirt-flamengo-ronaldinho-IDIZgZ5.html"
+  },
   "olx.pt:664840463": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trotineta Oxelo com Travão - Como Nova",
@@ -17495,6 +17525,12 @@
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-6-hybrid-allure-e-eat8-IDJJOMD.html"
   },
+  "olx.pt:675865986": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla L/B 1.4 Sol",
+   "ts": 1798648816,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-l-b-1-4-sol-IDJJRCi.html"
+  },
   "olx.pt:675873111": {
    "status": "reject:price over 12000 EUR",
    "title": "BYD Atto 3 60.48 kWh Design",
@@ -18388,6 +18424,12 @@
    "title": "Carregador elétrico",
    "ts": 1798645384,
    "url": "https://www.olx.pt/d/anuncio/carregador-eltrico-IDJMgoa.html"
+  },
+  "olx.pt:676440027": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Catering Vargas",
+   "ts": 1798648816,
+   "url": "https://www.olx.pt/d/anuncio/catering-vargas-IDJMgX1.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
