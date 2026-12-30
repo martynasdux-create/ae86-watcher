@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 422,
+   "empty": 423,
    "fails": 0
   },
   "bazos.cz": {
@@ -5308,6 +5308,12 @@
    "title": "Koplamp rechts Ford Fiesta VIII('18-'22) H1BB-13W029-AE",
    "ts": 1796894083,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2403653621-koplamp-rechts-ford-fiesta-viii-18-22-h1bb-13w029-ae"
+  },
+  "marktplaats:m2404257437": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Abs pomp Toyota Corolla",
+   "ts": 1798617584,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/remmen-en-aandrijving/m2404257437-abs-pomp-toyota-corolla"
   },
   "marktplaats:m2404314991": {
    "status": "notified",
@@ -20477,6 +20483,12 @@
    "ts": 1797710305,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-audi-1002438489/"
   },
+  "willhaben.at:1004083736": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bodys in der Größe 86/92 - sehr guter Zustand",
+   "ts": 1798617655,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bodys-in-der-groesse-86-92-sehr-guter-zustand-1004083736/"
+  },
   "willhaben.at:1005172772": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Süßes Weihnachts - Kombi Gr. 92",
@@ -21953,6 +21965,12 @@
    "ts": 1797796841,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-elite-64-1723825464/"
   },
+  "willhaben.at:1724016000": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Badeanzug gr 86/92",
+   "ts": 1798617655,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/badeanzug-gr-86-92-1724016000/"
+  },
   "willhaben.at:1728499951": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Jeans Größe 86",
@@ -22282,6 +22300,12 @@
    "title": "AMD Ryzen 5 - Boxed - UNLOCKED",
    "ts": 1797157648,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/amd-ryzen-5-boxed-unlocked-1908451185/"
+  },
+  "willhaben.at:1910918543": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2x Folkshilfe Burg Clam 31.07.2027 + Caravan-Stellplatz",
+   "ts": 1798617655,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2x-folkshilfe-burg-clam-31-07-2027-caravan-stellplatz-1910918543/"
   },
   "willhaben.at:1914989142": {
    "status": "reject:price under 500 EUR (parts)",
