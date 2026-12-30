@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 424,
+   "empty": 425,
    "fails": 0
   },
   "bazos.cz": {
@@ -197,8 +197,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 10,
-   "retry_at": 1798622576.8726668
+   "fails": 11,
+   "retry_at": 1798710321.1607087
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -8590,6 +8590,12 @@
    "title": "brochure Toyota Corolla  1988",
    "ts": 1798595710,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482276352-brochure-toyota-corolla-1988"
+  },
+  "marktplaats:m2482381562": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla Station E21 achterbumper 52159-02080",
+   "ts": 1798623860,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2482381562-toyota-corolla-station-e21-achterbumper-52159-02080"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -21041,6 +21047,12 @@
    "ts": 1797754396,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cap-kinder-kappe-gr-86-92-neu-1230991029/"
   },
+  "willhaben.at:1232292976": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "6x T-Shirts, Gr 86/92, H&M, C&A, Buben bzw Kleinkinder",
+   "ts": 1798623932,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/6x-t-shirts-gr-86-92-h-m-c-a-buben-bzw-kleinkinder-1232292976/"
+  },
   "willhaben.at:1235328989": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "*Aktion* Kleinkind Badeanzug + Bikini, Gr.86/92",
@@ -21532,6 +21544,12 @@
    "title": "Festliche Chinohose Hosenträger Hochzeit & Fotoshooting Neu Beige C&A Gr. 86",
    "ts": 1797684325,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/festliche-chinohose-hosentraeger-hochzeit-fotoshooting-neu-beige-c-a-gr-86-1490146093/"
+  },
+  "willhaben.at:1494498622": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bodys Gr 92 langarm kurzarm",
+   "ts": 1798623932,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bodys-gr-92-langarm-kurzarm-1494498622/"
   },
   "willhaben.at:149477700": {
    "status": "reject:price under 500 EUR (parts)",
@@ -22313,6 +22331,12 @@
    "ts": 1797407553,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-fliege-schwarz-groesse-86-1888980010/"
   },
+  "willhaben.at:1893461682": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Übergangsjacken Setpreis",
+   "ts": 1798623932,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacken-setpreis-1893461682/"
+  },
   "willhaben.at:1894089286": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "KINDER HEMD",
@@ -22558,6 +22582,12 @@
    "title": "Kindermantel",
    "ts": 1797449606,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kindermantel-1999618618/"
+  },
+  "willhaben.at:2000315910": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Warme Winterhaube, C&A, Gr. 86",
+   "ts": 1798623932,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/warme-winterhaube-c-a-gr-86-2000315910/"
   },
   "willhaben.at:2001701090": {
    "status": "reject:price under 500 EUR (parts)",
@@ -22882,6 +22912,12 @@
    "title": "Langarm Hemd C&A Gr 86",
    "ts": 1797244680,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/langarm-hemd-c-a-gr-86-2128640628/"
+  },
+  "willhaben.at:2133668343": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jacke",
+   "ts": 1798623932,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jacke-2133668343/"
   },
   "willhaben.at:2133999540": {
    "status": "reject:price under 500 EUR (parts)",
