@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 435,
+   "empty": 436,
    "fails": 0
   },
   "bazos.cz": {
@@ -15767,6 +15767,12 @@
    "ts": 1797293020,
    "url": "https://www.olx.pt/d/anuncio/audi-a2-mdulo-amplificador-som-rdio-md048-IDJmOhS.html"
   },
+  "olx.pt:670390759": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mala polo 86c ..",
+   "ts": 1798663084,
+   "url": "https://www.olx.pt/d/anuncio/mala-polo-86c-IDJmTgb.html"
+  },
   "olx.pt:670472912": {
    "status": "reject:price over 12000 EUR",
    "title": "Renault Mégane E-Tech EV60 Evolution Autonomia Conforto",
@@ -20974,6 +20980,12 @@
    "title": "Hot Wheels Sammlung 14 Stück - Audi BMW Ferrari Mazda Toyota Mercedes - OVP",
    "ts": 1798133775,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-sammlung-14-stueck-audi-bmw-ferrari-mazda-toyota-mercedes-ovp-1054217381/"
+  },
+  "willhaben.at:1057857539": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Bodies",
+   "ts": 1798663114,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-bodies-1057857539/"
   },
   "willhaben.at:1059815571": {
    "status": "reject:price under 500 EUR (parts)",
