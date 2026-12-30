@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 430,
+   "empty": 431,
    "fails": 0
   },
   "bazos.cz": {
@@ -1630,6 +1630,12 @@
    "title": "Toyota AE86 Sprinter Trueno Widebody 1/18ème",
    "ts": 1798583328,
    "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2482284031-toyota-ae86-sprinter-trueno-widebody-1-18eme"
+  },
+  "2dehands:m2482549636": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Knipperlicht RV Toyota Corolla KE50",
+   "ts": 1798645350,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/verlichting/m2482549636-knipperlicht-rv-toyota-corolla-ke50"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -5032,6 +5038,12 @@
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno OVP",
    "ts": 1798638726,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-ovp/3611385346-23-1474"
+  },
+  "kleinanzeigen:3611534909": {
+   "status": "reject:model car / merchandise",
+   "title": "Toyota AE86 Sprinter Trueno",
+   "ts": 1798645318,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-ae86-sprinter-trueno/3611534909-23-30164"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -8645,6 +8657,12 @@
    "ts": 1798634624,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482471726-hotwheels-toyota-ae86-sprinter-trueno-hot-wheels"
   },
+  "marktplaats:m2482549638": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Knipperlicht RV Toyota Corolla KE50",
+   "ts": 1798645334,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2482549638-knipperlicht-rv-toyota-corolla-ke50"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -10132,6 +10150,12 @@
    "title": "kratka wentylacyjna tył toyota gt86 subaru brz xv oryginał",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/kratka-wentylacyjna-tyl-toyota-gt86-subaru-brz-xv-oryginal-CID5-ID19i8Ym.html"
+  },
+  "olx.pl:1053910673": {
+   "status": "reject:no AE86 keyword",
+   "title": "ASA -BBS 20\" 5X114,3 Toyota Mazda ,Honda ,Kia ,Hyundai ,Nissan, Ford",
+   "ts": 1798645358,
+   "url": "https://www.olx.pl/d/oferta/asa-bbs-20-5x114-3-toyota-mazda-honda-kia-hyundai-nissan-ford-CID5-ID19k6jf.html"
   },
   "olx.pl:1054211937": {
    "status": "reject:generic Corolla without a 1983-1987 year",
@@ -12491,6 +12515,12 @@
    "ts": 1798555399,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-bezowa-hw-j-imports-2026-case-q-CID88-ID1dSVwF.html"
   },
+  "olx.pl:1121321318": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Agregat Prądotwórczy 2.5Kw",
+   "ts": 1798645358,
+   "url": "https://www.olx.pl/d/oferta/agregat-pradotworczy-2-5kw-CID628-ID1dSVTI.html"
+  },
   "olx.pl:1121335329": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Termowentylator / farelka Volteno VO0280 2000 W – stan bdb, oryginalne pudełko",
@@ -12550,6 +12580,12 @@
    "title": "Blenda JDM Corolla e10 Si GTi FX AE101 dokładka licznik",
    "ts": 1798638765,
    "url": "https://www.olx.pl/d/oferta/blenda-jdm-corolla-e10-si-gti-fx-ae101-dokladka-licznik-CID5-ID1dTDzn.html"
+  },
+  "olx.pl:1121508254": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla 1.6 Valvematic, Salon Polska, GAZ, Klima",
+   "ts": 1798645358,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-1-6-valvematic-salon-polska-gaz-klima-CID5-ID1dTJvO.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
@@ -18347,6 +18383,12 @@
    "ts": 1798627286,
    "url": "https://www.olx.pt/d/anuncio/vendo-toyota-corola-impecavel-IDJMeWg.html"
   },
+  "olx.pt:676437866": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Carregador elétrico",
+   "ts": 1798645384,
+   "url": "https://www.olx.pt/d/anuncio/carregador-eltrico-IDJMgoa.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -19330,6 +19372,12 @@
    "title": "Amplificator Denon PMA-700 AE",
    "ts": 1798137330,
    "url": "https://www.olx.ro/d/oferta/amplificator-denon-pma-700-ae-IDl8mvc.html"
+  },
+  "olx.ro:312344322": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aeroterme defa priza 220v , încărcătoare baterie și încălzitoare baie ulei",
+   "ts": 1798645367,
+   "url": "https://www.olx.ro/d/oferta/aeroterme-defa-priza-220v-incarcatoare-baterie-si-incalzitoare-baie-ulei-IDl8z1E.html"
   },
   "olx.ro:312366650": {
    "status": "reject:price over 12000 EUR",
@@ -22025,6 +22073,12 @@
    "ts": 1797922317,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-c-a-groesse-86-1628112580/"
   },
+  "willhaben.at:1632292829": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Gilet C&A Größe 86",
+   "ts": 1798645417,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gilet-c-a-groesse-86-1632292829/"
+  },
   "willhaben.at:1632715520": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Festliches 4-teiliges Set / Anzug für Jungen (Gr. 86 / 92)",
@@ -22456,6 +22510,12 @@
    "title": "Set weiches Langarmshirt und Hosen C&A 86",
    "ts": 1797929531,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/set-weiches-langarmshirt-und-hosen-c-a-86-1846781871/"
+  },
+  "willhaben.at:1848054687": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jean Hosen",
+   "ts": 1798645417,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jean-hosen-1848054687/"
   },
   "willhaben.at:1851031107": {
    "status": "reject:price under 500 EUR (parts)",
@@ -23566,6 +23626,12 @@
    "title": "Sommerkleid C&A Größe 86",
    "ts": 1798282843,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sommerkleid-c-a-groesse-86-926054933/"
+  },
+  "willhaben.at:930762090": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Gilet blau C&A Größe 86",
+   "ts": 1798645417,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gilet-blau-c-a-groesse-86-930762090/"
   },
   "willhaben.at:934882844": {
    "status": "reject:price under 500 EUR (parts)",
