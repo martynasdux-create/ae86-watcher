@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 415,
+   "empty": 416,
    "fails": 0
   },
   "bazos.cz": {
@@ -8572,6 +8572,12 @@
    "title": "brochure Toyota Corolla Sedan/Liftback/Coupé  1985",
    "ts": 1798579993,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482274467-brochure-toyota-corolla-sedan-liftback-coupe-1985"
+  },
+  "marktplaats:m2482275985": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "brochure Toyota Corolla  1990",
+   "ts": 1798592205,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482275985-brochure-toyota-corolla-1990"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
