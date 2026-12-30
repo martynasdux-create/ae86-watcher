@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 436,
+   "empty": 437,
    "fails": 0
   },
   "bazos.cz": {
@@ -202,7 +202,7 @@
   },
   "kleinanzeigen": {
    "alerted": false,
-   "fails": 0
+   "fails": 1
   },
   "marktplaats": {
    "alerted": false,
@@ -8680,6 +8680,12 @@
    "title": "Toyota Corolla Station E21 achterbumper 52159-02080",
    "ts": 1798623860,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2482381562-toyota-corolla-station-e21-achterbumper-52159-02080"
+  },
+  "marktplaats:m2482419067": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid GR-Sport | PDC | Head-up | Halflee",
+   "ts": 1798666308,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2482419067-toyota-corolla-1-8-hybrid-gr-sport-pdc-head-up-halflee"
   },
   "marktplaats:m2482461566": {
    "status": "reject:model car / merchandise",
