@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 428,
+   "empty": 429,
    "fails": 0
   },
   "bazos.cz": {
@@ -5026,6 +5026,12 @@
    "title": "Hot Wheels/ Toyota AE86 Sprinter Trueno / 198/250",
    "ts": 1798573394,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-198-250/3610883577-234-2631"
+  },
+  "kleinanzeigen:3611385346": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno OVP",
+   "ts": 1798638726,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-ovp/3611385346-23-1474"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -10193,6 +10199,12 @@
    "ts": 1797961071,
    "url": "https://www.olx.pl/d/oferta/samochod-do-driftu-auto-rc-toyota-naped-4x4-drift-2-4-ghz-swiatla-czar-CID88-ID19xIU8.html"
   },
+  "olx.pl:1058787843": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Henio pomocny narzędziowoz Clementoni",
+   "ts": 1798638765,
+   "url": "https://www.olx.pl/d/oferta/auto-henio-pomocny-narzedziowoz-clementoni-CID88-ID19Ez5h.html"
+  },
   "olx.pl:1059164596": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kurtyna powietrzna FERONO FK120Z",
@@ -12526,6 +12538,12 @@
    "title": "Toyota Corolla Salon Polska Faktura Vat 23% Fabryczna Instalacja LPG",
    "ts": 1798627265,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-salon-polska-faktura-vat-23-fabryczna-instalacja-lpg-CID5-ID1dTtVh.html"
+  },
+  "olx.pl:1121485349": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Blenda JDM Corolla e10 Si GTi FX AE101 dokładka licznik",
+   "ts": 1798638765,
+   "url": "https://www.olx.pl/d/oferta/blenda-jdm-corolla-e10-si-gti-fx-ae101-dokladka-licznik-CID5-ID1dTDzn.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
