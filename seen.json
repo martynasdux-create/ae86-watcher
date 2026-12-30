@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 427,
+   "empty": 428,
    "fails": 0
   },
   "bazos.cz": {
@@ -4991,6 +4991,12 @@
    "ts": 1798500721,
    "url": "https://www.kleinanzeigen.de/s-anzeige/24-karat-gold-86-teiliges-porzellan-set-sehr-selten/3610094664-86-7940"
   },
+  "kleinanzeigen:3610118157": {
+   "status": "reject:no AE86 keyword",
+   "title": "Küche mit Geräten",
+   "ts": 1798634605,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kueche-mit-geraeten/3610118157-86-245"
+  },
   "kleinanzeigen:3610156567": {
    "status": "reject:model car / merchandise",
    "title": "El trueno que sigue al rayo - Buch über spanische Tanzmusik",
@@ -8614,6 +8620,24 @@
    "title": "Toyota Corolla Station E21 achterbumper 52159-02080",
    "ts": 1798623860,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2482381562-toyota-corolla-station-e21-achterbumper-52159-02080"
+  },
+  "marktplaats:m2482461566": {
+   "status": "reject:model car / merchandise",
+   "title": "hotwheels Toyota AE86 sprinter trueno hot wheels",
+   "ts": 1798634624,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482461566-hotwheels-toyota-ae86-sprinter-trueno-hot-wheels"
+  },
+  "marktplaats:m2482465338": {
+   "status": "reject:no AE86 keyword",
+   "title": "TOYOTA COROLLA KOPLAMP LED SET ORIGINEEL ALLES LEVERBAAR",
+   "ts": 1798634627,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2482465338-toyota-corolla-koplamp-led-set-origineel-alles-leverbaar"
+  },
+  "marktplaats:m2482471726": {
+   "status": "reject:model car / merchandise",
+   "title": "hotwheels Toyota AE86 sprinter trueno hot wheels",
+   "ts": 1798634624,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482471726-hotwheels-toyota-ae86-sprinter-trueno-hot-wheels"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20693,6 +20717,12 @@
    "ts": 1797173115,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/aroba-edelstahl-ladekantenschutz-passgenau-mit-abkantung-fuer-viele-fahrzeuge-stossstangenschutz-v2a-schutzleiste-viele-farben-gebuerstet-chrome-schwarz-glanz-schwarz-matt-anthrazit-1022680027/"
   },
+  "willhaben.at:1023319066": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Baby Kurzarm Body C&A Gr.86",
+   "ts": 1798634702,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-kurzarm-body-c-a-gr-86-1023319066/"
+  },
   "willhaben.at:1027609621": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Autos Japan",
@@ -21142,6 +21172,12 @@
    "title": "Kurze Hose",
    "ts": 1798394349,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kurze-hose-1240519148/"
+  },
+  "willhaben.at:1241473647": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Baby Jogginghose C&A",
+   "ts": 1798634702,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-jogginghose-c-a-1241473647/"
   },
   "willhaben.at:1241604703": {
    "status": "reject:price under 500 EUR (parts)",
@@ -21712,6 +21748,12 @@
    "title": "Kinder Leggins weiß an den Seiten schwarz Einsätze Gummizug Gr.8",
    "ts": 1797974983,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-leggins-weiss-an-den-seiten-schwarz-einsaetze-gummizug-gr-8-1511136924/"
+  },
+  "willhaben.at:1513768830": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jacke Weltall Gr 86",
+   "ts": 1798634702,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jacke-weltall-gr-86-1513768830/"
   },
   "willhaben.at:1514655845": {
    "status": "reject:price under 500 EUR (parts)",
@@ -22918,6 +22960,12 @@
    "title": "Winterjacke C&A Gr 86",
    "ts": 1797177553,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-c-a-gr-86-2092189489/"
+  },
+  "willhaben.at:2095323968": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Schneehose Gr. 86",
+   "ts": 1798634702,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/schneehose-gr-86-2095323968/"
   },
   "willhaben.at:2095345870": {
    "status": "reject:price under 500 EUR (parts)",
