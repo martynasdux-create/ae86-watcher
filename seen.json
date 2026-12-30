@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 420,
+   "empty": 421,
    "fails": 0
   },
   "bazos.cz": {
@@ -16042,6 +16042,12 @@
    "title": "Toyota Corolla Touring Sports",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-IDJytqM.html"
+  },
+  "olx.pt:673175210": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Candeeiro de mesa",
+   "ts": 1798609621,
+   "url": "https://www.olx.pt/d/anuncio/candeeiro-de-mesa-IDJyzCG.html"
   },
   "olx.pt:673337068": {
    "status": "reject:price over 12000 EUR",
