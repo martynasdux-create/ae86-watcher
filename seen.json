@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 432,
+   "empty": 433,
    "fails": 0
   },
   "bazos.cz": {
@@ -1636,6 +1636,12 @@
    "title": "Knipperlicht RV Toyota Corolla KE50",
    "ts": 1798645350,
    "url": "https://www.2dehands.be/v/auto-onderdelen/verlichting/m2482549636-knipperlicht-rv-toyota-corolla-ke50"
+  },
+  "2dehands:m2482594835": {
+   "status": "reject:model car / merchandise",
+   "title": "Stripverhalen",
+   "ts": 1798652279,
+   "url": "https://www.2dehands.be/v/boeken/stripverhalen/m2482594835-stripverhalen"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
