@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 429,
+   "empty": 430,
    "fails": 0
   },
   "bazos.cz": {
@@ -9695,6 +9695,12 @@
    "ts": 1798442257,
    "url": "https://www.olx.pl/d/oferta/toyota-ae-86-corolla-ae86-hot-wheels-greddy-CID88-ID187c9j.html"
   },
+  "olx.pl:1036536384": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE-86 Corolla hw workshop j-imports jdm japan initia",
+   "ts": 1798641911,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae-86-corolla-hw-workshop-j-imports-jdm-japan-initia-CID88-ID189csM.html"
+  },
   "olx.pl:1037125476": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Toyota AE86 Sprinter Trueno Premium",
@@ -17758,6 +17764,12 @@
    "title": "Advan A3A Work Equip 01 4x114.3",
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/advan-a3a-work-equip-01-4x114-3-IDJKRNa.html"
+  },
+  "olx.pt:676114997": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Caixa de câmbio renault clio I phase III oem JB1186",
+   "ts": 1798641934,
+   "url": "https://www.olx.pt/d/anuncio/caixa-de-cmbio-renault-clio-i-phase-iii-oem-jb1186-IDJKUoB.html"
   },
   "olx.pt:676117348": {
    "status": "reject:price under 500 EUR (parts)",
