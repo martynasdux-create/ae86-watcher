@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 425,
+   "empty": 426,
    "fails": 0
   },
   "bazos.cz": {
@@ -250,6 +250,12 @@
    "title": "TOYOTA COROLLA DEUR PORTİER E21",
    "ts": 1796901116,
    "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2014848257-toyota-corolla-deur-portier-e21"
+  },
+  "2dehands:m2087097611": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Trueno Corolla Lift Back 1977 - handleiding",
+   "ts": 1798627258,
+   "url": "https://www.2dehands.be/v/auto-diversen/handleidingen-en-instructieboekjes/m2087097611-toyota-trueno-corolla-lift-back-1977-handleiding"
   },
   "2dehands:m2097912833": {
    "status": "reject:no AE86 keyword",
@@ -3809,6 +3815,12 @@
    "ts": 1797867723,
    "url": "https://www.kleinanzeigen.de/s-anzeige/porsche-boxster-s-986-tiptronic-getriebe-3-2l-a86-20/3229524813-223-7837"
   },
+  "kleinanzeigen:3237309832": {
+   "status": "reject:parts listing",
+   "title": "Gould, Permanent Magnet DC Servo Motor, D40K-9005-4H, 4000 RPM",
+   "ts": 1798627224,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gould-permanent-magnet-dc-servo-motor-d40k-9005-4h-4000-rpm/3237309832-84-1035"
+  },
   "kleinanzeigen:3244158498": {
    "status": "reject:model car / merchandise",
    "title": "DVD Legend Hachiroku Trueno Levin AE86",
@@ -5746,6 +5758,12 @@
    "title": "Accu (Hybride) van een Toyota Corolla",
    "ts": 1798383741,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2458378881-accu-hybride-van-een-toyota-corolla"
+  },
+  "marktplaats:m2459396422": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ruitensproeiertank voor van een Toyota Corolla",
+   "ts": 1798627241,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2459396422-ruitensproeiertank-voor-van-een-toyota-corolla"
   },
   "marktplaats:m2459913276": {
    "status": "reject:no AE86 keyword",
@@ -12461,6 +12479,12 @@
    "ts": 1798583334,
    "url": "https://www.olx.pl/d/oferta/plotno-nieprzemakalne-CID628-ID1dTkFS.html"
   },
+  "olx.pl:1121448329": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Salon Polska Faktura Vat 23% Fabryczna Instalacja LPG",
+   "ts": 1798627265,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-salon-polska-faktura-vat-23-fabryczna-instalacja-lpg-CID5-ID1dTtVh.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -13972,6 +13996,12 @@
    "title": "Tablier E93 2009",
    "ts": 1797809590,
    "url": "https://www.olx.pt/d/anuncio/tablier-e93-2009-IDIa6Ya.html"
+  },
+  "olx.pt:652791821": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Lampada de emergência Eaton",
+   "ts": 1798627286,
+   "url": "https://www.olx.pt/d/anuncio/lampada-de-emergncia-eaton-IDIb2Yl.html"
   },
   "olx.pt:653216814": {
    "status": "reject:price under 500 EUR (parts)",
@@ -18233,6 +18263,12 @@
    "ts": 1798555425,
    "url": "https://www.olx.pt/d/anuncio/jantes-watanabe-staggered-6j-6-5j-4x114-3-japan-IDJMcqR.html"
   },
+  "olx.pt:676432230": {
+   "status": "reject:no AE86 keyword",
+   "title": "Vendo Toyota Corola impecavel",
+   "ts": 1798627286,
+   "url": "https://www.olx.pt/d/anuncio/vendo-toyota-corola-impecavel-IDJMeWg.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -20477,6 +20513,12 @@
    "ts": 1798576685,
    "url": "https://www.tori.fi/recommerce/forsale/item/51728566"
   },
+  "tori.fi:51739342": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Alkuperäinen Delta ADP-40MH BB - AC/DC-ADAPTERI 19V = 2.1A",
+   "ts": 1798627298,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51739342"
+  },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kaasuvaijereita vanhoihin autoihin 1960-92",
@@ -21617,11 +21659,23 @@
    "ts": 1797774441,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/11-stk-langarmshirts-1507463092/"
   },
+  "willhaben.at:1509953110": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Winter Jacke mit strickarmel gr 80",
+   "ts": 1798627316,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winter-jacke-mit-strickarmel-gr-80-1509953110/"
+  },
   "willhaben.at:1511136924": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kinder Leggins weiß an den Seiten schwarz Einsätze Gummizug Gr.8",
    "ts": 1797974983,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-leggins-weiss-an-den-seiten-schwarz-einsaetze-gummizug-gr-8-1511136924/"
+  },
+  "willhaben.at:1514655845": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Der arme Poet",
+   "ts": 1798627316,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/der-arme-poet-1514655845/"
   },
   "willhaben.at:1516877597": {
    "status": "reject:no AE86 keyword",
@@ -22780,6 +22834,12 @@
    "title": "Hose Gr. 86",
    "ts": 1797754396,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hose-gr-86-2080477891/"
+  },
+  "willhaben.at:2081336897": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "AMD Ryzen 5 7600X Prozessor",
+   "ts": 1798627316,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/amd-ryzen-5-7600x-prozessor-2081336897/"
   },
   "willhaben.at:2081564926": {
    "status": "reject:price under 500 EUR (parts)",
