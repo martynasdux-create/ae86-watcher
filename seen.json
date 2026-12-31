@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 455,
+   "empty": 456,
    "fails": 0
   },
   "bazos.cz": {
@@ -1660,6 +1660,30 @@
    "title": "Plaquettes frein arrière TRW GDB3537 neuves",
    "ts": 1798723812,
    "url": "https://www.2dehands.be/v/auto-onderdelen/remmen-en-aandrijving/m2482834128-plaquettes-frein-arriere-trw-gdb3537-neuves"
+  },
+  "2dehands:m2482911477": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TOYOTA AE86 TRUENO Racing V1 kaido house Mini GT",
+   "ts": 1798737326,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482911477-toyota-ae86-trueno-racing-v1-kaido-house-mini-gt"
+  },
+  "2dehands:m2482911859": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 Trueno sprinter ADVAN kaido house",
+   "ts": 1798737326,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482911859-toyota-ae86-trueno-sprinter-advan-kaido-house"
+  },
+  "2dehands:m2482912221": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 sprinter trueno Touge V1 Kaido house Mini GT",
+   "ts": 1798737326,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482912221-toyota-ae86-sprinter-trueno-touge-v1-kaido-house-mini-gt"
+  },
+  "2dehands:m2482918440": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "VW Golf 6 Aircoleiding (1K0820721AE)",
+   "ts": 1798737326,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/airco-en-verwarming/m2482918440-vw-golf-6-aircoleiding-1k0820721ae"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -22667,6 +22691,12 @@
    "ts": 1798442316,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/bademantel-c-a-80-86-1702889623/"
   },
+  "willhaben.at:1705748306": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Mainline SET",
+   "ts": 1798737387,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-mainline-set-1705748306/"
+  },
   "willhaben.at:1707927362": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kinder Jean Gummizug Reißverschluss rückwärts 1 Tasche vorne 2 Hosenträger rot/ lila Hosenbein Herz aufgenäht Gr.86",
@@ -22756,6 +22786,12 @@
    "title": "Mädchen Kleid",
    "ts": 1798095166,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-kleid-1739492566/"
+  },
+  "willhaben.at:1741966003": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Premium Team Transport",
+   "ts": 1798737387,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-premium-team-transport-1741966003/"
   },
   "willhaben.at:1749075888": {
    "status": "reject:no AE86 keyword",
