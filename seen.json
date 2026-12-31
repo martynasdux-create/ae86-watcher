@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 460,
+   "empty": 461,
    "fails": 0
   },
   "bazos.cz": {
@@ -18988,6 +18988,12 @@
    "title": "Roata rezerva Slim Mazda Suzuki Nissan Honda Kia 135 80 R16 5x114.3",
    "ts": 1797095184,
    "url": "https://www.olx.ro/d/oferta/roata-rezerva-slim-mazda-suzuki-nissan-honda-kia-135-80-r16-5x114-3-IDio3iD.html"
+  },
+  "olx.ro:276029980": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Audi Q7 Audi Q7 55 TFSI QUATTRO TIPTRONIC 7 SEAT",
+   "ts": 1798754648,
+   "url": "https://www.olx.ro/d/oferta/audi-q7-audi-q7-55-tfsi-quattro-tiptronic-7-seat-IDiGc0s.html"
   },
   "olx.ro:279227153": {
    "status": "reject:price under 500 EUR (parts)",
