@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 452,
+   "empty": 453,
    "fails": 0
   },
   "bazos.cz": {
@@ -8855,6 +8855,12 @@
    "ts": 1798718763,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482818128-hot-wheels-premium-toyota-ae86-fast-furious"
   },
+  "marktplaats:m2482856967": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno Paars Modelauto",
+   "ts": 1798727184,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482856967-hot-wheels-toyota-ae86-sprinter-trueno-paars-modelauto"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -12071,6 +12077,12 @@
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-1-8-gr-sport-dynamic-CID5-ID1dwDIZ.html"
   },
+  "olx.pl:1115931504": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Oryginalne Alufelgi TOYOTA 16 5x100 Avensis Prius Corrolla Verso Urban Yaris",
+   "ts": 1798727207,
+   "url": "https://www.olx.pl/d/oferta/oryginalne-alufelgi-toyota-16-5x100-avensis-prius-corrolla-verso-urban-yaris-CID5-ID1dvkLe.html"
+  },
   "olx.pl:1116106062": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "TOYOTA GT86 Subaru BRZ głośnik 86160-AE010 Camry Sienna Prius",
@@ -12820,6 +12832,12 @@
    "title": "Toyota Corolla Salon Polska Faktura GAZ FABRYCZNY VAT23% Serwis ASO Bezwypadkowy I WŁ",
    "ts": 1798715569,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-salon-polska-faktura-gaz-fabryczny-vat23-serwis-aso-bezwypadkowy-i-wl-CID5-ID1dU4Wx.html"
+  },
+  "olx.pl:1121656149": {
+   "status": "reject:no AE86 keyword",
+   "title": "Fiat Fiorino  Fiat Fiorino",
+   "ts": 1798727207,
+   "url": "https://www.olx.pl/d/oferta/fiat-fiorino-fiat-fiorino-CID5-ID1dUm0d.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
@@ -18712,6 +18730,12 @@
    "title": "Catering Vargas",
    "ts": 1798648816,
    "url": "https://www.olx.pt/d/anuncio/catering-vargas-IDJMgX1.html"
+  },
+  "olx.pt:676453452": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 308 1.5 BlueHDi Allure EAT8",
+   "ts": 1798727229,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-308-1-5-bluehdi-allure-eat8-IDJMkry.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
