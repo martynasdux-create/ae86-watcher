@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 440,
+   "empty": 441,
    "fails": 0
   },
   "bazos.cz": {
@@ -5086,6 +5086,12 @@
    "title": "Hot Wheels Premium | Toyota AE86 Sprinter Trueno | Car Culture",
    "ts": 1798669955,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-premium-toyota-ae86-sprinter-trueno-car-culture/3611823447-23-1772"
+  },
+  "kleinanzeigen:3611849968": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Premium | Toyota AE86 Sprinter Trueno | Boulevard",
+   "ts": 1798680737,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-premium-toyota-ae86-sprinter-trueno-boulevard/3611849968-23-1772"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
