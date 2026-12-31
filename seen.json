@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 454,
+   "empty": 455,
    "fails": 0
   },
   "bazos.cz": {
@@ -8873,6 +8873,12 @@
    "ts": 1798730169,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2482872621-toyota-corolla-touring-sports-2-0-hybrid-executive-panoram"
   },
+  "marktplaats:m2482894687": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Touch 2 / Go / Go Plus Europa 2026 Navigatie Update",
+   "ts": 1798733772,
+   "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2482894687-toyota-touch-2-go-go-plus-europa-2026-navigatie-update"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -12857,6 +12863,12 @@
    "ts": 1798727207,
    "url": "https://www.olx.pl/d/oferta/fiat-fiorino-fiat-fiorino-CID5-ID1dUm0d.html"
   },
+  "olx.pl:1121685040": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "HOT WHEELS Toyota AE86 Sprinter Trueno Beżowy JJL87",
+   "ts": 1798733793,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-toyota-ae86-sprinter-trueno-bezowy-jjl87-CID88-ID1dUtvc.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -15911,6 +15923,12 @@
    "ts": 1797372247,
    "url": "https://www.olx.pt/d/anuncio/hot-wheels-mustang-alfa-romeo-toyota-miura-fiat-selados-IDJlSYn.html"
   },
+  "olx.pt:670168826": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kit reparação motor acelerador Bmw E60 E90 M3 M5 M6",
+   "ts": 1798733817,
+   "url": "https://www.olx.pt/d/anuncio/kit-reparao-motor-acelerador-bmw-e60-e90-m3-m5-m6-IDJlXvC.html"
+  },
   "olx.pt:670179225": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kit distribuição Toyota Corolla Celica MR 2 1.6 NOVO",
@@ -18124,6 +18142,18 @@
    "title": "PISCAS FRONTAIS AUDI 80 86-96",
    "ts": 1797095223,
    "url": "https://www.olx.pt/d/anuncio/piscas-frontais-audi-80-86-96-IDJKPzu.html"
+  },
+  "olx.pt:676103611": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "FARÓIS DE NEVOEIRO AUDI 80 91-96",
+   "ts": 1798733817,
+   "url": "https://www.olx.pt/d/anuncio/faris-de-nevoeiro-audi-80-91-96-IDJKRqX.html"
+  },
+  "olx.pt:676103615": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "FARÓIS DE NEVOEIRO AUDI 80 91-96",
+   "ts": 1798733817,
+   "url": "https://www.olx.pt/d/anuncio/faris-de-nevoeiro-audi-80-91-96-IDJKRr1.html"
   },
   "olx.pt:676104988": {
    "status": "notified",
