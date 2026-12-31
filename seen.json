@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 451,
+   "empty": 452,
    "fails": 0
   },
   "bazos.cz": {
@@ -1654,6 +1654,12 @@
    "title": "Lancia Y (5/03-6/11) Gasveer achterklep OES! 46817935",
    "ts": 1798659855,
    "url": "https://www.2dehands.be/v/auto-onderdelen/carrosserie/m2482631001-lancia-y-5-03-6-11-gasveer-achterklep-oes-46817935"
+  },
+  "2dehands:m2482834128": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Plaquettes frein arrière TRW GDB3537 neuves",
+   "ts": 1798723812,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/remmen-en-aandrijving/m2482834128-plaquettes-frein-arriere-trw-gdb3537-neuves"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -4019,6 +4025,12 @@
    "ts": 1796984646,
    "url": "https://www.kleinanzeigen.de/s-anzeige/toyota-corolla-1-4-xli-benzin-tuev-05-2028-automatik/3525773966-216-2467"
   },
+  "kleinanzeigen:3529051233": {
+   "status": "reject:no AE86 keyword",
+   "title": "DAU Norqain Adventure Sport violett N1800A86GA DU89582",
+   "ts": 1798723777,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/dau-norqain-adventure-sport-violett-n1800a86ga-du89582/3529051233-157-2151"
+  },
   "kleinanzeigen:3534552537": {
    "status": "reject:part listing",
    "title": "Original Toyota Bremsbeläge AE86 Corolla Levin Trueno NOS",
@@ -5129,6 +5141,18 @@
    "ts": 1798718747,
    "url": "https://www.kleinanzeigen.de/s-anzeige/kaido-house-mini-gt-toyota-ae86-sprinter-trueno-racing-v1/3612050855-23-1905"
   },
+  "kleinanzeigen:3612094581": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels JDM 15x Mazda Toyota Datsun RX-7 Supra AE86 OVP",
+   "ts": 1798723781,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-jdm-15x-mazda-toyota-datsun-rx-7-supra-ae86-ovp/3612094581-23-1180"
+  },
+  "kleinanzeigen:3612123388": {
+   "status": "reject:part listing",
+   "title": "BBS Magnesium 13“ x 8j 4x114 aE86 rx7 Motorsport Racing",
+   "ts": 1798723781,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/bbs-magnesium-13-x-8j-4x114-ae86-rx7-motorsport-racing/3612123388-223-5641"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -5872,6 +5896,12 @@
    "title": "Accu (Hybride) van een Toyota Corolla",
    "ts": 1798383741,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2458378881-accu-hybride-van-een-toyota-corolla"
+  },
+  "marktplaats:m2459394398": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Antenne van een Toyota Corolla",
+   "ts": 1798723796,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/overige-auto-onderdelen/m2459394398-antenne-van-een-toyota-corolla"
   },
   "marktplaats:m2459396422": {
    "status": "reject:price under 500 EUR (parts)",
@@ -23944,6 +23974,12 @@
    "title": "Übergangsjacken div., leicht gefüttert, Gr. 86/92",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacken-div-leicht-gefuettert-gr-86-92-876517741/"
+  },
+  "willhaben.at:885707698": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Babybademantel",
+   "ts": 1798723878,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/babybademantel-885707698/"
   },
   "willhaben.at:886962162": {
    "status": "reject:price under 500 EUR (parts)",
