@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 439,
+   "empty": 440,
    "fails": 0
   },
   "bazos.cz": {
@@ -12670,6 +12670,12 @@
    "title": "Toyota Corolla 1.6 Valvematic, Salon Polska, GAZ, Klima",
    "ts": 1798645358,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-1-6-valvematic-salon-polska-gaz-klima-CID5-ID1dTJvO.html"
+  },
+  "olx.pl:1121569685": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Opony 205/40 R18 Yokohama 205/40R18 86W XL Letnie 2024 7mm",
+   "ts": 1798675461,
+   "url": "https://www.olx.pl/d/oferta/opony-205-40-r18-yokohama-205-40r18-86w-xl-letnie-2024-7mm-CID5-ID1dTZwD.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
