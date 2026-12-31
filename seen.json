@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 449,
+   "empty": 450,
    "fails": 0
   },
   "bazos.cz": {
@@ -5098,6 +5098,12 @@
    "title": "Kaido House Mini GT Toyota AE86 Sprinter Trueno Racing Dev V1",
    "ts": 1798712118,
    "url": "https://www.kleinanzeigen.de/s-anzeige/kaido-house-mini-gt-toyota-ae86-sprinter-trueno-racing-dev-v1/3611968621-23-1905"
+  },
+  "kleinanzeigen:3611983786": {
+   "status": "reject:no AE86 keyword",
+   "title": "GSX750AE Cafe Racer, Scrambler, Bratstyle, TAUSCH MÖGLICH",
+   "ts": 1798715530,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gsx750ae-cafe-racer-scrambler-bratstyle-tausch-moeglich/3611983786-305-2549"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -12731,6 +12737,12 @@
    "ts": 1798675461,
    "url": "https://www.olx.pl/d/oferta/opony-205-40-r18-yokohama-205-40r18-86w-xl-letnie-2024-7mm-CID5-ID1dTZwD.html"
   },
+  "olx.pl:1121590511": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Salon Polska Faktura GAZ FABRYCZNY VAT23% Serwis ASO Bezwypadkowy I WŁ",
+   "ts": 1798715569,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-salon-polska-faktura-gaz-fabryczny-vat23-serwis-aso-bezwypadkowy-i-wl-CID5-ID1dU4Wx.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -15209,6 +15221,12 @@
    "ts": 1797583446,
    "url": "https://www.olx.pt/d/anuncio/conjunto-de-portas-audi-a6-IDJcI5o.html"
   },
+  "olx.pt:668057334": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete criança",
+   "ts": 1798715588,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-criana-IDJd6ei.html"
+  },
   "olx.pt:668266360": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Trotinete como nova",
@@ -16757,6 +16775,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/servidor-homelab-nas-amd-epyc-12-baias-IDJD3P1.html"
   },
+  "olx.pt:674331744": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla 2.0 D-4D Comercial, 2003",
+   "ts": 1798715588,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-2-0-d-4d-comercial-2003-IDJDqus.html"
+  },
   "olx.pt:674337185": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Radiador da Água - FORD TRANSIT Caixa (FA_ _) | 00 - 06",
@@ -18016,6 +18040,18 @@
    "title": "RADIO GPS TOYOTA COROLLA  E12 ORIGINAL ANO 2002",
    "ts": 1797444069,
    "url": "https://www.olx.pt/d/anuncio/radio-gps-toyota-corolla-e12-original-ano-2002-IDJKVk0.html"
+  },
+  "olx.pt:676136801": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "FAROLINS PARA TOYOTA COROLLA SEDAN 4P 04-07",
+   "ts": 1798715588,
+   "url": "https://www.olx.pt/d/anuncio/farolins-para-toyota-corolla-sedan-4p-04-07-IDJL04h.html"
+  },
+  "olx.pt:676136802": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "FAROLINS PARA TOYOTA COROLLA SEDAN 4P 04-07",
+   "ts": 1798715588,
+   "url": "https://www.olx.pt/d/anuncio/farolins-para-toyota-corolla-sedan-4p-04-07-IDJL04i.html"
   },
   "olx.pt:676136804": {
    "status": "reject:price under 500 EUR (parts)",
@@ -23212,6 +23248,12 @@
    "title": "Schaftmutter Radmutter M12 bei zu kurzen Stehbolzen optimal",
    "ts": 1798526997,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/schaftmutter-radmutter-m12-bei-zu-kurzen-stehbolzen-optimal-2034999492/"
+  },
+  "willhaben.at:2036309185": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "4x Original Toyota / Lexus RDKS Reifendrucksensoren PMV-C210 (433 MHz)",
+   "ts": 1798715617,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/4x-original-toyota-lexus-rdks-reifendrucksensoren-pmv-c210-433-mhz-2036309185/"
   },
   "willhaben.at:2038014101": {
    "status": "reject:price under 500 EUR (parts)",
