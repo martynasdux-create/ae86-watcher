@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 443,
+   "empty": 444,
    "fails": 0
   },
   "bazos.cz": {
@@ -11818,6 +11818,12 @@
    "title": "Toyota Corolla Jedyna taka w polsce zobacz",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-jedyna-taka-w-polsce-zobacz-CID5-ID1dnsNs.html"
+  },
+  "olx.pl:1113886142": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kabel Phono RCA Melodika",
+   "ts": 1798692529,
+   "url": "https://www.olx.pl/d/oferta/kabel-phono-rca-melodika-CID99-ID1dnKFv.html"
   },
   "olx.pl:1114057666": {
    "status": "reject:price under 500 EUR (parts)",
