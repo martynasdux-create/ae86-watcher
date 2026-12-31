@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 459,
+   "empty": 460,
    "fails": 0
   },
   "bazos.cz": {
@@ -10510,6 +10510,12 @@
    "title": "Auto Henio pomocny narzędziowoz Clementoni",
    "ts": 1798638765,
    "url": "https://www.olx.pl/d/oferta/auto-henio-pomocny-narzedziowoz-clementoni-CID88-ID19Ez5h.html"
+  },
+  "olx.pl:1059137757": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Premium Street Tuners Pandem Subaru BRZ Widebody STI drift",
+   "ts": 1798751248,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-premium-street-tuners-pandem-subaru-brz-widebody-sti-drift-CID88-ID19G273.html"
   },
   "olx.pl:1059164596": {
    "status": "reject:price under 500 EUR (parts)",
@@ -21124,6 +21130,12 @@
    "title": "Alkuperäinen Delta ADP-40MH BB - AC/DC-ADAPTERI 19V = 2.1A",
    "ts": 1798627298,
    "url": "https://www.tori.fi/recommerce/forsale/item/51739342"
+  },
+  "tori.fi:51790710": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla 1.3 xl",
+   "ts": 1798751284,
+   "url": "https://www.tori.fi/recommerce/forsale/item/51790710"
   },
   "tori.fi:5329437": {
    "status": "reject:price under 500 EUR (parts)",
