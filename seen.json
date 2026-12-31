@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 461,
+   "empty": 462,
    "fails": 0
   },
   "bazos.cz": {
@@ -8921,6 +8921,18 @@
    "ts": 1798744580,
    "url": "https://www.marktplaats.nl/v/computers-en-software/navigatiesoftware/m2482941377-actie-toyota-touch-2-go-go-plus-europa-navigatie-update"
   },
+  "marktplaats:m2482967134": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zeitung: Alpine V6, BMW M5 E28, Opel Kadett GSi E, Golf",
+   "ts": 1798758247,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482967134-auto-zeitung-alpine-v6-bmw-m5-e28-opel-kadett-gsi-e-golf"
+  },
+  "marktplaats:m2482968140": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Auto Zeitung: Mercedes W123 W124, Opel Kadett GSi E, Alfa 90",
+   "ts": 1798758247,
+   "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482968140-auto-zeitung-mercedes-w123-w124-opel-kadett-gsi-e-alfa-90"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -16042,6 +16054,12 @@
    "title": "Audi A6 Avant e-tron 83 kWh SE Business Plus",
    "ts": 1797543065,
    "url": "https://www.olx.pt/d/anuncio/audi-a6-avant-e-tron-83-kwh-se-business-plus-IDJmqeB.html"
+  },
+  "olx.pt:670281525": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Teclado Roland E-86",
+   "ts": 1798758293,
+   "url": "https://www.olx.pt/d/anuncio/teclado-roland-e-86-IDJmqQl.html"
   },
   "olx.pt:670328644": {
    "status": "reject:price over 12000 EUR",
