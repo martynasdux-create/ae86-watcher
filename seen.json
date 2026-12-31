@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 453,
+   "empty": 454,
    "fails": 0
   },
   "bazos.cz": {
@@ -8861,6 +8861,18 @@
    "ts": 1798727184,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482856967-hot-wheels-toyota-ae86-sprinter-trueno-paars-modelauto"
   },
+  "marktplaats:m2482872603": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla 1.8 Hybrid Active Camera, Apple Carplay/Andro",
+   "ts": 1798730169,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2482872603-toyota-corolla-1-8-hybrid-active-camera-apple-carplay-andro"
+  },
+  "marktplaats:m2482872621": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 2.0 Hybrid Executive | Panoram",
+   "ts": 1798730169,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2482872621-toyota-corolla-touring-sports-2-0-hybrid-executive-panoram"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -12652,6 +12664,12 @@
    "title": "Kia Sorento Sorento 2.2 CRDI GT Line aut",
    "ts": 1798109181,
    "url": "https://www.olx.pl/d/oferta/kia-sorento-sorento-2-2-crdi-gt-line-aut-CID5-ID1dPNpd.html"
+  },
+  "olx.pl:1120658185": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla * Salon Polska Faktura Vat 23% Serwisowany *",
+   "ts": 1798730188,
+   "url": "https://www.olx.pl/d/oferta/toyota-corolla-salon-polska-faktura-vat-23-serwisowany-CID5-ID1dQao1.html"
   },
   "olx.pl:1120690765": {
    "status": "reject:no AE86 keyword",
