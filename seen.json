@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 447,
+   "empty": 448,
    "fails": 0
   },
   "bazos.cz": {
@@ -8758,6 +8758,12 @@
    "title": "Toyota Corolla/ Starlet/ Lite-Ace verdelerkap BERU! RESTPART",
    "ts": 1798700131,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/motor-en-toebehoren/m2482720897-toyota-corolla-starlet-lite-ace-verdelerkap-beru-restpart"
+  },
+  "marktplaats:m2482755295": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno Nieuw",
+   "ts": 1798708500,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2482755295-hot-wheels-toyota-ae86-sprinter-trueno-nieuw"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -20285,6 +20291,12 @@
    "ts": 1798392359,
    "url": "https://www.olx.ro/d/oferta/hot-wheels-nissan-honda-toyota-IDlcwaB.html"
   },
+  "olx.ro:313365186": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jante aliaj 18 Toyota  5x100",
+   "ts": 1798708526,
+   "url": "https://www.olx.ro/d/oferta/jante-aliaj-18-toyota-5x100-IDlcQBc.html"
+  },
   "otomoto.pl:6E9fO8": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Corolla",
@@ -20987,6 +20999,12 @@
    "ts": 1797173115,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-autos-japan-1027609621/"
   },
+  "willhaben.at:1028816595": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Leggings C&A Gr. 86",
+   "ts": 1798708571,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/leggings-c-a-gr-86-1028816595/"
+  },
   "willhaben.at:1030746404": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Winterjacke Größe 86",
@@ -21148,6 +21166,12 @@
    "title": "Jogginganzüge / Trainingsanzüge / Freizeitanzüge / Sportanzüge / Jogginganzug / Mädchen Trainingsanzug / Sportanzug / Ha",
    "ts": 1797230686,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jogginganzuege-trainingsanzuege-freizeitanzuege-sportanzuege-jogginganzug-maedchen-trainingsanzug-sportanzug-hausanzug-wohlfuehlanzug-2teiler-jogginghose-trainings-weste-trainingsweste-sport-oberteil-ev-moeglich-1100678235/"
+  },
+  "willhaben.at:1102529225": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchen Jeans / Jeanshose Gr. 86 ( C&A) / Gr.92",
+   "ts": 1798708571,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchen-jeans-jeanshose-gr-86-c-a-gr-92-1102529225/"
   },
   "willhaben.at:1104377989": {
    "status": "reject:price under 500 EUR (parts)",
@@ -21394,6 +21418,12 @@
    "title": "Kinderjacke C&A Größe 86",
    "ts": 1798226224,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinderjacke-c-a-groesse-86-1224600571/"
+  },
+  "willhaben.at:1225285372": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hose C&A Gr. 86",
+   "ts": 1798708571,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hose-c-a-gr-86-1225285372/"
   },
   "willhaben.at:1227324046": {
    "status": "reject:price under 500 EUR (parts)",
@@ -22187,6 +22217,12 @@
    "ts": 1797152402,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hosen-86-92-maedchen-nr-196-1592664764/"
   },
+  "willhaben.at:1594288955": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Gelbes kurzarm Poloshirt von C&A Gr.86, wie neu",
+   "ts": 1798708571,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gelbes-kurzarm-poloshirt-von-c-a-gr-86-wie-neu-1594288955/"
+  },
   "willhaben.at:1598406691": {
    "status": "reject:price over 12000 EUR",
    "title": "Güde Fülldraht-Schweißgerät SG 121 A-SYN 20075",
@@ -22306,6 +22342,12 @@
    "title": "Gewandpaket Größe 80",
    "ts": 1797622768,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gewandpaket-groesse-80-1639646029/"
+  },
+  "willhaben.at:1644694361": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hemd \"C&A\" Gr. 86 inkl. Krawatte",
+   "ts": 1798708571,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hemd-c-a-gr-86-inkl-krawatte-1644694361/"
   },
   "willhaben.at:1649728789": {
    "status": "reject:price under 500 EUR (parts)",
@@ -23926,6 +23968,12 @@
    "title": "Hot Wheels JDM - Toyota AE86 & Mitsubishi Starion - Neu & OVP",
    "ts": 1797191216,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-jdm-toyota-ae86-mitsubishi-starion-neu-ovp-965074201/"
+  },
+  "willhaben.at:970587384": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Cord kurz Hose C&A Gr.86, türkis",
+   "ts": 1798708571,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/cord-kurz-hose-c-a-gr-86-tuerkis-970587384/"
   },
   "willhaben.at:973625540": {
    "status": "reject:price under 500 EUR (parts)",
