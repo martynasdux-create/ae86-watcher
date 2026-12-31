@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 442,
+   "empty": 443,
    "fails": 0
   },
   "bazos.cz": {
@@ -8728,6 +8728,12 @@
    "title": "Auto Zeitung: Honda CRX, Brabus 190 E, Lonnemann 190 E, R21",
    "ts": 1798648769,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2482572023-auto-zeitung-honda-crx-brabus-190-e-lonnemann-190-e-r21"
+  },
+  "marktplaats:m2482576404": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid GR-Sport | Dealer o",
+   "ts": 1798688688,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2482576404-toyota-corolla-touring-sports-1-8-hybrid-gr-sport-dealer-o"
   },
   "marktplaats:m2482625663": {
    "status": "reject:price under 500 EUR (parts)",
