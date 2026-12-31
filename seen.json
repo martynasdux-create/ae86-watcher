@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 458,
+   "empty": 459,
    "fails": 0
   },
   "bazos.cz": {
@@ -17921,6 +17921,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/capitan-trueno-10-vols-coleo-nova-IDJJTtD.html"
   },
+  "olx.pt:675885010": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Soprador STIHL BG 86",
+   "ts": 1798747662,
+   "url": "https://www.olx.pt/d/anuncio/soprador-stihl-bg-86-IDJJVz8.html"
+  },
   "olx.pt:675901236": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Pneus Uniroyal RainSport 5 - 205/55/16 - Como NOVOS",
@@ -18850,6 +18856,12 @@
    "title": "Peugeot 308 1.5 BlueHDi Allure EAT8",
    "ts": 1798727229,
    "url": "https://www.olx.pt/d/anuncio/peugeot-308-1-5-bluehdi-allure-eat8-IDJMkry.html"
+  },
+  "olx.pt:676453453": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Peugeot 3008 1.6 Hybrid Allure Pack e-EAT8",
+   "ts": 1798747662,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-6-hybrid-allure-pack-e-eat8-IDJMkrz.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
