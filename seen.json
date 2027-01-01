@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 486,
+   "empty": 487,
    "fails": 0
   },
   "bazos.cz": {
@@ -5230,6 +5230,12 @@
    "title": "C&A 86 Set Zweiteiler Hose Pulli Pullover Disney",
    "ts": 1798832311,
    "url": "https://www.kleinanzeigen.de/s-anzeige/c-a-86-set-zweiteiler-hose-pulli-pullover-disney/3613032195-22-8771"
+  },
+  "kleinanzeigen:3613145693": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels Toyota AE86 Sprinter Trueno PKW 1:64",
+   "ts": 1798844448,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-pkw-1-64/3613145693-23-7106"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -21598,6 +21604,12 @@
    "title": "Baby Kurzarm Body C&A Gr.86",
    "ts": 1798634702,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-kurzarm-body-c-a-gr-86-1023319066/"
+  },
+  "willhaben.at:1024065013": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kinder T Shirt kurzarm gelb Benetton in Glitzer Gr.86/104",
+   "ts": 1798844536,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-t-shirt-kurzarm-gelb-benetton-in-glitzer-gr-86-104-1024065013/"
   },
   "willhaben.at:1027609621": {
    "status": "reject:price under 500 EUR (parts)",
