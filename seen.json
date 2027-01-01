@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 472,
+   "empty": 473,
    "fails": 0
   },
   "bazos.cz": {
@@ -197,8 +197,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 12,
-   "retry_at": 1798798602.4071846
+   "fails": 13,
+   "retry_at": 1798885116.9859962
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -16979,6 +16979,12 @@
    "ts": 1797954089,
    "url": "https://www.olx.pt/d/anuncio/tringulo-automvel-IDJC4Uf.html"
   },
+  "olx.pt:674043918": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Túnica linda rústica",
+   "ts": 1798798701,
+   "url": "https://www.olx.pt/d/anuncio/tnica-linda-rstica-IDJCdC6.html"
+  },
   "olx.pt:674054427": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "NAS | | 8 x Espaços HDD 3.5\" | | DELL R730 | 48 x vCPUs | 16GB DDR4 | iDRAC8",
@@ -21941,6 +21947,12 @@
    "ts": 1797760876,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/5-stk-kinderpullover-gr-86-bzw-86-92-5-pullover-gebrauchter-aber-sehr-guter-zustand-1271556871/"
   },
+  "willhaben.at:1273645649": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Schneeanzug",
+   "ts": 1798798728,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/schneeanzug-1273645649/"
+  },
   "willhaben.at:1274933878": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "W5W/ T10 Led blau, 5-smd, Neu!",
@@ -23584,6 +23596,12 @@
    "title": "2 Stück LED Xenonlampen - Xenonbrenner, 6000 Kelvin, Neu!",
    "ts": 1797095495,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stueck-led-xenonlampen-xenonbrenner-6000-kelvin-neu-2020778617/"
+  },
+  "willhaben.at:2021060851": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Set 2x Body",
+   "ts": 1798798728,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/set-2x-body-2021060851/"
   },
   "willhaben.at:2021622219": {
    "status": "reject:price under 500 EUR (parts)",
