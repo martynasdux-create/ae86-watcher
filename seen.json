@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 483,
+   "empty": 484,
    "fails": 0
   },
   "bazos.cz": {
@@ -10445,6 +10445,12 @@
    "ts": 1798295242,
    "url": "https://www.olx.pl/d/oferta/hot-wheels-5-pak-CID88-ID18QzWO.html"
   },
+  "olx.pl:1046888463": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Nowa naszywka Initial D Toyota Corolla AE86",
+   "ts": 1798835417,
+   "url": "https://www.olx.pl/d/oferta/nowa-naszywka-initial-d-toyota-corolla-ae86-CID4042-ID18QDwN.html"
+  },
   "olx.pl:1047235839": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels Elite 64 Toyota Corolla Levin (AE86) Custom",
@@ -14980,6 +14986,18 @@
    "title": "16086\n\nColeção Empresária em Casa\n\nCirculo de Leitores",
    "ts": 1797687289,
    "url": "https://www.olx.pt/d/anuncio/16086coleo-empresria-em-casacirculo-de-leitores-IDIFVXN.html"
+  },
+  "olx.pt:660217353": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Air Soft - Coronha de arma de M4",
+   "ts": 1798835439,
+   "url": "https://www.olx.pt/d/anuncio/air-soft-coronha-de-arma-de-m4-IDIGcGZ.html"
+  },
+  "olx.pt:660217459": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Air Soft - Carregador de bateria lipo",
+   "ts": 1798835439,
+   "url": "https://www.olx.pt/d/anuncio/air-soft-carregador-de-bateria-lipo-IDIGcIH.html"
   },
   "olx.pt:660585010": {
    "status": "reject:price under 500 EUR (parts)",
@@ -23110,6 +23128,12 @@
    "title": "Regenhose / Matschhose mit Auto-Motiv & Reflektoren, Gr. 86, Blau - C&A",
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/regenhose-matschhose-mit-auto-motiv-reflektoren-gr-86-blau-c-a-1713933279/"
+  },
+  "willhaben.at:1715655035": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Gilet C&A 86",
+   "ts": 1798835470,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gilet-c-a-86-1715655035/"
   },
   "willhaben.at:1716372860": {
    "status": "reject:price under 500 EUR (parts)",
