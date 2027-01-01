@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 482,
+   "empty": 483,
    "fails": 0
   },
   "bazos.cz": {
@@ -2152,6 +2152,12 @@
    "title": "Hot Wheels Camaro,Porsche,Toyota,Honda, Bentley",
    "ts": 1798472584,
    "url": "https://ostatne.bazos.sk/inzerat/198897732/hot-wheels-camaroporschetoyotahonda-bentley.php"
+  },
+  "bazos.sk:199002543": {
+   "status": "reject:generic Corolla without a 1983-1987 year",
+   "title": "Toyota Corolla E8",
+   "ts": 1798832400,
+   "url": "https://auto.bazos.sk/inzerat/199002543/toyota-corolla-e8.php"
   },
   "blocket.se:20758036": {
    "status": "reject:price under 500 EUR (parts)",
@@ -5212,6 +5218,12 @@
    "title": "Hot Wheels JDM Toyota Supra GT86 AE86 Tausch",
    "ts": 1798813414,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-jdm-toyota-supra-gt86-ae86-tausch/3612702299-23-318"
+  },
+  "kleinanzeigen:3613032195": {
+   "status": "reject:model car / merchandise",
+   "title": "C&A 86 Set Zweiteiler Hose Pulli Pullover Disney",
+   "ts": 1798832311,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/c-a-86-set-zweiteiler-hose-pulli-pullover-disney/3613032195-22-8771"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -13571,6 +13583,12 @@
    "ts": 1797674490,
    "url": "https://www.olx.pl/d/oferta/zaktualizowany-modul-nawigacji-gps-toyota-touch-go-od-2011-do-2014-CID5-IDVWj9E.html"
   },
+  "olx.pl:872439675": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Termowentylator/farelka Volteno 2000W. Nowy.",
+   "ts": 1798832354,
+   "url": "https://www.olx.pl/d/oferta/termowentylator-farelka-volteno-2000w-nowy-CID628-IDX2FpF.html"
+  },
   "olx.pl:875198133": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Henio pomocny narzędziownik clementoni auto samochód pojazd",
@@ -19097,6 +19115,12 @@
    "ts": 1798820110,
    "url": "https://www.olx.pt/d/anuncio/kaido-house-toyota-sprinter-trueno-kaido-street-v2-IDJMmCq.html"
   },
+  "olx.pt:676462128": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Truetone Pure Tone Buffer",
+   "ts": 1798832375,
+   "url": "https://www.olx.pt/d/anuncio/truetone-pure-tone-buffer-IDJMmHu.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -21629,6 +21653,12 @@
    "ts": 1798133775,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-sammlung-14-stueck-audi-bmw-ferrari-mazda-toyota-mercedes-ovp-1054217381/"
   },
+  "willhaben.at:1055597234": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "C&A Baby-Thermo-Overall, Kuschel-Overall, Baby-Overall",
+   "ts": 1798832405,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-baby-thermo-overall-kuschel-overall-baby-overall-1055597234/"
+  },
   "willhaben.at:1057857539": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Mädchen Bodies",
@@ -23140,6 +23170,12 @@
    "title": "Hot Wheels Premium Team Transport",
    "ts": 1798737387,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-premium-team-transport-1741966003/"
+  },
+  "willhaben.at:1747713747": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels | TT | Toyota AE86 Sprinter Trueno | Fleet Street #84",
+   "ts": 1798832405,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-tt-toyota-ae86-sprinter-trueno-fleet-street-84-1747713747/"
   },
   "willhaben.at:1749075888": {
    "status": "reject:no AE86 keyword",
