@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 481,
+   "empty": 482,
    "fails": 0
   },
   "bazos.cz": {
@@ -9029,6 +9029,18 @@
    "ts": 1798823465,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2483202433-toyota-corolla-touring-sports-1-8-hybrid-dynamic"
   },
+  "marktplaats:m2483228766": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "TOYOTA TRUENO",
+   "ts": 1798829088,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2483228766-toyota-trueno"
+  },
+  "marktplaats:m2483233760": {
+   "status": "reject:model car / merchandise",
+   "title": "bieretiket Belgie 1-1 (5R) dolle brouwers",
+   "ts": 1798829088,
+   "url": "https://www.marktplaats.nl/v/verzamelen/biermerken/m2483233760-bieretiket-belgie-1-1-5r-dolle-brouwers"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -11399,6 +11411,12 @@
    "ts": 1798202395,
    "url": "https://www.olx.pl/d/oferta/turbosprezarka-turbo-skoda-octavia-ll-2008r-2-0-tdi-140km-bkd-CID5-ID1csikf.html"
   },
+  "olx.pl:1100236739": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Czujniki ciśnienia TPMS Toyota Lexus PMV-C210 433 MHz",
+   "ts": 1798829112,
+   "url": "https://www.olx.pl/d/oferta/czujniki-cisnienia-tpms-toyota-lexus-pmv-c210-433-mhz-CID5-ID1cstPR.html"
+  },
   "olx.pl:1100282239": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Keyboard Yamaha Portatone PSR-195 + statyw, pulpit, instrukcje, dokumenty",
@@ -12304,6 +12322,12 @@
    "title": "Toyota Corolla 2022 Hybryda-LPG",
    "ts": 1797259843,
    "url": "https://www.olx.pl/d/oferta/toyota-corolla-2022-hybryda-lpg-CID5-ID1dy8NJ.html"
+  },
+  "olx.pl:1116415896": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot wheels ford gt black",
+   "ts": 1798829112,
+   "url": "https://www.olx.pl/d/oferta/hot-wheels-ford-gt-black-CID88-ID1dymM0.html"
   },
   "olx.pl:1116530318": {
    "status": "reject:no AE86 keyword",
