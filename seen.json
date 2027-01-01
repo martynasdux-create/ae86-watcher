@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 477,
+   "empty": 478,
    "fails": 0
   },
   "bazos.cz": {
@@ -8987,6 +8987,12 @@
    "ts": 1798810180,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2483106356-toyota-corolla-hybrid-200-executive-dodehoek-detectie-st"
   },
+  "marktplaats:m2483150803": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 140 Dynamic | BTW Voert",
+   "ts": 1798816639,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2483150803-toyota-corolla-touring-sports-hybrid-140-dynamic-btw-voert"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -17459,6 +17465,12 @@
    "ts": 1797606781,
    "url": "https://www.olx.pt/d/anuncio/sensor-ngulo-direo-audi-a4-8e2-b6-IDJFvXS.html"
   },
+  "olx.pt:674840945": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Transmissão frente direita TOYOTA Corolla Hatchback (_E12_)",
+   "ts": 1798816678,
+   "url": "https://www.olx.pt/d/anuncio/transmisso-frente-direita-toyota-corolla-hatchback-e12-IDJFyXn.html"
+  },
   "olx.pt:674842976": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Caixa de Velocidades Manual 5 Velocidades 20CQ86 Citroën C3 1.1i 60 cv",
@@ -22691,6 +22703,12 @@
    "ts": 1798434002,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-langarm-shirt-1600984270/"
   },
+  "willhaben.at:1604670043": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Leichte, süße gelbe Jacke von C&A Gr.86, wie neu",
+   "ts": 1798816703,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/leichte-suesse-gelbe-jacke-von-c-a-gr-86-wie-neu-1604670043/"
+  },
   "willhaben.at:1606384390": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "ÜBERGANGSJACKE mit Kapuze",
@@ -23272,6 +23290,12 @@
    "title": "Hotwheels Toyota AE 86 Trueno",
    "ts": 1797230686,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hotwheels-toyota-ae-86-trueno-1851031107/"
+  },
+  "willhaben.at:1851283130": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Winterjacke Buben 92",
+   "ts": 1798816703,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-buben-92-1851283130/"
   },
   "willhaben.at:1856572586": {
    "status": "reject:generic Corolla without a 1983-1987 year",
