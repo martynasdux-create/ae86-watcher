@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 469,
+   "empty": 470,
    "fails": 0
   },
   "bazos.cz": {
@@ -8944,6 +8944,12 @@
    "title": "Toyota Corolla Wagon (E21) achterlicht Links buiten Originee",
    "ts": 1798761557,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2482974031-toyota-corolla-wagon-e21-achterlicht-links-buiten-originee"
+  },
+  "marktplaats:m2483005097": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla Wagon 1.6 VVT-i Linea Sol 2002 | 61-JJ-TH",
+   "ts": 1798786652,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2483005097-toyota-corolla-wagon-1-6-vvt-i-linea-sol-2002-61-jj-th"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19090,6 +19096,12 @@
    "title": "Balamale Laptop HP i7 15 ENVY - 15-ae166nz Bang & Olufsen",
    "ts": 1797186141,
    "url": "https://www.olx.ro/d/oferta/balamale-laptop-hp-i7-15-envy-15-ae166nz-bang-olufsen-IDjsRbD.html"
+  },
+  "olx.ro:288444163": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Update harti navigatie 2026 Toyota Corolla RAV4 Prius C-HR Auris Yaris",
+   "ts": 1798786682,
+   "url": "https://www.olx.ro/d/oferta/update-harti-navigatie-2026-toyota-corolla-rav4-prius-c-hr-auris-yaris-IDjvhwd.html"
   },
   "olx.ro:288854835": {
    "status": "reject:price under 500 EUR (parts)",
