@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 485,
+   "empty": 486,
    "fails": 0
   },
   "bazos.cz": {
@@ -2656,6 +2656,12 @@
    "title": "5x114,3 18\" ET38 TESLA 3 vinterhjul/vinterdæk/fælge/hjul/Kia/Hyundai/ 235-45R18",
    "ts": 1797943564,
    "url": "https://www.dba.dk/recommerce/forsale/item/27825980"
+  },
+  "dba.dk:28060645": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Initial D - The ultimate drift",
+   "ts": 1798840975,
+   "url": "https://www.dba.dk/recommerce/forsale/item/28060645"
   },
   "dba.dk:3124571": {
    "status": "reject:price under 500 EUR (parts)",
@@ -13492,6 +13498,12 @@
    "title": "TOYOTA Prius, Corolla Verso, Yaris, 200GT wydanie rok 2004",
    "ts": 1797251634,
    "url": "https://www.olx.pl/d/oferta/toyota-prius-corolla-verso-yaris-200gt-wydanie-rok-2004-CID751-IDSL9Rq.html"
+  },
+  "olx.pl:815503887": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Stara zabytkowa kolekcjonerska lampa elektronowa ey86 ey 86",
+   "ts": 1798840935,
+   "url": "https://www.olx.pl/d/oferta/stara-zabytkowa-kolekcjonerska-lampa-elektronowa-ey86-ey-86-CID4042-IDTbLOw.html"
   },
   "olx.pl:821816431": {
    "status": "reject:generic Corolla without a 1983-1987 year",
