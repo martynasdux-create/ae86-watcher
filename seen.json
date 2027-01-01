@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 478,
+   "empty": 479,
    "fails": 0
   },
   "bazos.cz": {
@@ -5987,6 +5987,12 @@
    "ts": 1796901055,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelbouw-radiografisch-auto-s/m2460362700-kyosho-autoscale-mini-z-toyota-corolla-levin-ae86"
   },
+  "marktplaats:m2460435635": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Ruitenwisser Mech + Motor Toyota Corolla (E12) 2003 8511A040",
+   "ts": 1798820066,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2460435635-ruitenwisser-mech-motor-toyota-corolla-e12-2003-8511a040"
+  },
   "marktplaats:m2460510044": {
    "status": "reject:model car / merchandise",
    "title": "Hot Wheels Premium  Team Transport Toyota Corolla Levin",
@@ -8992,6 +8998,12 @@
    "title": "Toyota Corolla Touring Sports Hybrid 140 Dynamic | BTW Voert",
    "ts": 1798816639,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2483150803-toyota-corolla-touring-sports-hybrid-140-dynamic-btw-voert"
+  },
+  "marktplaats:m2483177589": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 140 Dynamic | BTW voert",
+   "ts": 1798820066,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2483177589-toyota-corolla-touring-sports-hybrid-140-dynamic-btw-voert"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17015,6 +17027,12 @@
    "ts": 1797954089,
    "url": "https://www.olx.pt/d/anuncio/tringulo-automvel-IDJC4Uf.html"
   },
+  "olx.pt:674029158": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla  1.4 d-4d 90cv",
+   "ts": 1798820110,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-4-d-4d-90cv-IDJC9M2.html"
+  },
   "olx.pt:674043918": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Túnica linda rústica",
@@ -17237,11 +17255,23 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/centralina-de-ignio-imobilizador-toyota-corolla-hatchback-e12-IDJEnFo.html"
   },
+  "olx.pt:674561119": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Retrovisor / espelho direito AUDI 80 (89, 89Q, 8A, B3)",
+   "ts": 1798820110,
+   "url": "https://www.olx.pt/d/anuncio/retrovisor-espelho-direito-audi-80-89-89q-8a-b3-IDJEoa3.html"
+  },
   "olx.pt:674564207": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Rádio / auto-rádio AUDI A3 (8P1)",
    "ts": 1797613562,
    "url": "https://www.olx.pt/d/anuncio/rdio-auto-rdio-audi-a3-8p1-IDJEoXR.html"
+  },
+  "olx.pt:674564683": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Centralina de direção TOYOTA Corolla Hatchback (_E12_)",
+   "ts": 1798820110,
+   "url": "https://www.olx.pt/d/anuncio/centralina-de-direo-toyota-corolla-hatchback-e12-IDJEp5x.html"
   },
   "olx.pt:674565141": {
    "status": "reject:price under 500 EUR (parts)",
@@ -17650,6 +17680,12 @@
    "title": "Ótica / Farol Esquerdo 81150-02T31-00 - TOYOTA COROLLA Hatchback E21/EA1/EH1",
    "ts": 1797503844,
    "url": "https://www.olx.pt/d/anuncio/tica-farol-esquerdo-81150-02t31-00-toyota-corolla-hatchback-e21-ea1-eh1-IDJGey9.html"
+  },
+  "olx.pt:675006972": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Equipamento de treino",
+   "ts": 1798820110,
+   "url": "https://www.olx.pt/d/anuncio/equipamento-de-treino-IDJGg9e.html"
   },
   "olx.pt:675010593": {
    "status": "reject:price over 12000 EUR",
@@ -18988,6 +19024,12 @@
    "title": "Peugeot 3008 1.6 Hybrid Allure Pack e-EAT8",
    "ts": 1798747662,
    "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-6-hybrid-allure-pack-e-eat8-IDJMkrz.html"
+  },
+  "olx.pt:676461814": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kaido House Toyota Sprinter Trueno Kaido Street V2",
+   "ts": 1798820110,
+   "url": "https://www.olx.pt/d/anuncio/kaido-house-toyota-sprinter-trueno-kaido-street-v2-IDJMmCq.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
@@ -21616,6 +21658,12 @@
    "title": "Kinder Badehose gelb Gummizug mit 2 Druckknöpfe an der Seite Meeresaufdruck Gr. Medium",
    "ts": 1797350562,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-badehose-gelb-gummizug-mit-2-druckknoepfe-an-der-seite-meeresaufdruck-gr-medium-1104377989/"
+  },
+  "willhaben.at:1109679478": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Mädchenbekleidungsset Gr. 80",
+   "ts": 1798820142,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/maedchenbekleidungsset-gr-80-1109679478/"
   },
   "willhaben.at:1114349949": {
    "status": "reject:price under 500 EUR (parts)",
@@ -24508,6 +24556,12 @@
    "title": "Pullover Set",
    "ts": 1798232766,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pullover-set-947321246/"
+  },
+  "willhaben.at:952206909": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "2 Stück H7 LED CSP Lampen, 6000 Kelvin, Xenon, Neu!",
+   "ts": 1798820142,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stueck-h7-led-csp-lampen-6000-kelvin-xenon-neu-952206909/"
   },
   "willhaben.at:954060741": {
    "status": "reject:price under 500 EUR (parts)",
