@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 476,
+   "empty": 477,
    "fails": 0
   },
   "bazos.cz": {
@@ -1690,6 +1690,12 @@
    "title": "VW Golf 6 Electronic Control Unit ( ECU ) (04E907309AE)",
    "ts": 1798740387,
    "url": "https://www.2dehands.be/v/auto-onderdelen/elektronica-en-kabels/m2482927575-vw-golf-6-electronic-control-unit-ecu-04e907309ae"
+  },
+  "2dehands:m2483133758": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "DRAAGARM RECHTS VOOR LANCIA YPSILON NIEUW",
+   "ts": 1798813445,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/ophanging-en-onderstel/m2483133758-draagarm-rechts-voor-lancia-ypsilon-nieuw"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -5194,6 +5200,12 @@
    "title": "BBS Magnesium 13“ x 8j 4x114 aE86 rx7 Motorsport Racing",
    "ts": 1798723781,
    "url": "https://www.kleinanzeigen.de/s-anzeige/bbs-magnesium-13-x-8j-4x114-ae86-rx7-motorsport-racing/3612123388-223-5641"
+  },
+  "kleinanzeigen:3612702299": {
+   "status": "reject:model car / merchandise",
+   "title": "Hot Wheels JDM Toyota Supra GT86 AE86 Tausch",
+   "ts": 1798813414,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-jdm-toyota-supra-gt86-ae86-tausch/3612702299-23-318"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -10624,6 +10636,12 @@
    "title": "Toyota AE86 Sprinter Hot Wheels",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/toyota-ae86-sprinter-hot-wheels-CID88-ID1a5RT3.html"
+  },
+  "olx.pl:1065336608": {
+   "status": "reject:no AE86 keyword",
+   "title": "Tenio 123/25 -SZUKA DOMU!",
+   "ts": 1798813452,
+   "url": "https://www.olx.pl/d/oferta/tenio-123-25-szuka-domu-CID103-ID1a62Iv.html"
   },
   "olx.pl:1065921420": {
    "status": "reject:price over 12000 EUR",
@@ -23554,6 +23572,12 @@
    "title": "2er Set C&A Pyjamas mit Füsschen 92 (eher klein geschnitten)",
    "ts": 1797331157,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2er-set-c-a-pyjamas-mit-fuesschen-92-eher-klein-geschnitten-1995256182/"
+  },
+  "willhaben.at:1998620233": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Modellautos JDM Cars - 1:64",
+   "ts": 1798813508,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hot-wheels-modellautos-jdm-cars-1-64-1998620233/"
   },
   "willhaben.at:1999618618": {
    "status": "reject:price under 500 EUR (parts)",
