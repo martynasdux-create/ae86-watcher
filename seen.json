@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 479,
+   "empty": 480,
    "fails": 0
   },
   "bazos.cz": {
@@ -1696,6 +1696,12 @@
    "title": "DRAAGARM RECHTS VOOR LANCIA YPSILON NIEUW",
    "ts": 1798813445,
    "url": "https://www.2dehands.be/v/auto-onderdelen/ophanging-en-onderstel/m2483133758-draagarm-rechts-voor-lancia-ypsilon-nieuw"
+  },
+  "2dehands:m2483207789": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Drijfstang van een Ford Fiesta",
+   "ts": 1798823480,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/motor-en-toebehoren/m2483207789-drijfstang-van-een-ford-fiesta"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -9005,6 +9011,12 @@
    "ts": 1798820066,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2483177589-toyota-corolla-touring-sports-hybrid-140-dynamic-btw-voert"
   },
+  "marktplaats:m2483202433": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports 1.8 Hybrid Dynamic",
+   "ts": 1798823465,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2483202433-toyota-corolla-touring-sports-1-8-hybrid-dynamic"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -13756,6 +13768,12 @@
    "title": "Rękawiczki ocieplane",
    "ts": 1797095161,
    "url": "https://www.olx.pl/d/oferta/rekawiczki-ocieplane-CID87-ID139TBH.html"
+  },
+  "olx.pl:964268251": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "GENUINO Arduino 101 płytka z modułem Intel Curie",
+   "ts": 1798823487,
+   "url": "https://www.olx.pl/d/oferta/genuino-arduino-101-plytka-z-modulem-intel-curie-CID99-ID13fYdJ.html"
   },
   "olx.pl:966968546": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19007,6 +19025,12 @@
    "ts": 1798645384,
    "url": "https://www.olx.pt/d/anuncio/carregador-eltrico-IDJMgoa.html"
   },
+  "olx.pt:676438423": {
+   "status": "reject:no AE86 keyword",
+   "title": "Peugeot 3008 1.6 e-HDi Allure 2-Tronic J18",
+   "ts": 1798823509,
+   "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-6-e-hdi-allure-2-tronic-j18-IDJMgx9.html"
+  },
   "olx.pt:676440027": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Catering Vargas",
@@ -23764,6 +23788,12 @@
    "title": "Tür Corolla 80 GT",
    "ts": 1798191783,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/tuer-corolla-80-gt-2034146314/"
+  },
+  "willhaben.at:2034287533": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "VINTAGE HERMES SEIDE SILK CARRE SEIDENTUCH TUCH MADE IN FRANCE PARIS KES VOITURED A TRANSFORMATIONN 86 X",
+   "ts": 1798823541,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/vintage-hermes-seide-silk-carre-seidentuch-tuch-made-in-france-paris-kes-voitured-a-transformationn-86-x-2034287533/"
   },
   "willhaben.at:2034999492": {
    "status": "reject:price under 500 EUR (parts)",
