@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 480,
+   "empty": 481,
    "fails": 0
   },
   "bazos.cz": {
@@ -5999,6 +5999,12 @@
    "ts": 1798820066,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/ruiten-en-toebehoren/m2460435635-ruitenwisser-mech-motor-toyota-corolla-e12-2003-8511a040"
   },
+  "marktplaats:m2460436124": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Koplamp Rechts Toyota Corolla (E12) 2004 89007166",
+   "ts": 1798826392,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2460436124-koplamp-rechts-toyota-corolla-e12-2004-89007166"
+  },
   "marktplaats:m2460510044": {
    "status": "reject:model car / merchandise",
    "title": "Hot Wheels Premium  Team Transport Toyota Corolla Levin",
@@ -9010,6 +9016,12 @@
    "title": "Toyota Corolla Touring Sports Hybrid 140 Dynamic | BTW voert",
    "ts": 1798820066,
    "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2483177589-toyota-corolla-touring-sports-hybrid-140-dynamic-btw-voert"
+  },
+  "marktplaats:m2483192324": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Toyota Corolla Touring Sports Hybrid 140 GR Sport / Stoel ve",
+   "ts": 1798826392,
+   "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2483192324-toyota-corolla-touring-sports-hybrid-140-gr-sport-stoel-ve"
   },
   "marktplaats:m2483202433": {
    "status": "reject:price over 12000 EUR",
@@ -14932,6 +14944,12 @@
    "title": "Fifa 08 wii embalado",
    "ts": 1797095222,
    "url": "https://www.olx.pt/d/anuncio/fifa-08-wii-embalado-IDIHKkV.html"
+  },
+  "olx.pt:660660850": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "OT444 - Toyota Sprinter Trueno AE86 White 1985",
+   "ts": 1798826434,
+   "url": "https://www.olx.pt/d/anuncio/ot444-toyota-sprinter-trueno-ae86-white-1985-IDII44a.html"
   },
   "olx.pt:660681728": {
    "status": "reject:price under 500 EUR (parts)",
