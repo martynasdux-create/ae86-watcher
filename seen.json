@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 506,
+   "empty": 507,
    "fails": 0
   },
   "bazos.cz": {
@@ -22457,6 +22457,12 @@
    "ts": 1797834549,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/leinen-hemd-1283600585/"
   },
+  "willhaben.at:1289185142": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "1 Set H7 Osram LED Lampen, Helles Licht, 6000 Kelvin, Neu!",
+   "ts": 1798907719,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/1-set-h7-osram-led-lampen-helles-licht-6000-kelvin-neu-1289185142/"
+  },
   "willhaben.at:1290982267": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "C&A blaue Steppjacke / Übergangsjacke mit grauer Kapuze - Gr. 86",
@@ -24058,6 +24064,12 @@
    "title": "2 Stk. Body ärmellos / Body",
    "ts": 1798454864,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stk-body-aermellos-body-1979409743/"
+  },
+  "willhaben.at:1986611990": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hotwheels AE86 Sprinter Trueno Treasure Hunt!",
+   "ts": 1798907719,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hotwheels-ae86-sprinter-trueno-treasure-hunt-1986611990/"
   },
   "willhaben.at:1989831870": {
    "status": "reject:price under 500 EUR (parts)",
