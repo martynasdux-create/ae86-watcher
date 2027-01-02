@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 494,
+   "empty": 495,
    "fails": 0
   },
   "bazos.cz": {
@@ -23387,6 +23387,12 @@
    "ts": 1798185670,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/philips-2026-teil-6-schaltplaene-service-unterlagen-von-fw335c-zd538a-technik-audio-fundgrube-1781341984/"
   },
+  "willhaben.at:1785078955": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Babystrumpfhosen setpreis",
+   "ts": 1798872141,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/babystrumpfhosen-setpreis-1785078955/"
+  },
   "willhaben.at:1787993340": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Strickweste Mädchen C&A Gr. 86",
@@ -23909,6 +23915,12 @@
    "ts": 1797157648,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/tolle-winterjacke-von-c-a-gr-86-2005213393/"
   },
+  "willhaben.at:2009103398": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Babyoverall",
+   "ts": 1798872141,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/babyoverall-2009103398/"
+  },
   "willhaben.at:2009327958": {
    "status": "reject:no AE86 keyword",
    "title": "Autorevue 1989 - 1992",
@@ -24262,6 +24274,12 @@
    "title": "Langarm Hemd C&A Gr 86",
    "ts": 1797244680,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/langarm-hemd-c-a-gr-86-2128640628/"
+  },
+  "willhaben.at:2131511379": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Stretch-Jeans C&A",
+   "ts": 1798872141,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/stretch-jeans-c-a-2131511379/"
   },
   "willhaben.at:2133668343": {
    "status": "reject:price under 500 EUR (parts)",
