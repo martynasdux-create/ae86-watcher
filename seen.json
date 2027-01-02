@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 499,
+   "empty": 500,
    "fails": 0
   },
   "bazos.cz": {
@@ -197,8 +197,8 @@
   },
   "jofogas.hu": {
    "alerted": true,
-   "fails": 13,
-   "retry_at": 1798885116.9859962
+   "fails": 14,
+   "retry_at": 1798974085.1130192
   },
   "kleinanzeigen": {
    "alerted": false,
@@ -2182,6 +2182,12 @@
    "title": "Zostava TECHNICS tuner, equalizer, zosilnovac, CD, deck= B01",
    "ts": 1798848033,
    "url": "https://elektro.bazos.sk/inzerat/199005666/zostava-technics-tuner-equalizer-zosilnovac-cd-deck-b01.php"
+  },
+  "bazos.sk:199017557": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels a Matchbox - JDM , F1 , Ferrari , USA , EU",
+   "ts": 1798887693,
+   "url": "https://ostatne.bazos.sk/inzerat/199017557/hot-wheels-a-matchbox-jdm-f1-ferrari-usa-eu.php"
   },
   "blocket.se:20758036": {
    "status": "reject:price under 500 EUR (parts)",
@@ -22589,6 +22595,12 @@
    "ts": 1797095500,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/hobby-das-magazin-der-technik-verschiedene-zeitschriften-bis-1976-1391152424/"
   },
+  "willhaben.at:1397555075": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Body 86-92",
+   "ts": 1798887697,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/body-86-92-1397555075/"
+  },
   "willhaben.at:1399206996": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Reichsthaler",
@@ -23621,6 +23633,12 @@
    "ts": 1797799971,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/petit-bateau-jacke-1843478650/"
   },
+  "willhaben.at:1844494067": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Der Heilmagnetismus",
+   "ts": 1798887697,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/der-heilmagnetismus-1844494067/"
+  },
   "willhaben.at:1844906122": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "BABY HOSE",
@@ -24281,6 +24299,12 @@
    "ts": 1797177553,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/winterjacke-c-a-gr-86-2092189489/"
   },
+  "willhaben.at:2093448071": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Weste / Cardigan C&A 86 wie neu",
+   "ts": 1798887697,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weste-cardigan-c-a-86-wie-neu-2093448071/"
+  },
   "willhaben.at:2095323968": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Schneehose Gr. 86",
@@ -24737,6 +24761,12 @@
    "ts": 1798025846,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/chase-hot-wheels-premium-2023-toyota-gr-corolla-slide-street-2-841422829/"
   },
+  "willhaben.at:843526691": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jogginganzug Größe 86",
+   "ts": 1798887697,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jogginganzug-groesse-86-843526691/"
+  },
   "willhaben.at:843656513": {
    "status": "reject:no AE86 keyword",
    "title": "Hobby - Das Magazin der Technik - verschiedene Zeitschriften ab 1977",
@@ -24796,6 +24826,12 @@
    "title": "Stoffhose - warm gefüttert",
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/stoffhose-warm-gefuettert-865468879/"
+  },
+  "willhaben.at:869682095": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Set Capri Leggings 2x 86 / 1x 92 (pink)",
+   "ts": 1798887697,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/set-capri-leggings-2x-86-1x-92-pink-869682095/"
   },
   "willhaben.at:870143147": {
    "status": "reject:price under 500 EUR (parts)",
