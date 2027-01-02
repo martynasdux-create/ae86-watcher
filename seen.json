@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 510,
+   "empty": 511,
    "fails": 0
   },
   "bazos.cz": {
@@ -9227,6 +9227,12 @@
    "ts": 1798910746,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2483628430-hot-wheels-premium-japan-historics-5-toyota-ae86"
   },
+  "marktplaats:m2483661961": {
+   "status": "reject:model car / merchandise",
+   "title": "Maat 86 €2,00 per stuk",
+   "ts": 1798918255,
+   "url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/babykleding-maat-86/m2483661961-maat-86-2-00-per-stuk"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -15323,6 +15329,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/centralina-s-para-todas-as-marcas-IDIMrO1.html"
   },
+  "olx.pt:661717700": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Cadeado para moto e bicicleta",
+   "ts": 1798918297,
+   "url": "https://www.olx.pt/d/anuncio/cadeado-para-moto-e-bicicleta-IDIMw08.html"
+  },
   "olx.pt:661730845": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Modulo/s bomba/s ABS para todas as marcas e modelos.",
@@ -16847,6 +16859,12 @@
    "ts": 1797116619,
    "url": "https://www.olx.pt/d/anuncio/acessorio-phones-triton-IDJuPvM.html"
   },
+  "olx.pt:672301235": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Terreno para alugar",
+   "ts": 1798918297,
+   "url": "https://www.olx.pt/d/anuncio/terreno-para-alugar-IDJuUgj.html"
+  },
   "olx.pt:672306969": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Iphone 6s 64gb usado",
@@ -17008,6 +17026,12 @@
    "title": "Sofá com entrega",
    "ts": 1797335809,
    "url": "https://www.olx.pt/d/anuncio/sof-com-entrega-IDJxqE3.html"
+  },
+  "olx.pt:672926859": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete crianca",
+   "ts": 1798918297,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-crianca-IDJxx11.html"
   },
   "olx.pt:673013362": {
    "status": "reject:price under 500 EUR (parts)",
@@ -21863,6 +21887,12 @@
    "ts": 1798634702,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/baby-kurzarm-body-c-a-gr-86-1023319066/"
   },
+  "willhaben.at:1023503249": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Poloshirt hellgrün Bär, C&A, Gr. 86",
+   "ts": 1798918326,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/poloshirt-hellgruen-baer-c-a-gr-86-1023503249/"
+  },
   "willhaben.at:1024065013": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kinder T Shirt kurzarm gelb Benetton in Glitzer Gr.86/104",
@@ -22174,6 +22204,12 @@
    "title": "Mützen",
    "ts": 1797760876,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/muetzen-1153225708/"
+  },
+  "willhaben.at:1158706890": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sweater dunkelblau mit Schlumpfmotiv, C&A, Gr. 86",
+   "ts": 1798918326,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/sweater-dunkelblau-mit-schlumpfmotiv-c-a-gr-86-1158706890/"
   },
   "willhaben.at:1167494287": {
    "status": "reject:price under 500 EUR (parts)",
@@ -23398,6 +23434,12 @@
    "title": "NEUWERTIG - Größe: 92/98, SEHR LiEBER Jogginganzug / Hausanzug von \"C&A\"",
    "ts": 1797489984,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/neuwertig-groesse-92-98-sehr-lieber-jogginganzug-hausanzug-von-c-a-1698556192/"
+  },
+  "willhaben.at:1702250644": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kurzarmhemd 'Winnie Pooh', C&A, Gr. 86",
+   "ts": 1798918326,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kurzarmhemd-winnie-pooh-c-a-gr-86-1702250644/"
   },
   "willhaben.at:1702575215": {
    "status": "reject:price under 500 EUR (parts)",
@@ -24965,6 +25007,12 @@
    "ts": 1797251673,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/stoffhose-warm-gefuettert-865468879/"
   },
+  "willhaben.at:868582712": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Gilet",
+   "ts": 1798918326,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/gilet-868582712/"
+  },
   "willhaben.at:869682095": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Set Capri Leggings 2x 86 / 1x 92 (pink)",
@@ -25132,6 +25180,12 @@
    "title": "2 Stück H7 LED CSP Lampen, 6000 Kelvin, Xenon, Neu!",
    "ts": 1798820142,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/2-stueck-h7-led-csp-lampen-6000-kelvin-xenon-neu-952206909/"
+  },
+  "willhaben.at:952734910": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Übergangsjacke",
+   "ts": 1798918326,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/uebergangsjacke-952734910/"
   },
   "willhaben.at:954060741": {
    "status": "reject:price under 500 EUR (parts)",
