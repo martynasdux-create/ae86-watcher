@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 508,
+   "empty": 509,
    "fails": 0
   },
   "bazos.cz": {
@@ -2026,6 +2026,18 @@
    "title": "Hot Wheels JDM Legendy – Velký set (5 aut)",
    "ts": 1798583378,
    "url": "https://ostatni.bazos.cz/inzerat/228302487/hot-wheels-jdm-legendy-velky-set-5-aut.php"
+  },
+  "bazos.cz:228436177": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kyosho Fazer D2 | FZD2 | AE86",
+   "ts": 1798912715,
+   "url": "https://ostatni.bazos.cz/inzerat/228436177/kyosho-fazer-d2-fzd2-ae86.php"
+  },
+  "bazos.cz:228436195": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Kyosho Fazer D2 | FZD2 | AE86",
+   "ts": 1798912715,
+   "url": "https://ostatni.bazos.cz/inzerat/228436195/kyosho-fazer-d2-fzd2-ae86.php"
   },
   "bazos.sk:196544441": {
    "status": "reject:no AE86 keyword",
@@ -5296,6 +5308,12 @@
    "title": "5x Kaido House Toyota AE86 Modellautos NEU",
    "ts": 1798847946,
    "url": "https://www.kleinanzeigen.de/s-anzeige/5x-kaido-house-toyota-ae86-modellautos-neu/3613171236-234-3365"
+  },
+  "kleinanzeigen:3613985782": {
+   "status": "reject:model car / merchandise",
+   "title": "Tamiya Corolla Axio GT Karosse",
+   "ts": 1798912638,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/tamiya-corolla-axio-gt-karosse/3613985782-249-2013"
   },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
@@ -13270,6 +13288,12 @@
    "title": "Sprzedam Hot Wheels Toyota AE86 Sprinter  Trueno",
    "ts": 1798897195,
    "url": "https://www.olx.pl/d/oferta/sprzedam-hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID1dWvAR.html"
+  },
+  "olx.pl:1121985510": {
+   "status": "reject:no AE86 keyword",
+   "title": "Ford Mustang GT Premium / Manual",
+   "ts": 1798912674,
+   "url": "https://www.olx.pl/d/oferta/ford-mustang-gt-premium-manual-CID5-ID1dWJGu.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
