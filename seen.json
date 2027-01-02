@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 487,
+   "empty": 488,
    "fails": 0
   },
   "bazos.cz": {
@@ -2158,6 +2158,12 @@
    "title": "Toyota Corolla E8",
    "ts": 1798832400,
    "url": "https://auto.bazos.sk/inzerat/199002543/toyota-corolla-e8.php"
+  },
+  "bazos.sk:199005666": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zostava TECHNICS tuner, equalizer, zosilnovac, CD, deck= B01",
+   "ts": 1798848033,
+   "url": "https://elektro.bazos.sk/inzerat/199005666/zostava-technics-tuner-equalizer-zosilnovac-cd-deck-b01.php"
   },
   "blocket.se:20758036": {
    "status": "reject:price under 500 EUR (parts)",
@@ -5237,6 +5243,12 @@
    "ts": 1798844448,
    "url": "https://www.kleinanzeigen.de/s-anzeige/hot-wheels-toyota-ae86-sprinter-trueno-pkw-1-64/3613145693-23-7106"
   },
+  "kleinanzeigen:3613171236": {
+   "status": "reject:model car / merchandise",
+   "title": "5x Kaido House Toyota AE86 Modellautos NEU",
+   "ts": 1798847946,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/5x-kaido-house-toyota-ae86-modellautos-neu/3613171236-234-3365"
+  },
   "kleinanzeigen:928358268": {
    "status": "reject:no AE86 keyword",
    "title": "Toyota Celica TA22 TA23 TA40 GT 2TG Zündung TE71 2T 2T-B Corolla",
@@ -5512,6 +5524,12 @@
    "title": "Abs pomp Toyota Corolla",
    "ts": 1797846622,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/remmen-en-aandrijving/m2333679293-abs-pomp-toyota-corolla"
+  },
+  "marktplaats:m2338132663": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Computer Toyota Corolla",
+   "ts": 1798847961,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/elektronica-en-kabels/m2338132663-computer-toyota-corolla"
   },
   "marktplaats:m2396096536": {
    "status": "reject:no AE86 keyword",
@@ -9070,6 +9088,12 @@
    "title": "Orciari 00522 ABS Sideskirts Toyota Corolla (2002)\n\n - € 50,",
    "ts": 1798837901,
    "url": "https://www.marktplaats.nl/v/auto-diversen/tuning-en-styling/m2483245435-orciari-00522-abs-sideskirts-toyota-corolla-2002-50"
+  },
+  "marktplaats:m2483295891": {
+   "status": "reject:model car / merchandise",
+   "title": "Hotwheels premium Toyota AE86 Sprinter Trueno/ Fleet street",
+   "ts": 1798847961,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2483295891-hotwheels-premium-toyota-ae86-sprinter-trueno-fleet-street"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
@@ -18130,6 +18154,12 @@
    "title": "Pneus Michelin Primacy 4 - 205/55/16 - Como NOVOS",
    "ts": 1797737578,
    "url": "https://www.olx.pt/d/anuncio/pneus-michelin-primacy-4-205-55-16-como-novos-IDJJ5YO.html"
+  },
+  "olx.pt:675733346": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Trotinete Bird para criancas",
+   "ts": 1798848006,
+   "url": "https://www.olx.pt/d/anuncio/trotinete-bird-para-criancas-IDJJj6V.html"
   },
   "olx.pt:675749842": {
    "status": "reject:price under 500 EUR (parts)",
