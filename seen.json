@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 500,
+   "empty": 501,
    "fails": 0
   },
   "bazos.cz": {
@@ -13222,6 +13222,12 @@
    "title": "SPRĘŻARKA KLIMATYZACJI KIA RIO III 1A3AE-02300 1.2 86KM 11-17",
    "ts": 1798744602,
    "url": "https://www.olx.pl/d/oferta/sprezarka-klimatyzacji-kia-rio-iii-1a3ae-02300-1-2-86km-11-17-CID5-ID1dUzZ8.html"
+  },
+  "olx.pl:1121903520": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "HotWheels Toyota AE86 Sprinter Trueno",
+   "ts": 1798889557,
+   "url": "https://www.olx.pl/d/oferta/hotwheels-toyota-ae86-sprinter-trueno-CID88-ID1dWom4.html"
   },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
