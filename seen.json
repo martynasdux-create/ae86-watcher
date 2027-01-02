@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 507,
+   "empty": 508,
    "fails": 0
   },
   "bazos.cz": {
@@ -9202,6 +9202,12 @@
    "title": "HotWheels Toyota AE86 Sprinter Trueno Nieuw in Verpakking",
    "ts": 1798902293,
    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2483560435-hotwheels-toyota-ae86-sprinter-trueno-nieuw-in-verpakking"
+  },
+  "marktplaats:m2483628430": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Hot Wheels Premium Japan Historics 5 - Toyota AE86",
+   "ts": 1798910746,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2483628430-hot-wheels-premium-japan-historics-5-toyota-ae86"
   },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
