@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 509,
+   "empty": 510,
    "fails": 0
   },
   "bazos.cz": {
@@ -18052,6 +18052,12 @@
    "title": "Toyota Corolla Touring Sports 1.8 Hybrid Comfort Plus",
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-touring-sports-1-8-hybrid-comfort-plus-IDJGmYu.html"
+  },
+  "olx.pt:675037977": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Tablier ET76-R018W19-AE - FORD TRANSIT CONNECT P65/P70/P80",
+   "ts": 1798915055,
+   "url": "https://www.olx.pt/d/anuncio/tablier-et76-r018w19-ae-ford-transit-connect-p65-p70-p80-IDJGodj.html"
   },
   "olx.pt:675038332": {
    "status": "reject:price under 500 EUR (parts)",
