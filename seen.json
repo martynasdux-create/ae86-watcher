@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 505,
+   "empty": 506,
    "fails": 0
   },
   "bazos.cz": {
@@ -1720,6 +1720,12 @@
    "title": "INITIAL D 1/64 diorama",
    "ts": 1798882239,
    "url": "https://www.2dehands.be/v/verzamelen/beelden-en-beeldjes/m2483352308-initial-d-1-64-diorama"
+  },
+  "2dehands:m2483592894": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota AE86 sprinter  Trueno,  hotwheels",
+   "ts": 1798905545,
+   "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-overige-schalen/m2483592894-toyota-ae86-sprinter-trueno-hotwheels"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -5650,6 +5656,12 @@
    "title": "Achterlicht Links Toyota Corolla (E12) 2003 IB02F00",
    "ts": 1798882225,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2405364842-achterlicht-links-toyota-corolla-e12-2003-ib02f00"
+  },
+  "marktplaats:m2405367470": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Achterlicht Rechts Toyota Corolla (E12) 2006 e131090",
+   "ts": 1798905531,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2405367470-achterlicht-rechts-toyota-corolla-e12-2006-e131090"
   },
   "marktplaats:m2405937530": {
    "status": "reject:no AE86 keyword",
