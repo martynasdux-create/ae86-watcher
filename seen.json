@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 489,
+   "empty": 490,
    "fails": 0
   },
   "bazos.cz": {
@@ -15058,6 +15058,12 @@
    "title": "Air Soft - Carregador de bateria lipo",
    "ts": 1798835439,
    "url": "https://www.olx.pt/d/anuncio/air-soft-carregador-de-bateria-lipo-IDIGcIH.html"
+  },
+  "olx.pt:660439896": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Revistas de Cake Design (86 unidades)",
+   "ts": 1798854640,
+   "url": "https://www.olx.pt/d/anuncio/revistas-de-cake-design-86-unidades-IDIH8Ao.html"
   },
   "olx.pt:660585010": {
    "status": "reject:price under 500 EUR (parts)",
