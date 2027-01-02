@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 511,
+   "empty": 512,
    "fails": 0
   },
   "bazos.cz": {
@@ -1978,6 +1978,12 @@
    "title": "225/40 R18 92W Falken ZIEX ZE914B – NOVÉ LETNÍ PNEU",
    "ts": 1797428979,
    "url": "https://auto.bazos.cz/inzerat/227832933/22540-r18-92w-falken-ziex-ze914b-nove-letni-pneu.php"
+  },
+  "bazos.cz:227889934": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota corolla E9 zadní světla",
+   "ts": 1798921565,
+   "url": "https://auto.bazos.cz/inzerat/227889934/toyota-corolla-e9-zadni-svetla.php"
   },
   "bazos.cz:227890178": {
    "status": "reject:parts listing",
@@ -5674,6 +5680,12 @@
    "title": "Achterlicht Links Toyota Corolla (E12) 2003 IB02F00",
    "ts": 1798882225,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2405364842-achterlicht-links-toyota-corolla-e12-2003-ib02f00"
+  },
+  "marktplaats:m2405366679": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Schokbrekerset Achter Toyota Corolla Touring Sport (E21/EH1)",
+   "ts": 1798921499,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/ophanging-en-onderstel/m2405366679-schokbrekerset-achter-toyota-corolla-touring-sport-e21-eh1"
   },
   "marktplaats:m2405367470": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14915,6 +14927,12 @@
    "ts": 1797095224,
    "url": "https://www.olx.pt/d/anuncio/pfsense-firewall-truenas-nuvem-proprietria-e-servidores-linux-IDIekce.html"
   },
+  "olx.pt:653695097": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Aparelho electroestimulação",
+   "ts": 1798921542,
+   "url": "https://www.olx.pt/d/anuncio/aparelho-electroestimulao-IDIePXj.html"
+  },
   "olx.pt:653868268": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Espelho em talha de madeira dourada",
@@ -19439,6 +19457,12 @@
    "ts": 1798902337,
    "url": "https://www.olx.pt/d/anuncio/audi-a3-1-6-tdi-attraction-s-tronic-IDJMoJn.html"
   },
+  "olx.pt:676478804": {
+   "status": "reject:price over 12000 EUR",
+   "title": "T3 de esquina com varanda de 37,80 m², a 500 m da praia da Madalena",
+   "ts": 1798921542,
+   "url": "https://www.olx.pt/d/anuncio/t3-de-esquina-com-varanda-de-37-80-m-a-500-m-da-praia-da-madalena-IDJMr2s.html"
+  },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Electromotor putere 4,2kw buldoexcavator CASE,KOMATSU,NEW HOLLAND",
@@ -23009,6 +23033,12 @@
    "ts": 1798559011,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/t-shirt-von-c-a-in-gr-92-1504531329/"
   },
+  "willhaben.at:1507136027": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "C&A Schlafanzüge Gr. 92",
+   "ts": 1798921573,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-schlafanzuege-gr-92-1507136027/"
+  },
   "willhaben.at:1507463092": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "11 Stk. Langarmshirts",
@@ -24880,6 +24910,12 @@
    "title": "Kinder Bluse langarm rot Gummizug am Ausschnitt, Ärmel und Abschluss Gr.86",
    "ts": 1797610000,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/kinder-bluse-langarm-rot-gummizug-am-ausschnitt-aermel-und-abschluss-gr-86-816897629/"
+  },
+  "willhaben.at:816920893": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Stoßstangen Corolla E9 NEU Originalteile",
+   "ts": 1798921573,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/toyota-stossstangen-corolla-e9-neu-originalteile-816920893/"
   },
   "willhaben.at:823630652": {
    "status": "reject:price under 500 EUR (parts)",
