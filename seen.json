@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 504,
+   "empty": 505,
    "fails": 0
   },
   "bazos.cz": {
@@ -9185,6 +9185,12 @@
    "ts": 1798868148,
    "url": "https://www.marktplaats.nl/v/boeken/auto-s-folders-en-tijdschriften/m2483319024-autovisie-8-2020-morgan-6-mini-cooper-e-peugeot-508"
   },
+  "marktplaats:m2483560435": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "HotWheels Toyota AE86 Sprinter Trueno Nieuw in Verpakking",
+   "ts": 1798902293,
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-43/m2483560435-hotwheels-toyota-ae86-sprinter-trueno-nieuw-in-verpakking"
+  },
   "olx.bg:100917127": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Toyota Lexus диск за навигация България Тойота и Лексус карти дискове",
@@ -14170,6 +14176,12 @@
    "title": "Auto na sterowanie do driftu",
    "ts": 1798371588,
    "url": "https://www.olx.pl/d/oferta/auto-na-sterowanie-do-driftu-CID88-ID14Pkzc.html"
+  },
+  "olx.pl:988520527": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Rower trekkingowy, aluminiowy, GT, 26 cali",
+   "ts": 1798902314,
+   "url": "https://www.olx.pl/d/oferta/rower-trekkingowy-aluminiowy-gt-26-cali-CID767-ID14TJlt.html"
   },
   "olx.pl:991590015": {
    "status": "reject:price under 500 EUR (parts)",
@@ -19348,6 +19360,12 @@
    "title": "Peugeot 3008 1.6 Hybrid Allure Pack e-EAT8",
    "ts": 1798893378,
    "url": "https://www.olx.pt/d/anuncio/peugeot-3008-1-6-hybrid-allure-pack-e-eat8-IDJMoEA.html"
+  },
+  "olx.pt:676469933": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Audi A3 1.6 TDI Attraction S tronic",
+   "ts": 1798902337,
+   "url": "https://www.olx.pt/d/anuncio/audi-a3-1-6-tdi-attraction-s-tronic-IDJMoJn.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
