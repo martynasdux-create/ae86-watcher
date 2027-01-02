@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 503,
+   "empty": 504,
    "fails": 0
   },
   "bazos.cz": {
@@ -3772,6 +3772,12 @@
    "title": "Felgen 7x13 Lk 4x114,3 f. z.B. Toyota Corolla AE86 Retro-Felgen",
    "ts": 1798801963,
    "url": "https://www.kleinanzeigen.de/s-anzeige/felgen-7x13-lk-4x114-3-f-z-b-toyota-corolla-ae86-retro-felgen/2309674553-223-4744"
+  },
+  "kleinanzeigen:2394370739": {
+   "status": "reject:no AE86 keyword",
+   "title": "STIHL ELEKTRO-HOCHDRUCKREINIGER RE 130 PLUS",
+   "ts": 1798900108,
+   "url": "https://www.kleinanzeigen.de/s-anzeige/stihl-elektro-hochdruckreiniger-re-130-plus/2394370739-89-5811"
   },
   "kleinanzeigen:2394378079": {
    "status": "reject:no AE86 keyword",
@@ -21076,6 +21082,12 @@
    "title": "Jante aliaj 18 Toyota  5x100",
    "ts": 1798708526,
    "url": "https://www.olx.ro/d/oferta/jante-aliaj-18-toyota-5x100-IDlcQBc.html"
+  },
+  "olx.ro:313398844": {
+   "status": "reject:price over 12000 EUR",
+   "title": "Audi Q3 Sportback 2023 Sportback | Coupe | Automat | 2x S line | 2.0 TDI DIESEL | Matrix",
+   "ts": 1798900155,
+   "url": "https://www.olx.ro/d/oferta/audi-q3-sportback-2023-sportback-coupe-automat-2x-s-line-2-0-tdi-diesel-matrix-IDlcZm4.html"
   },
   "otomoto.pl:6E9fO8": {
    "status": "reject:no AE86 keyword",
