@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 498,
+   "empty": 499,
    "fails": 0
   },
   "bazos.cz": {
@@ -3677,6 +3677,12 @@
    "ts": 1798497176,
    "url": "https://www.finn.no/recommerce/forsale/item/483475547"
   },
+  "finn.no:483673189": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Bolt-in veltebur til AE86 corolla",
+   "ts": 1798884616,
+   "url": "https://www.finn.no/recommerce/forsale/item/483673189"
+  },
   "jofogas.hu:162367092": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Hot Wheels 2026 - Toyota AE86 Sprinter Trueno Új",
@@ -5620,6 +5626,12 @@
    "title": "TOYOTA COROLLA E21 SEDAN LED KOPLAMP 81150-02T31 ORIGINEEL",
    "ts": 1796901044,
    "url": "https://www.marktplaats.nl/v/auto-onderdelen/verlichting/m2405300327-toyota-corolla-e21-sedan-led-koplamp-81150-02t31-origineel"
+  },
+  "marktplaats:m2405353893": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Spatbord Links Voor Toyota Corolla (E12) (2002-01/2006-12)",
+   "ts": 1798884567,
+   "url": "https://www.marktplaats.nl/v/auto-onderdelen/carrosserie-en-plaatwerk/m2405353893-spatbord-links-voor-toyota-corolla-e12-2002-01-2006-12"
   },
   "marktplaats:m2405364842": {
    "status": "reject:price under 500 EUR (parts)",
@@ -14039,6 +14051,12 @@
    "ts": 1798284703,
    "url": "https://www.olx.pl/d/oferta/auto-na-sterowanie-do-driftu-CID88-ID13LYVJ.html"
   },
+  "olx.pl:972218833": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Zestaw do wyciskania tłoczków hamulcowych 21el.",
+   "ts": 1798884589,
+   "url": "https://www.olx.pl/d/oferta/zestaw-do-wyciskania-tloczkow-hamulcowych-21el-CID628-ID13NkvW.html"
+  },
   "olx.pl:974774734": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Czujniki ciśnienia TPMS Toyota Auris Avensis Aygo Hilux Rav4  (T12)",
@@ -21899,6 +21917,12 @@
    "ts": 1798163837,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/unter-hose-fuer-pampers-rot-blau-100-baumwolle-gr86-1084893005/"
   },
+  "willhaben.at:1087278660": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Jeans",
+   "ts": 1798884640,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/jeans-1087278660/"
+  },
   "willhaben.at:1090305434": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Kinder Jean-Short Gummizug Reißverschluss rückwärts + vorne 2Taschen Gr.110",
@@ -24581,6 +24605,12 @@
    "ts": 1797417822,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/thermohose-cordhose-von-c-a-gr-86-784065615/"
   },
+  "willhaben.at:785810575": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Toyota Corolla AE86 Teile ab 100€",
+   "ts": 1798884640,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/toyota-corolla-ae86-teile-ab-100-785810575/"
+  },
   "willhaben.at:786378816": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "Tshirt Set 18-24M, 86-92Gr, 3St",
@@ -24634,6 +24664,12 @@
    "title": "Weihnachtlicher Pyjama C&A Größe 86",
    "ts": 1797186191,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/weihnachtlicher-pyjama-c-a-groesse-86-801111613/"
+  },
+  "willhaben.at:808786656": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Regenhose Größe 86/92",
+   "ts": 1798884640,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/regenhose-groesse-86-92-808786656/"
   },
   "willhaben.at:816897629": {
    "status": "reject:price under 500 EUR (parts)",
