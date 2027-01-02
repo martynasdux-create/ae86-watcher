@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 502,
+   "empty": 503,
    "fails": 0
   },
   "bazos.cz": {
@@ -13235,6 +13235,12 @@
    "ts": 1798889557,
    "url": "https://www.olx.pl/d/oferta/hotwheels-toyota-ae86-sprinter-trueno-CID88-ID1dWom4.html"
   },
+  "olx.pl:1121935189": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Sprzedam Hot Wheels Toyota AE86 Sprinter  Trueno",
+   "ts": 1798897195,
+   "url": "https://www.olx.pl/d/oferta/sprzedam-hot-wheels-toyota-ae86-sprinter-trueno-CID88-ID1dWvAR.html"
+  },
   "olx.pl:501149746": {
    "status": "reject:price under 500 EUR (parts)",
    "title": "-= Tłumik Custom Toyota Celica Supra 2JZ 1JZ Corolla MR2 GT86 AE86 -=",
@@ -17020,6 +17026,12 @@
    "title": "Toyota Corolla 1.8 Hybrid Comfort",
    "ts": 1797112887,
    "url": "https://www.olx.pt/d/anuncio/toyota-corolla-1-8-hybrid-comfort-IDJzfJy.html"
+  },
+  "olx.pt:673339692": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Espelho vintage dourado",
+   "ts": 1798897217,
+   "url": "https://www.olx.pt/d/anuncio/espelho-vintage-dourado-IDJzgpC.html"
   },
   "olx.pt:673372938": {
    "status": "reject:price over 12000 EUR",
@@ -21820,6 +21832,12 @@
    "title": "C&A Shirt gr.92",
    "ts": 1797109036,
    "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/c-a-shirt-gr-92-1039431269/"
+  },
+  "willhaben.at:1039505471": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Pullover",
+   "ts": 1798897251,
+   "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pullover-1039505471/"
   },
   "willhaben.at:1040185384": {
    "status": "reject:price under 500 EUR (parts)",
