@@ -172,7 +172,7 @@
   },
   "autoscout24": {
    "alerted": false,
-   "empty": 496,
+   "empty": 497,
    "fails": 0
   },
   "bazos.cz": {
@@ -1708,6 +1708,12 @@
    "title": "Ottomobile Toyota Trueno widebody",
    "ts": 1798875984,
    "url": "https://www.2dehands.be/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2483330814-ottomobile-toyota-trueno-widebody"
+  },
+  "2dehands:m2483343031": {
+   "status": "reject:price under 500 EUR (parts)",
+   "title": "Wiellager voorzijde Toyota Celica A2 A4 Corolla E7 AE86 QH",
+   "ts": 1798879041,
+   "url": "https://www.2dehands.be/v/auto-onderdelen/ophanging-en-onderstel/m2483343031-wiellager-voorzijde-toyota-celica-a2-a4-corolla-e7-ae86-qh"
   },
   "bazos.cz:225078370": {
    "status": "reject:no AE86 keyword",
@@ -19246,6 +19252,12 @@
    "title": "Truetone Pure Tone Buffer",
    "ts": 1798832375,
    "url": "https://www.olx.pt/d/anuncio/truetone-pure-tone-buffer-IDJMmHu.html"
+  },
+  "olx.pt:676464039": {
+   "status": "reject:no AE86 keyword",
+   "title": "Toyota Corolla  D4-D Automático",
+   "ts": 1798879067,
+   "url": "https://www.olx.pt/d/anuncio/toyota-corolla-d4-d-automtico-IDJMncj.html"
   },
   "olx.ro:173639188": {
    "status": "reject:price under 500 EUR (parts)",
